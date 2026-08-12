@@ -1,20 +1,20 @@
 # CASE0002 — Jennifer Wix
 
-This is the second Trace-TN manual pilot case. The initial and follow-up passes are limited to official and primary public sources. Jennifer Wix is the in-scope adult case. Her minor daughter, Adrianna Wix, is referenced only where necessary because official sources describe the disappearances as a joint event. Trace-TN does not create a separate juvenile case record for Adrianna in v0.1.
+This is the second Trace-TN manual pilot case. Primary and reputable secondary sources are kept separate so attributed reporting does not silently overwrite the official record. Jennifer Wix is the in-scope adult case. Her minor daughter, Adrianna Wix, is referenced only where necessary because official sources describe the disappearances as a joint event. Trace-TN does not create a separate juvenile case record for Adrianna in v0.1.
 
 ## Case identification
 
 - **Name:** Jennifer K. Wix
 - **Missing since:** March 25, 2004
 - **Tennessee connection:** Robertson County / Springfield area, Tennessee
-- **Investigating agency:** Robertson County Sheriff's Office (RCSO)
+- **Investigating agency:** Robertson County Sheriff's Office (RCSO); later reporting also identifies the Tennessee Bureau of Investigation (TBI) as actively involved and, by 2025, as the lead agency.
 - **Official identifiers:** NCMEC lists Jennifer as a companion in Adrianna Wix's missing-child record and gives Jennifer NCIC #M103965019.
-- **Current documented status:** Missing. RCSO's current Major Unsolved Cases page states that the investigation is underway and continues to list Jennifer and Adrianna as missing.
+- **Current documented status:** Missing. RCSO's current Major Unsolved Cases page continues to list Jennifer and Adrianna as missing and says the investigation is underway.
 - **Status source:** SRC0001
 - **Investigative assessment, if publicly stated:** RCSO announced on December 16, 2013 that the investigation had been formally reclassified from a missing-person case to a homicide case after having been treated as a homicide investigation since the early stages.
 - **Last checked:** August 12, 2026
 
-**Status caution:** A homicide classification is not the same as an official located-deceased status. Trace-TN therefore continues to record Jennifer's formal public status as missing while separately preserving RCSO's homicide classification of the investigation.
+**Status caution:** A homicide investigation, a family's civil-court declaration of death, and an official located-deceased law-enforcement status are different things. Trace-TN therefore continues to record Jennifer's formal public missing-person status as missing while separately preserving the homicide classification and later reported civil-court development.
 
 ## Associated minor reference
 
@@ -108,7 +108,64 @@ This is the second Trace-TN manual pilot case. The initial and follow-up passes 
 
 ## Reputable secondary source log
 
-No secondary sources have been incorporated in this CASE0002 primary-source pass.
+These sources are used for later attributed statements and developments that are not available in a located case-specific agency publication. They do not replace the primary record.
+
+### SEC0001 — NewsChannel 5: Family of Robertson County mom and daughter missing for 19 years remain focused on getting answers
+
+- **Publisher:** NewsChannel 5 / WTVF
+- **Published:** 2023; exact publication date not exposed in the retrieved page text
+- **Retrieved:** August 12, 2026
+- **URL:** https://www.newschannel5.com/news/family-of-robertson-county-mom-and-daughter-missing-for-19-years-remain-focused-on-getting-answers
+- **Attribution:** Direct interview with TBI Assistant Special Agent in Charge James Scarbro; additional family statements.
+
+**Relevant reported statements**
+
+- WTVF reported that RCSO and TBI continued to follow up on new leads.
+- TBI Assistant Special Agent in Charge James Scarbro said even apparently small information could be important and said he had investigated the case since 2013.
+- The report listed a $25,000 reward at that time, adding another dated secondary point to the reward history.
+
+### SEC0002 — WSMV: TBI searching sites for Tennessee mother, daughter missing for two decades
+
+- **Publisher:** WSMV
+- **Published:** June 4, 2024
+- **Retrieved:** August 12, 2026
+- **URL:** https://www.wsmv.com/2024/06/04/tbi-searching-sites-tennessee-mother-daughter-missing-two-decades/
+- **Attribution:** Direct written statement from the Tennessee Bureau of Investigation.
+
+**Relevant reported statements**
+
+- TBI said it continued working the Wix investigation, following leads and tips and reviewing information already gathered.
+- TBI said multiple locations had been and were being searched as part of the ongoing Wix investigation.
+- TBI declined to identify the locations because the searches were tied to tips and active investigative work.
+
+### SEC0003 — WSMV: Robertson County search not related to cold case, Wix family confirms
+
+- **Publisher:** WSMV
+- **Published:** March 30, 2024
+- **Retrieved:** August 12, 2026
+- **URL:** https://www.wsmv.com/2024/03/30/robertson-co-search-not-related-cold-case-wix-family-confirms/
+- **Attribution:** Wix family statement after communication with law enforcement; WSMV reporting.
+
+**Relevant reported statements**
+
+- A heavily publicized March 27, 2024 search of an Owens Chapel Road property was initially discussed publicly as potentially connected to the Wix case.
+- The Wix family later said law enforcement confirmed to them that the warrant was not for the Jennifer and Adrianna Wix investigation.
+- Trace-TN therefore does not treat the March 27 property search as a Wix investigative event.
+
+### SEC0004 — NewsChannel 5: Two decades after mother, toddler vanished, family seeks justice in civil court
+
+- **Publisher:** NewsChannel 5 / WTVF
+- **Published:** October 24, 2025
+- **Retrieved:** August 12, 2026
+- **URL:** https://www.newschannel5.com/news/state/tennessee/robertson-county/two-decades-after-mother-toddler-vanished-family-seeks-justice-in-civil-court
+- **Attribution:** Family interview, civil-court development, and TBI status statement reported by WTVF.
+
+**Relevant reported statements**
+
+- WTVF reported that the family had Jennifer and Adrianna legally declared deceased and filed a wrongful-death lawsuit.
+- The lawsuit contains allegations by the family; Trace-TN does not treat those allegations as evidence of what happened or identify private defendants in this case file.
+- WTVF reported that TBI remained the lead agency and described the criminal investigation as active and ongoing.
+- The reported civil declaration of death is preserved as a legal/civil development, not as an official law-enforcement located-deceased status.
 
 ## Timeline
 
@@ -120,22 +177,12 @@ No secondary sources have been incorporated in this CASE0002 primary-source pass
 | March 27, 2004 | Jennifer and Adrianna were reported missing by Jennifer's mother | SRC0001, SRC0002, SRC0005 | RCSO gives March 27 consistently as the report date. |
 | Months following disappearance | Property associated with Jennifer's residence was searched four times; a pond was drained and searched | SRC0002 | RCSO reported these investigative actions retrospectively in 2013. |
 | December 16, 2013 | RCSO formally reclassified the investigation as a homicide case | SRC0002 | RCSO said investigators had treated it as a homicide investigation since early in the case. |
-| January 29, 2014 | Governor Haslam reward increased the then-total reward to $27,000 | SRC0003 | Other RCSO pages show different reward amounts at other times; see DIS0002. |
-
-## Primary-source follow-up after 2014
-
-A follow-up search on August 12, 2026 looked for later case-specific material from RCSO, TBI, Tennessee state government, and other official public sources.
-
-### What the located official record currently shows
-
-- RCSO's current Major Unsolved Cases page continues to list Jennifer and Adrianna as missing and says the investigation is underway. (SRC0001)
-- The 2013 RCSO homicide-reclassification release remains publicly available. (SRC0002)
-- NCMEC continues to list Jennifer as the adult companion in Adrianna's active missing-child record. (SRC0004)
-- No later case-specific RCSO or TBI publication located in this search supersedes the 2013 homicide classification or provides a more detailed corroborated chronology.
-
-### Search limitation
-
-This is a finding about the accessible official public record, not proof that no later investigative activity or unpublished official information exists. Trace-TN does not treat news coverage, family statements, or online discussion as a substitute for a located agency publication during this primary-source pass.
+| January 29, 2014 | Governor Haslam reward increased the then-total reward to $27,000 | SRC0003 | Other RCSO pages and reporting show different reward amounts at other times; see DIS0002. |
+| 2023 | TBI publicly confirmed continued lead-follow-up | SEC0001 | Direct TBI interview preserved through WTVF reporting. |
+| March 27, 2024 | Search warrant executed at a property historically associated with people connected to the case | SEC0003 | Not treated as a Wix case event because the family subsequently said law enforcement confirmed the warrant was unrelated to the Wix investigation. |
+| June 4, 2024 | TBI publicly confirmed multiple locations were being searched as part of the Wix investigation | SEC0002 | Exact locations and underlying tips were not disclosed. |
+| 2025 | Family obtained a reported civil declaration of death and filed a wrongful-death lawsuit | SEC0004 | Civil/legal development only; allegations in the lawsuit are not treated as evidence. |
+| October 24, 2025 | WTVF reported TBI remained lead agency and the investigation remained active and ongoing | SEC0004 | Supports continued investigative activity without changing formal missing status. |
 
 ## Discrepancies, corrections, and evolving understanding
 
@@ -153,25 +200,34 @@ This is a finding about the accessible official public record, not proof that no
 - **Legacy RCSO page:** $25,000 reward. (SRC0005)
 - **December 2013:** RCSO reported a $17,000 reward. (SRC0002)
 - **January 2014:** RCSO reported that a $10,000 gubernatorial reward brought the total to $27,000. (SRC0003)
+- **2023 WTVF report:** $25,000 reward. (SEC0001)
 - **Current RCSO page:** $17,000 reward. (SRC0001)
-- **Status:** Changed over time / current public page differs from multiple historical RCSO amounts.
-- **Notes:** The located official sources do not establish the date of the $25,000 legacy-page amount or explain why the current total is $17,000. Trace-TN does not infer whether components expired, changed, were withdrawn, or are simply omitted from the current page.
+- **Status:** Changed over time / current public page differs from multiple historical amounts.
+- **Notes:** The located sources do not establish a complete explanation for the transitions. Trace-TN does not infer whether reward components expired, changed, were withdrawn, or are simply omitted from the current page.
 
 ### DIS0003 — Missing status and homicide classification coexist
 
 - **Current public case page:** Jennifer remains listed as missing and the investigation is described as underway. (SRC0001)
 - **2013 investigative classification:** RCSO formally reclassified the investigation as a homicide case. (SRC0002)
-- **Post-2014 primary-source search:** No located later RCSO/TBI case-specific publication supersedes that classification. 
+- **2025 secondary update:** WTVF reported TBI remained the lead agency and the investigation remained active and ongoing. (SEC0004)
 - **Status:** Not a contradiction when status and investigative classification are kept separate.
 - **Notes:** CASE0002 validates the Trace-TN rule that formal missing-person status and investigative assessment/classification must not be collapsed into one field.
 
+### DIS0004 — Civil declaration of death versus law-enforcement missing status
+
+- **Civil/legal development:** WTVF reported in 2025 that the family had Jennifer and Adrianna legally declared deceased before filing a wrongful-death lawsuit. (SEC0004)
+- **Law-enforcement/public missing record:** RCSO continues to list Jennifer as missing, and WTVF reported TBI still considered the investigation active and ongoing. (SRC0001, SEC0004)
+- **Status:** Different legal/investigative contexts; not treated as a contradiction.
+- **Notes:** Trace-TN does not convert a civil declaration of death into an official located-deceased case status without an authoritative law-enforcement or comparable case-status source.
+
 ## Public-source coverage gaps
 
-- The located official sources do not provide a fully corroborated chronology of Jennifer's movements after the approximately 11:00 a.m. March 25 phone call.
+- The located sources do not provide a fully corroborated chronology of Jennifer's movements after the approximately 11:00 a.m. March 25 phone call.
 - RCSO publishes later attributed accounts concerning the evening of March 25 and March 26, but explicitly says those accounts were never independently corroborated.
-- The located official sources do not explain the current evidentiary basis for the homicide classification beyond RCSO's statement that the case has strong implications of foul play and had long been treated as a homicide investigation.
-- No later case-specific RCSO or TBI release located in the August 12, 2026 primary-source follow-up materially expands the corroborated public chronology.
-- The official reward history is incomplete: located RCSO pages show $17,000, $25,000, and $27,000 at different points without a complete public explanation of those transitions.
+- The located public sources do not explain the evidentiary basis for the homicide classification beyond RCSO's statements about foul-play implications and its long-standing homicide treatment of the case.
+- TBI confirmed in June 2024 that multiple locations were being searched as part of the case but did not disclose the locations, tips, or results.
+- The reward history remains incomplete: located sources show $17,000, $25,000, and $27,000 at different points without a complete public explanation.
+- The underlying court order for the reported 2025 civil declaration of death has not been independently reviewed in Trace-TN; the development is currently represented through reputable secondary reporting only.
 
 A gap in these public sources is not evidence that the underlying investigation lacks additional information.
 
@@ -200,26 +256,54 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ### OBS0004 — Reward totals are time-dependent claims
 
-- **Observation:** Official RCSO pages show at least three different reward totals: $17,000, $25,000, and $27,000.
-- **Based on:** SRC0001, SRC0002, SRC0003, SRC0005
+- **Observation:** Official RCSO pages and reputable reporting show different reward totals at different points.
+- **Based on:** SRC0001, SRC0002, SRC0003, SRC0005, SEC0001
 - **Why it may matter:** Reward amounts should be recorded with source/date context rather than treated as a permanent case attribute.
 - **Status:** Source-supported methodological observation.
+
+### OBS0005 — Secondary reporting can preserve important direct agency statements absent from agency case pages
+
+- **Observation:** TBI's 2024 statement that multiple locations were being searched specifically as part of the Wix investigation is preserved in WSMV reporting but was not located as a case-specific TBI publication during the primary-source pass.
+- **Based on:** SEC0002
+- **Why it may matter:** This validates Trace-TN's rule allowing reputable secondary reporting to preserve clearly attributed official statements while retaining a secondary-evidence label.
+- **Status:** Methodological observation.
+
+### OBS0006 — Apparent case connections require explicit correction when later disproved
+
+- **Observation:** The March 27, 2024 property search generated immediate public speculation because of the property's historical connection to people associated with the Wix case, but subsequent reporting said the warrant was unrelated to the Wix investigation.
+- **Based on:** SEC0003
+- **Why it may matter:** Geographic, relational, or historical proximity is not enough to turn an event into case evidence.
+- **Status:** Source-supported methodological observation.
+
+### OBS0007 — Civil and investigative status can diverge
+
+- **Observation:** A reported civil declaration of death can coexist with an active missing/homicide investigation.
+- **Based on:** SRC0001, SEC0004
+- **Why it may matter:** Trace-TN may eventually need to distinguish law-enforcement case status, investigative classification, and civil/legal status rather than forcing them into one status field.
+- **Status:** Methodological observation; no schema change proposed yet.
+
+## Reviewed secondary material not promoted into case evidence
+
+- Later reporting about human remains discovered in Springfield was reviewed. No located law-enforcement statement established that those remains were evidence in the Wix disappearance. Trace-TN therefore does not add the discoveries to Jennifer's evidentiary timeline.
+- Family allegations contained in or surrounding the 2025 wrongful-death lawsuit are not treated as established facts and are not reproduced as accusations against private individuals.
 
 ## Open questions
 
 - Can Jennifer's NCIC identifier be independently corroborated by another adult-focused official source rather than only through NCMEC's companion listing?
 - Does any current official source explain the March 24 versus March 25 wording on RCSO's public pages?
 - Can the publication/update date of the legacy RCSO page listing the $25,000 reward be independently established?
-- Is there an official explanation for the sequence of $25,000, $17,000, $27,000, and current $17,000 reward amounts?
-- Will RCSO or TBI publish a later case-specific update that materially expands the corroborated chronology or investigative classification?
+- Is there an official explanation for the changing reward totals?
+- Did TBI or RCSO later publish results or additional context concerning the multiple Wix-related searches acknowledged by TBI in June 2024?
+- Can the reported civil declaration of death be verified from the underlying court record if it becomes relevant to the project later?
 
 ## Privacy review
 
 - Adrianna is mentioned only where necessary to accurately document Jennifer's joint disappearance.
 - Juvenile-specific physical description, identifying marks, nickname, and age-progression details are intentionally omitted.
 - No private contact information or residential address is reproduced.
-- The private individual whose account RCSO discusses is described only by relationship and is not named in this Trace-TN file.
+- Private individuals discussed in official or secondary sources are described by relationship where necessary and are not profiled in this Trace-TN file.
 - Trace-TN does not identify any suspect or state that any private individual caused the disappearance.
 - Uncorroborated attributed accounts are explicitly labeled as such.
-- The homicide investigative classification is kept separate from Jennifer's formal missing status.
-- News coverage of later investigative activity has not been promoted into the primary-source record without a located agency publication.
+- Family allegations in civil litigation are not promoted into factual findings.
+- The homicide investigative classification, civil declaration of death, and formal law-enforcement missing status are kept separate.
+- Secondary reporting is clearly labeled and does not silently replace primary evidence.
