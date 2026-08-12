@@ -7,9 +7,14 @@ This is the first Trace-TN manual pilot case. Primary-source findings and reputa
 - **Name:** Layla Santanello
 - **Missing since:** June 27, 2023
 - **Tennessee connection:** Kingsport, Sullivan County, Tennessee
-- **Investigating agency:** Kingsport Police Department (KPD)
+- **Investigating agency/agencies:** Kingsport Police Department (KPD); KPD documents Tennessee Bureau of Investigation assistance.
+- **Current lead agency, if publicly stated:** KPD. Reputable June–July 2026 reporting attributes the ongoing investigation and search to KPD investigators.
 - **Official identifiers:** KPD case #23-012961; KPD states that Layla was entered into NamUs and ViCAP, but a NamUs case number has not yet been independently verified from NamUs for this file.
-- **Current documented status:** Missing. Reputable June–July 2026 reporting attributes to KPD that the lead detective believes Layla is dead, while KPD continues searching for her.
+- **Current documented law-enforcement status:** Missing. Reputable June–July 2026 reporting attributes to KPD that the search remains ongoing.
+- **Status source:** SRC0005; SEC0001-SEC0003
+- **Investigative classification/assessment, if publicly stated:** Reputable June–July 2026 reporting attributes to KPD that the lead detective believes Layla is dead. This is preserved as an investigative assessment, not a formal located-deceased status.
+- **Other legal/civil status, if materially relevant:** None located.
+- **Research status:** Complete for now.
 - **Last checked:** August 12, 2026
 
 **Status caution:** An investigator's belief that Layla is deceased is not the same as an official located-deceased status. Trace-TN therefore continues to record the case as missing unless an authoritative source formally changes that status.
@@ -96,6 +101,7 @@ These sources are not treated as replacements for KPD records. They are used whe
 - **Published:** June 27, 2026
 - **Retrieved:** August 12, 2026
 - **URL:** https://www.aol.com/articles/kpd-lead-detective-believes-layla-211422000.html
+- **Attribution:** KPD statements and KPD Corporal Brandon Arnold reported by WJHL.
 
 **Relevant reported statements**
 
@@ -110,6 +116,7 @@ These sources are not treated as replacements for KPD records. They are used whe
 - **Published:** June 28, 2026
 - **Retrieved:** August 12, 2026
 - **URL:** https://www.aol.com/news/layla-santanello-family-longs-answers-225925144.html
+- **Attribution:** KPD investigative statements and family statements reported by WJHL.
 
 **Relevant reported statements**
 
@@ -124,6 +131,7 @@ These sources are not treated as replacements for KPD records. They are used whe
 - **Published:** July 2, 2026
 - **Retrieved:** August 12, 2026
 - **URL:** https://www.aol.com/news/kpd-lead-detective-gives-insight-221308378.html
+- **Attribution:** Direct interview with KPD Detective Corporal William Clare.
 
 **Relevant reported statements**
 
@@ -146,28 +154,37 @@ These sources are not treated as replacements for KPD records. They are used whe
 | June 27, 2026 | WJHL reported KPD's lead detective believes Layla is dead and that investigators believe her movements continued beyond Americourt | SEC0001 | This is a reported KPD investigative assessment, not a formal case-status change. |
 | July 2, 2026 | Lead detective publicly discussed the scope of the reconstructed timeline | SEC0003 | Clare said investigators are confident where Layla was each day June 20–27, but the detailed chronology was not published. |
 
-## Discrepancies, corrections, and evolving official understanding
+## Discrepancies, corrections, and evolving understanding
 
 ### DIS0001 — East Stone Commons sighting superseded
 
-- **Earlier official account:** Around noon on June 27 near East Stone Commons. (SRC0002-SRC0004)
-- **Later official account:** Approximately 6:15 a.m. beside Americourt. (SRC0005)
-- **Status:** Resolved by later official correction.
+- **Earlier/source A account:** Around noon on June 27 near East Stone Commons. (SRC0002-SRC0004)
+- **Later/source B account:** Approximately 6:15 a.m. beside Americourt. (SRC0005)
+- **Status:** Corrected / superseded.
 - **Notes:** KPD explained that the Marble Slab witness sighting was another woman.
 
 ### DIS0002 — Physical-description changes
 
-- **Earlier official account:** Approximately 150 pounds; brown hair. (SRC0001-SRC0004)
-- **Later official account:** 135 pounds; blonde hair. (SRC0005)
-- **Status:** Unexplained in the located public sources.
+- **Earlier/source A account:** Approximately 150 pounds; brown hair. (SRC0001-SRC0004)
+- **Later/source B account:** 135 pounds; blonde hair. (SRC0005)
+- **Status:** Unexplained.
 - **Notes:** Both source claims are preserved without guessing whether the difference reflects updated information, changed appearance, or an earlier error.
 
 ### DIS0003 — Investigators' understanding extends beyond the 2024 Americourt endpoint
 
-- **2024 primary-source account:** KPD called the approximately 6:15 a.m. field beside Americourt Layla's last confirmed sighting. (SRC0005)
-- **2026 reported KPD assessment:** WJHL reports KPD now believes Layla left the Americourt property and spent time with a group of people afterward. (SEC0001, SEC0002)
-- **Status:** Evolving investigative understanding; not enough public detail to construct the later sequence.
+- **Earlier/source A account:** KPD's 2024 FAQ called the approximately 6:15 a.m. field beside Americourt Layla's last confirmed sighting. (SRC0005)
+- **Later/source B account:** WJHL reports KPD now believes Layla left the Americourt property and spent time with a group of people afterward. (SEC0001, SEC0002)
+- **Status:** Evolving.
 - **Notes:** The 2026 reporting should not be converted into a precise time or location that KPD has not publicly supplied.
+
+## Public-source coverage gaps
+
+- Layla's NamUs case number has not been independently verified from a rendered NamUs case record.
+- No located KPD or TBI case-specific publication reproduces the June–July 2026 investigative assessment reported by WJHL.
+- KPD's reportedly reconstructed June 20–27 chronology has not been publicly detailed in the located sources.
+- The located official sources do not explain the physical-description change from approximately 150 pounds / brown hair to 135 pounds / blonde hair.
+
+A gap in these public sources is not evidence that the underlying investigation lacks additional information.
 
 ## Research observations
 
@@ -191,12 +208,13 @@ This is a strong example of why Trace-TN must preserve dated source claims rathe
 
 KPD's lead detective reportedly believes Layla is dead, but the investigation and search remain active and no located authoritative source formally changes her status from missing to located deceased.
 
-## Open questions for public-source research
+## Open questions
+
+These are deferred verification targets. CASE0001 is complete for now unless new public evidence materially changes the record.
 
 - Can Layla's public NamUs record and case number be independently verified from NamUs itself?
 - Has KPD or TBI published the June 2026 assessment in an official release that is not readily indexed?
 - Will KPD publicly release any part of the June 20–27 chronology described by Detective Clare?
-- Does reputable reporting establish any of those dates through direct investigator attribution without relying on family recollection or anonymous sources?
 - Does an official source explain the physical-description change from 150 pounds / brown hair to 135 pounds / blonde hair?
 
 ## Privacy review
