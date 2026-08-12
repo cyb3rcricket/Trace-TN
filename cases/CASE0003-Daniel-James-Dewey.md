@@ -9,11 +9,12 @@ This is the third Trace-TN manual pilot case. Primary and reputable secondary so
 - **Tennessee connection:** Knoxville / Knox County, Tennessee
 - **Investigating agency/agencies:** Knox County Sheriff's Office (KCSO) is identified as the local investigating agency in contemporaneous reporting; TBI maintains the active statewide Silver Alert.
 - **Current lead agency, if publicly stated:** Not established by a located current primary source.
-- **Official identifiers:** NamUs #MP91856. A secondary reproduction of the Silver Alert lists NCIC #M526766791; that identifier has not yet been independently verified from a located primary case-specific source.
+- **Official identifiers:** NamUs #MP91856. A secondary reproduction of the Silver Alert lists NCIC #M526766791; that identifier has not been independently verified from a located primary case-specific source.
 - **Current documented law-enforcement status:** Missing; Daniel remains listed on TBI's Active Missing Adult Alerts page under a Tennessee Silver Alert.
 - **Status source:** SRC0001
 - **Investigative classification/assessment, if publicly stated:** No additional classification located.
 - **Other legal/civil status, if materially relevant:** None located.
+- **Research status:** Complete for now.
 - **Last checked:** August 12, 2026
 
 ## Primary source log
@@ -47,6 +48,7 @@ This is the third Trace-TN manual pilot case. Primary and reputable secondary so
 
 - An official NamUs public page exists for missing-person record MP91856.
 - The currently retrievable static public page identifies the record as `Missing Person / NamUs #MP91856`.
+- The page exposes a current-site `Date Created` value of May 7, 2026, but this is not treated as the date the disappearance began or the date the case was originally entered into NamUs.
 - Detailed case fields are presented through the NamUs application but did not render in the public web retrieval used for this research pass.
 - No case-specific field hidden behind the non-rendered interface is treated as verified here.
 
@@ -75,9 +77,23 @@ This is the third Trace-TN manual pilot case. Primary and reputable secondary so
 
 **Relevant factual notes**
 
-- KCSO's currently accessible March 2022 news archive contains multiple agency releases from the period but does not surface a Daniel Dewey case-specific release.
+- KCSO's currently accessible 2022 news archive does not contain matching text for `Daniel Dewey`, `Silver Alert`, or `March 26` associated with this case.
 - This absence explains why Trace-TN currently relies on contemporaneous reporting that attributes Daniel-case information to KCSO rather than treating a non-located KCSO release as if it were available.
 - The absence of a post in the current archive does not establish that KCSO never issued or posted case information elsewhere or through social media.
+
+## Final primary-source verification pass
+
+A final targeted official-source pass on August 12, 2026 searched for a case-specific KCSO or TBI publication, an official primary-source copy of the March 2022 alert details, and independent primary verification of NCIC #M526766791.
+
+### Verification outcome
+
+- TBI's current official Active Missing Adult Alerts page still lists Daniel under a Tennessee Silver Alert and continues to display `MISSING: March 26, 2022`. (SRC0001)
+- The official NamUs page still confirms record MP91856 but does not expose the detailed case fields needed to independently verify the secondary chronology or NCIC number. (SRC0002)
+- KCSO's currently accessible 2022 news archive does not surface a Daniel-specific release or Silver Alert entry. (SRC0004)
+- Targeted searches did not locate an indexed official KCSO or TBI case-specific publication that independently verifies the March 23 neighbor contact, March 24 surveillance sighting, March 26 report date, or NCIC #M526766791.
+- No stronger primary source was located that changes the existing chronology or status assessment.
+
+These unresolved items remain public-source limitations rather than reasons to continue broad searching. CASE0003 is complete for now unless new official material becomes available.
 
 ## Reputable secondary source log
 
@@ -164,7 +180,7 @@ These sources are used to preserve attributed KCSO/TBI statements and contempora
 - The current accessible KCSO news archive does not surface a Daniel-specific March 2022 release, so the March 23–26 chronology still relies partly on attributable secondary reporting rather than a public KCSO case record.
 - The located current primary sources do not independently identify KCSO as the current lead agency, even though contemporaneous reporting identifies KCSO as the local investigating agency.
 - The public NamUs page confirms MP91856 exists, but detailed case fields did not render through the web retrieval available to this pass.
-- NCIC #M526766791 is reported in a local Silver Alert reproduction but has not yet been independently verified from a primary case-specific source.
+- NCIC #M526766791 is reported in a local Silver Alert reproduction but has not been independently verified from a primary case-specific source.
 
 A gap in these public sources is not evidence that the underlying investigation lacks this information.
 
@@ -199,6 +215,8 @@ A gap in these public sources is not evidence that the underlying investigation 
 - **Status:** Source-supported methodological observation; no template change required.
 
 ## Open questions
+
+These are deferred verification targets. CASE0003 is complete for now unless new primary evidence materially changes the record.
 
 - Can a KCSO case-specific release, archived social post, or other official publication independently verify the March 23 in-person contact, March 24 surveillance sighting, and March 26 report date?
 - Does TBI's current `MISSING: March 26, 2022` field specifically represent the report date, alert issuance date, another administrative date, or a general missing-since date?
