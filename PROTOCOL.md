@@ -16,7 +16,7 @@ A case may be included when:
 - the case has a documented Tennessee connection; and
 - at least one identifiable public source establishes that the person was reported missing.
 
-Juvenile cases are out of scope for v0.1.
+Juvenile cases are out of scope for v0.1. An in-scope adult case may make limited reference to a minor when that reference is materially necessary to accurately document the adult's disappearance. The minor does not receive a separate v0.1 case record, and information about the minor must be limited to what is necessary to understand the adult case.
 
 ## Evidence Rules
 
@@ -26,7 +26,8 @@ Juvenile cases are out of scope for v0.1.
 4. A source can be authoritative without being infallible.
 5. Unverified public discussion may help locate a source, but it does not establish a fact.
 6. Automated or AI-assisted extraction may generate candidate findings only. Human review is required before a finding is treated as verified.
-7. The project must distinguish clearly between sourced facts, unresolved discrepancies, and researcher observations.
+7. The project must distinguish clearly between sourced facts, unresolved discrepancies, corrections, evolving investigative understanding, and researcher observations.
+8. A gap in Trace-TN's accessible public evidence is not evidence of a gap in the underlying investigation.
 
 ## Minimum Source Capture
 
@@ -44,6 +45,8 @@ Prefer sources in roughly this order when available:
 
 This ordering is a sourcing preference, not an automatic truth ranking.
 
+Reputable secondary reporting may preserve attributed statements from named officials when no primary publication containing those statements is available. Those claims must remain clearly labeled as secondary evidence and must not be silently promoted to primary-source fact.
+
 ## Privacy and Restraint
 
 Trace-TN uses only information that is appropriate to collect and republish for this research purpose. Private accounts, leaked records, data-broker dossiers, doxxing, and unnecessary residential-location precision are out of scope.
@@ -52,7 +55,7 @@ The project must not publish accusations, suspect lists, or speculative claims a
 
 ## Case Status
 
-A case status must be supported by a source. Trace-TN does not mark a person located, deceased, or a case closed based solely on rumor or unauthenticated social-media discussion.
+A case status must be supported by a source. Trace-TN does not mark a person located, deceased, or a case closed based solely on rumor, unauthenticated social-media discussion, or an investigator's stated belief about what likely happened. Investigative assessment and formal case status must remain separate.
 
 ## Changes to This Protocol
 
