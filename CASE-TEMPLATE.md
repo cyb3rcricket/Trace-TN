@@ -1,6 +1,6 @@
 # Trace-TN Case Research Template
 
-Use this template for the first manual pilot cases. Keep it simple and source-based. Do not treat observations or unanswered questions as established facts.
+Use this template for manual pilot cases. Keep it simple and source-based. Do not treat observations, unanswered questions, or reported investigative assessments as established facts.
 
 # CASE#### — [Name]
 
@@ -13,9 +13,10 @@ Use this template for the first manual pilot cases. Keep it simple and source-ba
 - **Official identifiers:**
 - **Current documented status:**
 - **Status source:**
+- **Investigative assessment, if publicly stated:**
 - **Last checked:**
 
-## Source log
+## Primary source log
 
 ### SRC0001 — [Source title]
 
@@ -29,24 +30,42 @@ Use this template for the first manual pilot cases. Keep it simple and source-ba
 
 - 
 
+## Reputable secondary source log
+
+Use this section only when established journalism preserves relevant attributed statements or details that are not available in a located primary publication.
+
+### SEC0001 — [Source title]
+
+- **Publisher:**
+- **Published:**
+- **Retrieved:**
+- **URL:**
+- **Attribution:**
+
+**Relevant reported statements**
+
+- 
+
 ## Timeline
 
 | Date/time | Event | Source | Notes |
 |---|---|---|---|
 | | | | |
 
-## Source-backed facts
-
-- 
-
-## Discrepancies
+## Discrepancies, corrections, and evolving understanding
 
 ### DIS0001 — [Short description]
 
-- **Source A says:**
-- **Source B says:**
-- **Status:** unresolved
+- **Earlier/source A account:**
+- **Later/source B account:**
+- **Status:** unresolved / corrected / superseded / evolving / unexplained
 - **Notes:**
+
+## Public-source coverage gaps
+
+Record places where the accessible public record does not establish an answer. Do not assume a public-source gap is also a gap in the underlying investigation.
+
+- 
 
 ## Research observations
 
@@ -66,7 +85,9 @@ Use this template for the first manual pilot cases. Keep it simple and source-ba
 Before finalizing the case notes, check:
 
 - Is any unnecessary personal information included?
-- Is information about relatives, witnesses, or other private people necessary to the research?
+- Is information about relatives, witnesses, minors, or other private people necessary to understand the case?
 - Should any residential-location detail be generalized?
 - Is any inference being presented too strongly?
 - Is every factual assertion traceable to an identifiable source?
+- Are secondary-source claims clearly labeled as secondary evidence?
+- Is any investigative belief being confused with formal case status?
