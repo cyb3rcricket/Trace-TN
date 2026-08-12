@@ -5,9 +5,9 @@ This is the third Trace-TN manual pilot case. Primary and reputable secondary so
 ## Case identification
 
 - **Name:** Daniel James Dewey
-- **Missing since:** TBI's current Active Missing Adult Alerts page displays `MISSING: March 26, 2022`. Reputable secondary reporting places earlier last-seen information on March 23 and March 24, while also reporting that TBI issued the Silver Alert on March 26. Trace-TN therefore does not treat March 26 as a last-seen date.
+- **Missing since:** TBI's current Active Missing Adult Alerts page displays `MISSING: March 26, 2022`. The strongest located secondary chronology distinguishes an in-person neighbor contact on March 23, a later surveillance sighting at approximately 1:53–2:00 a.m. on March 24, and a missing-person report / Silver Alert on March 26. Trace-TN therefore does not treat March 26 as Daniel's last-observed date.
 - **Tennessee connection:** Knoxville / Knox County, Tennessee
-- **Investigating agency/agencies:** Knox County Sheriff's Office (KCSO) is identified as the local investigating agency in contemporaneous reputable reporting; TBI maintains the active statewide Silver Alert.
+- **Investigating agency/agencies:** Knox County Sheriff's Office (KCSO) is identified as the local investigating agency in contemporaneous reporting; TBI maintains the active statewide Silver Alert.
 - **Current lead agency, if publicly stated:** Not established by a located current primary source.
 - **Official identifiers:** NamUs #MP91856. A secondary reproduction of the Silver Alert lists NCIC #M526766791; that identifier has not yet been independently verified from a located primary case-specific source.
 - **Current documented law-enforcement status:** Missing; Daniel remains listed on TBI's Active Missing Adult Alerts page under a Tennessee Silver Alert.
@@ -65,6 +65,20 @@ This is the third Trace-TN manual pilot case. Primary and reputable secondary so
 - The law also requires an alert to include available descriptive information such as the location last seen.
 - This source is program context, not case-specific evidence about Daniel's exact chronology.
 
+### SRC0004 — KCSO News Room archive for March 2022
+
+- **Publisher:** Knox County Sheriff's Office
+- **Source type:** Local law-enforcement news archive
+- **Published:** March 2022 archive
+- **Retrieved:** August 12, 2026
+- **URL:** https://knoxsheriff.org/news-room-2022/
+
+**Relevant factual notes**
+
+- KCSO's currently accessible March 2022 news archive contains multiple agency releases from the period but does not surface a Daniel Dewey case-specific release.
+- This absence explains why Trace-TN currently relies on contemporaneous reporting that attributes Daniel-case information to KCSO rather than treating a non-located KCSO release as if it were available.
+- The absence of a post in the current archive does not establish that KCSO never issued or posted case information elsewhere or through social media.
+
 ## Reputable secondary source log
 
 These sources are used to preserve attributed KCSO/TBI statements and contemporaneous alert information not available in a located case-specific agency publication. They do not replace the primary record.
@@ -100,37 +114,54 @@ These sources are used to preserve attributed KCSO/TBI statements and contempora
 - It reports that Daniel had a medical condition that could impair his ability to return safely without assistance.
 - It lists NCIC #M526766791. Trace-TN preserves this as a secondary-source identifier pending primary verification.
 
+### SEC0003 — Private Investigations for the Missing: Daniel Dewey case summary
+
+- **Publisher:** Private Investigations for the Missing
+- **Published:** Current case page; publication date not stated
+- **Retrieved:** August 12, 2026
+- **URL:** https://www.investigationsforthemissing.org/dewey-daniel
+- **Attribution:** Case-summary organization actively working Daniel's case; page references NamUs and WBIR reporting.
+
+**Relevant reported statements**
+
+- The organization states that Daniel's last in-person contact with his next-door neighbor occurred on March 23, 2022.
+- It states the neighbor returned on March 24 and did not find Daniel at home, and later reported him missing on March 26.
+- It states investigators obtained church surveillance video from March 24 showing Daniel at approximately 1:53 a.m.
+- The page describes Daniel walking south on Old Maynardville Pike toward Brown Gap Road, circling the church twice, and then leaving the camera view.
+- This source is used as corroborating secondary evidence rather than as a substitute for a KCSO investigative record.
+
 ## Timeline
 
 | Date/time | Event | Source | Notes |
 |---|---|---|---|
-| March 23, 2022 | WVLT reported Daniel was last seen on this date | SEC0001 | Contemporaneous report attributed to KCSO/TBI context. The article does not specify whether this means last in-person contact or another evidence type. |
-| March 24, 2022, approx. 2:00 a.m. | Later Silver Alert reproduction says Daniel was last seen walking near Black Oak Baptist Church | SEC0002 | This is later than the March 23 date in SEC0001 and may reflect updated or differently defined last-seen information. |
-| March 26, 2022 | TBI issued a Silver Alert | SEC0001 | This date matches the generic `MISSING` date still displayed on TBI's current active-alert page, but the primary page does not define the field's semantics. |
-| March 26, 2022 | Date displayed by TBI as `MISSING` | SRC0001 | Trace-TN does not convert this field to a last-seen date. |
+| March 23, 2022 | Last located in-person contact with Daniel by his next-door neighbor | SEC0001, SEC0003 | WVLT used the broader wording `last seen` in its contemporaneous report; SEC0003 later clarifies this as the last in-person neighbor contact. |
+| March 24, 2022, approx. 1:53–2:00 a.m. | Daniel captured on church surveillance near Old Maynardville Pike / Brown Gap Road area | SEC0002, SEC0003 | This is a later observed sighting than the March 23 in-person contact. SEC0003 gives approximately 1:53 a.m.; the Silver Alert reproduction rounds to 2:00 a.m. |
+| March 26, 2022 | Daniel reported missing to KCSO | SEC0003 | This report-date claim is supported by the later case summary; no located KCSO case-specific release independently exposes the report timestamp. |
+| March 26, 2022 | TBI issued a Silver Alert | SEC0001 | Contemporaneous WVLT reporting and the embedded TBI alert establish the issuance date. |
+| March 26, 2022 | Date displayed by TBI as `MISSING` | SRC0001 | Trace-TN does not convert this field to a last-seen date. It coincides with the reported-missing / alert date in the secondary chronology. |
 | August 12, 2026 | Daniel remains on TBI's Active Missing Adult Alerts page | SRC0001 | Supports current documented missing / active-alert status as of this research pass. |
 
 ## Discrepancies, corrections, and evolving understanding
 
-### DIS0001 — March 23 versus March 24 last-seen wording
+### DIS0001 — March 23 and March 24 describe different kinds of observation
 
-- **Earlier/source A account:** WVLT's March 26, 2022 report says Daniel was last seen Wednesday, March 23. (SEC0001)
-- **Later/source B account:** A June 4, 2022 Knoxville Focus reproduction of Silver Alert information says Daniel was last seen walking near Black Oak Baptist Church on March 24 at about 2:00 a.m. (SEC0002)
-- **Status:** Evolving / semantically unresolved, not yet established as a true contradiction.
-- **Notes:** The March 23 and March 24 statements may describe different evidence types, such as an earlier personal contact and a later observed sighting, or they may reflect updated investigative information. The located sources are not sufficient to label the distinction more precisely.
+- **March 23 account:** Contemporaneous WVLT reporting says Daniel was `last seen` on March 23. (SEC0001)
+- **Later clarification:** The stronger combined secondary chronology identifies March 23 as the last in-person neighbor contact and approximately 1:53–2:00 a.m. March 24 as a later surveillance-camera sighting. (SEC0002, SEC0003)
+- **Status:** Resolved as a chronology / evidence-type distinction for Trace-TN purposes.
+- **Notes:** These dates should no longer be treated as competing last-seen dates. The March 24 surveillance observation extends the documented public timeline beyond the March 23 in-person contact.
 
-### DIS0002 — TBI `MISSING` date differs from last-seen dates
+### DIS0002 — TBI `MISSING` date differs from the last-observed date
 
 - **TBI current listing:** `MISSING: March 26, 2022`. (SRC0001)
-- **Secondary last-seen reporting:** March 23 and March 24. (SEC0001, SEC0002)
-- **Contemporaneous alert issuance:** March 26. (SEC0001)
-- **Status:** Not treated as a contradiction.
-- **Notes:** March 26 is independently reported as the Silver Alert issuance date. The current TBI page does not define whether its generic `MISSING` field represents that administrative milestone, a report date, or another general case date.
+- **Later observed sighting:** Approximately 1:53–2:00 a.m. on March 24. (SEC0002, SEC0003)
+- **Reported missing / alert issuance:** March 26. (SEC0001, SEC0003)
+- **Status:** Not a contradiction.
+- **Notes:** March 26 aligns with both the reported-missing date in the secondary chronology and the independently reported Silver Alert issuance date. The current TBI page still does not define exactly what its generic `MISSING` field represents, so Trace-TN preserves the label rather than silently renaming it.
 
 ## Public-source coverage gaps
 
-- The located sources do not yet establish the exact date and time Daniel was first reported missing to KCSO.
-- The located sources do not explain precisely what evidence underlies the March 23 versus March 24 last-seen wording.
+- The located sources do not establish the exact clock time on March 26 when Daniel was reported missing to KCSO.
+- The current accessible KCSO news archive does not surface a Daniel-specific March 2022 release, so the March 23–26 chronology still relies partly on attributable secondary reporting rather than a public KCSO case record.
 - The located current primary sources do not independently identify KCSO as the current lead agency, even though contemporaneous reporting identifies KCSO as the local investigating agency.
 - The public NamUs page confirms MP91856 exists, but detailed case fields did not render through the web retrieval available to this pass.
 - NCIC #M526766791 is reported in a local Silver Alert reproduction but has not yet been independently verified from a primary case-specific source.
@@ -141,15 +172,15 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ### OBS0001 — A generic `MISSING` date should not be normalized into `last_seen_date`
 
-- **Observation:** TBI displays March 26, 2022 under the generic label `MISSING`, while reputable reporting gives earlier last-seen dates.
-- **Based on:** SRC0001, SEC0001, SEC0002
+- **Observation:** TBI displays March 26, 2022 under the generic label `MISSING`, while the strongest located public chronology places the latest observed sighting around 1:53–2:00 a.m. on March 24.
+- **Based on:** SRC0001, SEC0001, SEC0002, SEC0003
 - **Why it may matter:** A database or researcher that automatically maps every generic missing date to a `last_seen_date` field can create a false chronology while accurately copying the source value.
 - **Status:** Source-supported methodological observation.
 
 ### OBS0002 — Related case dates can represent different events without conflicting
 
-- **Observation:** Tennessee's Silver Alert protocol distinguishes receiving a missing-person report, notifying TBI, entering information into NCIC, distributing an alert, and providing last-seen information. CASE0003 now contains at least three dated concepts in a four-day span.
-- **Based on:** SRC0003, SEC0001, SEC0002
+- **Observation:** CASE0003 contains at least four distinct date concepts: last in-person contact, later surveillance observation, missing-person report, and Silver Alert issuance.
+- **Based on:** SRC0003, SEC0001, SEC0002, SEC0003
 - **Why it may matter:** Different dates should first be classified by event type before Trace-TN decides whether a contradiction exists.
 - **Status:** Source-supported methodological observation.
 
@@ -160,19 +191,17 @@ A gap in these public sources is not evidence that the underlying investigation 
 - **Why it may matter:** Page creation, migration, crawl, or publication metadata should not be treated as the date a missing-person case began or was first entered into NamUs without explicit support.
 - **Status:** Source-supported methodological observation.
 
-### OBS0004 — Later last-seen information can refine rather than contradict an earlier account
+### OBS0004 — `Last seen` can conceal the evidence type
 
-- **Observation:** The public record moved from a March 23 last-seen statement in contemporaneous reporting to a later report describing a March 24 early-morning sighting.
-- **Based on:** SEC0001, SEC0002
-- **Why it may matter:** A later-known sighting can extend a timeline without proving that the earlier source was erroneous when it was published.
-- **Status:** Source-supported methodological observation.
+- **Observation:** WVLT's contemporaneous `last seen March 23` wording becomes more precise when later sources distinguish a March 23 in-person neighbor contact from a later March 24 camera observation.
+- **Based on:** SEC0001, SEC0002, SEC0003
+- **Why it may matter:** Trace-TN should preserve whether a date comes from an in-person contact, surveillance image, device record, witness report, or other evidence when the source makes that distinction available.
+- **Status:** Source-supported methodological observation; no template change required.
 
 ## Open questions
 
-- What was Daniel's last confirmed in-person contact, and is that what the March 23 date represents?
-- What is the evidentiary basis for the reported March 24 approximately 2:00 a.m. sighting?
-- When was Daniel first reported missing to KCSO?
-- Does TBI's current `MISSING: March 26, 2022` field correspond to the report date, alert issuance date, another administrative date, or a general missing-since date?
+- Can a KCSO case-specific release, archived social post, or other official publication independently verify the March 23 in-person contact, March 24 surveillance sighting, and March 26 report date?
+- Does TBI's current `MISSING: March 26, 2022` field specifically represent the report date, alert issuance date, another administrative date, or a general missing-since date?
 - Is KCSO still the current lead investigating agency?
 - Can the public NamUs fields for MP91856 be independently rendered and verified without relying on secondary reproductions?
 - Can NCIC #M526766791 be independently verified from a primary source?
@@ -180,9 +209,9 @@ A gap in these public sources is not evidence that the underlying investigation 
 ## Privacy review
 
 - No residential address, private contact information, or unnecessary personal detail is reproduced.
-- No relatives, neighbors, witnesses, or other private individuals are named or profiled.
+- No relative, neighbor, witness, or other private individual is named or profiled.
 - No theory is offered about why Daniel disappeared or what happened afterward.
 - Secondary reporting is explicitly separated from primary evidence.
 - The active Silver Alert is treated as status evidence without inferring facts not displayed by TBI.
 - The March 26 date is preserved exactly as TBI labels it rather than being silently converted into a last-seen date.
-- The March 23 and March 24 accounts are preserved as differently worded source claims rather than prematurely declared contradictory.
+- The March 23 and March 24 dates are now distinguished by evidence type rather than treated as competing claims.
