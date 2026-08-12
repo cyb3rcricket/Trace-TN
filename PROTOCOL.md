@@ -28,6 +28,8 @@ Juvenile cases are out of scope for v0.1. An in-scope adult case may make limite
 6. Automated or AI-assisted extraction may generate candidate findings only. Human review is required before a finding is treated as verified.
 7. The project must distinguish clearly between sourced facts, unresolved discrepancies, corrections, evolving investigative understanding, and researcher observations.
 8. A gap in Trace-TN's accessible public evidence is not evidence of a gap in the underlying investigation.
+9. A court order, civil declaration, or other legal status does not automatically change a law-enforcement missing-person record to located or deceased. Legal/civil status and law-enforcement status must remain separate unless an authoritative source establishes otherwise.
+10. Court records may establish that a filing, order, judgment, or legal proceeding exists. Allegations contained in complaints, petitions, motions, affidavits, or other filings remain attributed allegations unless independently established by stronger evidence.
 
 ## Minimum Source Capture
 
@@ -55,8 +57,8 @@ The project must not publish accusations, suspect lists, or speculative claims a
 
 ## Case Status
 
-A case status must be supported by a source. Trace-TN does not mark a person located, deceased, or a case closed based solely on rumor, unauthenticated social-media discussion, or an investigator's stated belief about what likely happened. Investigative assessment and formal case status must remain separate.
+A case status must be supported by a source. Trace-TN does not mark a person located, deceased, or a case closed based solely on rumor, unauthenticated social-media discussion, an investigator's stated belief about what likely happened, or a civil/legal declaration that does not itself change the law-enforcement case status. Investigative assessment, legal/civil status, and formal law-enforcement status must remain separate.
 
 ## Changes to This Protocol
 
-The protocol should evolve only when actual research exposes a need. Avoid adding process, fields, or automation merely because they might be useful later.
+The protocol should evolve only when actual research exposes a need. Avoid adding process, fields, or automation merely because they might be useful later. After the initial pilot refinements, methodology should remain stable unless a later case exposes a genuinely new evidence, safety, or reproducibility problem that the existing rules cannot handle cleanly.
