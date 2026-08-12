@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Trace-TN is an evidence-first research project for organizing and comparing publicly available information about missing adults with a Tennessee nexus.
+Trace-TN is an evidence-first research project for organizing and comparing publicly available information about missing people with a Tennessee nexus.
 
 The project records what sources say, preserves conflicting information, and highlights gaps or discrepancies for human review. It does not determine guilt, identify suspects, or replace law-enforcement investigations.
 
@@ -12,11 +12,15 @@ Trace-TN v0.1 is intentionally narrow.
 
 A case may be included when:
 
-- the missing person was 18 or older at the relevant time;
+- the missing person was 18 or older at the relevant time; or, for a historical juvenile-at-disappearance case, the person would be 18 or older today and remains publicly listed as missing by an official law-enforcement source, NCMEC, NamUs, or a comparable official repository;
 - the case has a documented Tennessee connection; and
 - at least one identifiable public source establishes that the person was reported missing.
 
-Juvenile cases are out of scope for v0.1. An in-scope adult case may make limited reference to a minor when that reference is materially necessary to accurately document the adult's disappearance. The minor does not receive a separate v0.1 case record, and information about the minor must be limited to what is necessary to understand the adult case.
+People who are still minors at the time of Trace-TN research remain out of scope for v0.1.
+
+Historical juvenile-at-disappearance cases require additional restraint. Collect and republish only information materially necessary to document identity, disappearance chronology, investigative status, official public appeals, discrepancies, and source provenance. Avoid unnecessary school, residential, custody, medical, family, witness, or other sensitive detail. Do not profile relatives or other private people merely because they appear in the public record. Official age-progressed images and identifying information published for the purpose of locating the missing person may be referenced when materially relevant.
+
+An in-scope adult case may make limited reference to a minor when that reference is materially necessary to accurately document the adult's disappearance. The minor does not receive a separate case record unless the historical juvenile-at-disappearance rule above applies, and information about the minor must be limited to what is necessary to understand the adult case.
 
 ## Evidence Rules
 
@@ -40,7 +44,7 @@ For each source used as evidence, record at minimum the URL, publisher, title, p
 Prefer sources in roughly this order when available:
 
 1. law-enforcement and other government sources;
-2. NamUs and comparable official repositories;
+2. NamUs, NCMEC, and comparable official repositories;
 3. established journalism;
 4. attributable public statements from family members, attorneys, or organizations;
 5. other public material used only as leads to stronger sources.
