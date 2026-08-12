@@ -1,6 +1,6 @@
 # CASE0001 — Layla Santanello
 
-This is the first Trace-TN manual pilot case. It is intentionally limited to primary public sources located during the initial research pass. Secondary reporting, family statements, social media, and speculative material have not yet been incorporated.
+This is the first Trace-TN manual pilot case. It is intentionally limited to primary public sources located during the initial research pass and follow-up. Secondary reporting, family statements, social media, and speculative material have not been incorporated.
 
 ## Case identification
 
@@ -13,7 +13,7 @@ This is the first Trace-TN manual pilot case. It is intentionally limited to pri
 - **Status source:** SRC0005
 - **Last checked:** August 12, 2026
 
-**Current-status caution:** The initial primary-source search did not locate a later Kingsport Police resolution notice. That absence is not proof that no later official update exists, so the status above is limited to the latest official source verified in this research pass.
+**Current-status caution:** The primary-source search did not locate a later Kingsport Police resolution notice. That absence is not proof that no later official update exists, so the status above is limited to the latest official source verified in this research pass.
 
 ## Source log
 
@@ -108,6 +108,25 @@ This is the first Trace-TN manual pilot case. It is intentionally limited to pri
 | August 15, 2023 | Multi-agency search conducted around East Stone Commons / East Stone Drive | SRC0003, SRC0004 | KPD later reported no evidence tied to the case was found during this search. |
 | March 4, 2024 | KPD published FAQ correcting the earlier last-seen account | SRC0005 | KPD said the Marble Slab sighting was another woman and identified the 6:15 a.m. Americourt-area sighting as the last confirmed sighting. |
 
+## Primary-source follow-up: June 25–27
+
+A follow-up search on August 12, 2026 specifically looked for primary public records that could establish Layla's movements before the approximately 6:15 a.m. June 27 sighting.
+
+### What can currently be established from located primary sources
+
+- KPD identifies approximately 6:15 a.m. on June 27, 2023, beside Americourt as the last confirmed sighting. (SRC0005)
+- KPD says Layla was reported missing on June 27, 2023. (SRC0001, SRC0005)
+- The located KPD releases do not provide an exact time for the missing-person report. (SRC0001, SRC0005)
+- The located KPD releases do not provide a public chronology for June 25 or June 26.
+
+### Primary-source coverage limitation
+
+KPD states that Layla was entered into NamUs, but the case-specific NamUs data could not be independently rendered through the public web interface available to this research pass. No case-specific details attributed to NamUs by secondary sites have been imported into Trace-TN.
+
+The City of Kingsport states that its Police Records Division retains police reports and handles public-information requests involving incident reports. The City Clerk also provides a public-record request process. The City's linked NextRequest portal was not publicly accessible when checked on August 12, 2026. No records request has been submitted as part of this research pass.
+
+**Interpretation:** The absence of a June 25–26 chronology in the located public releases is a public-source coverage gap. It is not evidence that investigators lack information about those dates.
+
 ## Source-backed facts
 
 - Layla was reported missing to Kingsport Police on June 27, 2023. (SRC0001, SRC0005)
@@ -145,16 +164,23 @@ This is the first Trace-TN manual pilot case. It is intentionally limited to pri
 
 ### OBS0002 — Current public-source coverage needs a freshness check
 
-- **Observation:** The newest primary KPD case-specific source located in this initial search is dated March 4, 2024.
-- **Based on:** Initial primary-source search conducted August 12, 2026.
+- **Observation:** The newest primary KPD case-specific source located in this search is dated March 4, 2024.
+- **Based on:** Primary-source searches conducted August 12, 2026.
 - **Why it may matter:** Before treating any status or investigative detail as current, Trace-TN should search for later official updates or confirm whether the public record has simply not been updated.
 - **Status:** Requires follow-up.
+
+### OBS0003 — Pre-6:15 a.m. chronology is not established by the located primary public record
+
+- **Observation:** The located primary public sources do not establish a source-backed sequence of Layla's movements on June 25–26 or earlier on June 27 before the approximately 6:15 a.m. confirmed sighting.
+- **Based on:** SRC0001-SRC0005 and the August 12, 2026 primary-source follow-up.
+- **Why it may matter:** This is a concrete evidence-coverage gap for Trace-TN and identifies the next document-retrieval target without filling the gap from secondary retellings.
+- **Status:** Open primary-source coverage gap.
 
 ## Open questions
 
 - Can Layla's public NamUs record and case number be independently verified from NamUs itself rather than through secondary references?
-- Are there KPD or TBI case-specific releases after March 4, 2024 that were not surfaced in the initial search?
-- Did KPD publish a more detailed official chronology explaining the June 25-27 period before the 6:15 a.m. last confirmed sighting?
+- Can an official KPD incident report, case report, supplemental report, or other releasable record for case #23-012961 establish any part of the June 25–27 chronology not present in the public news releases?
+- Are there KPD or TBI case-specific releases after March 4, 2024 that were not surfaced in the primary-source searches?
 - Were later searches conducted after the August 15, 2023 search, as KPD said they would be?
 - Does an official source explain why the physical description changed from 150 pounds / brown hair to 135 pounds / blonde hair?
 
@@ -165,4 +191,5 @@ This is the first Trace-TN manual pilot case. It is intentionally limited to pri
 - No relative, witness, or unrelated private person is profiled.
 - No person is identified as a suspect or inferred to be involved in the disappearance.
 - The file distinguishes later official corrections from researcher observations.
-- Every case-specific factual assertion in this initial pass is tied to an identified primary source.
+- No secondary-source chronology has been promoted into the primary evidence record.
+- Every case-specific factual assertion in this primary-source pass is tied to an identified official source.
