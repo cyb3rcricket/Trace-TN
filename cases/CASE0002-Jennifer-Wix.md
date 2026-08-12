@@ -7,14 +7,17 @@ This is the second Trace-TN manual pilot case. Primary and reputable secondary s
 - **Name:** Jennifer K. Wix
 - **Missing since:** March 25, 2004
 - **Tennessee connection:** Robertson County / Springfield area, Tennessee
-- **Investigating agency:** Robertson County Sheriff's Office (RCSO); later reporting also identifies the Tennessee Bureau of Investigation (TBI) as actively involved and, by 2025, as the lead agency.
+- **Investigating agency/agencies:** Robertson County Sheriff's Office (RCSO); later reporting also identifies the Tennessee Bureau of Investigation (TBI) as actively involved.
+- **Current lead agency, if publicly stated:** TBI, according to October 2025 NewsChannel 5 reporting. (SEC0004)
 - **Official identifiers:** NCMEC lists Jennifer as a companion in Adrianna Wix's missing-child record and gives Jennifer NCIC #M103965019.
-- **Current documented status:** Missing. RCSO's current Major Unsolved Cases page continues to list Jennifer and Adrianna as missing and says the investigation is underway.
+- **Current documented law-enforcement status:** Missing. RCSO's current Major Unsolved Cases page continues to list Jennifer and Adrianna as missing and says the investigation is underway.
 - **Status source:** SRC0001
-- **Investigative assessment, if publicly stated:** RCSO announced on December 16, 2013 that the investigation had been formally reclassified from a missing-person case to a homicide case after having been treated as a homicide investigation since the early stages.
+- **Investigative classification/assessment, if publicly stated:** RCSO announced on December 16, 2013 that the investigation had been formally reclassified from a missing-person case to a homicide case after having been treated as a homicide investigation since the early stages.
+- **Other legal/civil status, if materially relevant:** NewsChannel 5 reported in 2025 that the family obtained a civil declaration of death before filing a wrongful-death lawsuit. This is preserved separately from law-enforcement status. (SEC0004)
+- **Research status:** Complete for now.
 - **Last checked:** August 12, 2026
 
-**Status caution:** A homicide investigation, a family's civil-court declaration of death, and an official located-deceased law-enforcement status are different things. Trace-TN therefore continues to record Jennifer's formal public missing-person status as missing while separately preserving the homicide classification and later reported civil-court development.
+**Status caution:** A homicide investigation, a civil-court declaration of death, and an official located-deceased law-enforcement status are different things. Trace-TN therefore continues to record Jennifer's formal public missing-person status as missing while separately preserving the homicide classification and reported civil-court development.
 
 ## Associated minor reference
 
@@ -188,36 +191,30 @@ These sources are used for later attributed statements and developments that are
 
 ### DIS0001 — March 24 versus March 25 last-seen wording
 
-- **Current-page main text:** RCSO's Major Unsolved Cases page says Jennifer and Adrianna were last seen by family on March 24, 2004. (SRC0001)
-- **Current-page update:** The same page later states Jennifer and Adrianna were last seen on March 25, 2004. (SRC0001)
-- **Legacy-page layering:** The older RCSO case page also contains both March 24 main-text wording and a March 25 update. (SRC0005)
-- **Additional official context:** RCSO's 2013 release says phone records confirm Jennifer spoke with her father at approximately 11:00 a.m. on March 25 and describes him as the last person known to have spoken with her. (SRC0002)
-- **Status:** Persistent unresolved wording inconsistency / historical layering in RCSO's public case pages.
-- **Notes:** 'Last seen by family,' 'last seen,' and 'last known confirmed contact' are not necessarily equivalent concepts. Trace-TN does not collapse them into a single date without stronger source support.
+- **Earlier/source A account:** RCSO's current and legacy public pages say Jennifer and Adrianna were last seen by family on March 24, 2004. (SRC0001, SRC0005)
+- **Later/source B account:** Updates on those pages state Jennifer and Adrianna were last seen on March 25, 2004. (SRC0001, SRC0005)
+- **Status:** Unresolved / evolving.
+- **Notes:** RCSO's 2013 release says phone records confirm Jennifer spoke with her father at approximately 11:00 a.m. on March 25 and describes him as the last person known to have spoken with her. `Last seen by family`, `last seen`, and `last known confirmed contact` are not necessarily equivalent concepts, so Trace-TN does not collapse them into a single date without stronger source support.
 
 ### DIS0002 — Public reward amount changed over time
 
-- **Legacy RCSO page:** $25,000 reward. (SRC0005)
-- **December 2013:** RCSO reported a $17,000 reward. (SRC0002)
-- **January 2014:** RCSO reported that a $10,000 gubernatorial reward brought the total to $27,000. (SRC0003)
-- **2023 WTVF report:** $25,000 reward. (SEC0001)
-- **Current RCSO page:** $17,000 reward. (SRC0001)
-- **Status:** Changed over time / current public page differs from multiple historical amounts.
+- **Earlier/source A account:** Official and secondary sources show $25,000, $17,000, and $27,000 reward totals at different points. (SRC0002, SRC0003, SRC0005, SEC0001)
+- **Later/source B account:** The current RCSO page lists $17,000. (SRC0001)
+- **Status:** Evolving / unexplained.
 - **Notes:** The located sources do not establish a complete explanation for the transitions. Trace-TN does not infer whether reward components expired, changed, were withdrawn, or are simply omitted from the current page.
 
 ### DIS0003 — Missing status and homicide classification coexist
 
-- **Current public case page:** Jennifer remains listed as missing and the investigation is described as underway. (SRC0001)
-- **2013 investigative classification:** RCSO formally reclassified the investigation as a homicide case. (SRC0002)
-- **2025 secondary update:** WTVF reported TBI remained the lead agency and the investigation remained active and ongoing. (SEC0004)
-- **Status:** Not a contradiction when status and investigative classification are kept separate.
-- **Notes:** CASE0002 validates the Trace-TN rule that formal missing-person status and investigative assessment/classification must not be collapsed into one field.
+- **Earlier/source A account:** RCSO formally reclassified the investigation as a homicide case in 2013. (SRC0002)
+- **Later/source B account:** Jennifer remains publicly listed as missing, and 2025 reporting says TBI continued to treat the criminal investigation as active and ongoing. (SRC0001, SEC0004)
+- **Status:** Evolving / not a contradiction when status types remain separate.
+- **Notes:** CASE0002 validates the Trace-TN rule that formal missing-person status and investigative classification must not be collapsed into one field.
 
 ### DIS0004 — Civil declaration of death versus law-enforcement missing status
 
-- **Civil/legal development:** WTVF reported in 2025 that the family had Jennifer and Adrianna legally declared deceased before filing a wrongful-death lawsuit. (SEC0004)
-- **Law-enforcement/public missing record:** RCSO continues to list Jennifer as missing, and WTVF reported TBI still considered the investigation active and ongoing. (SRC0001, SEC0004)
-- **Status:** Different legal/investigative contexts; not treated as a contradiction.
+- **Earlier/source A account:** WTVF reported in 2025 that the family had Jennifer and Adrianna legally declared deceased before filing a wrongful-death lawsuit. (SEC0004)
+- **Later/source B account:** RCSO continues to list Jennifer as missing, and WTVF reported TBI still considered the investigation active and ongoing. (SRC0001, SEC0004)
+- **Status:** Not a contradiction; different legal/investigative contexts.
 - **Notes:** Trace-TN does not convert a civil declaration of death into an official located-deceased case status without an authoritative law-enforcement or comparable case-status source.
 
 ## Public-source coverage gaps
@@ -242,9 +239,9 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ### OBS0002 — RCSO's public pages preserve multiple historical layers without reconciling them
 
-- **Observation:** Both the current and legacy RCSO case pages preserve a March 24 'last seen by family' statement alongside a March 25 update, while the 2013 release provides a more specific March 25 confirmed phone contact.
+- **Observation:** Both the current and legacy RCSO case pages preserve a March 24 `last seen by family` statement alongside a March 25 update, while the 2013 release provides a more specific March 25 confirmed phone contact.
 - **Based on:** SRC0001, SRC0002, SRC0005
-- **Why it may matter:** CASE0002 reinforces the need to preserve dated claims and exact wording rather than copying a single 'last seen' value.
+- **Why it may matter:** CASE0002 reinforces the need to preserve dated claims and exact wording rather than copying a single `last seen` value.
 - **Status:** Source-supported observation.
 
 ### OBS0003 — The adult-only scope can handle a joint disappearance without creating a juvenile dossier
@@ -279,8 +276,8 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 - **Observation:** A reported civil declaration of death can coexist with an active missing/homicide investigation.
 - **Based on:** SRC0001, SEC0004
-- **Why it may matter:** Trace-TN may eventually need to distinguish law-enforcement case status, investigative classification, and civil/legal status rather than forcing them into one status field.
-- **Status:** Methodological observation; no schema change proposed yet.
+- **Why it may matter:** The frozen Trace-TN template now explicitly separates law-enforcement status, investigative classification/assessment, and other legal/civil status.
+- **Status:** Methodological observation handled by the current template.
 
 ## Reviewed secondary material not promoted into case evidence
 
@@ -288,6 +285,8 @@ A gap in these public sources is not evidence that the underlying investigation 
 - Family allegations contained in or surrounding the 2025 wrongful-death lawsuit are not treated as established facts and are not reproduced as accusations against private individuals.
 
 ## Open questions
+
+These are deferred verification targets. CASE0002 is complete for now unless new public evidence materially changes the record.
 
 - Can Jennifer's NCIC identifier be independently corroborated by another adult-focused official source rather than only through NCMEC's companion listing?
 - Does any current official source explain the March 24 versus March 25 wording on RCSO's public pages?
