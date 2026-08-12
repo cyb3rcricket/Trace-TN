@@ -1,6 +1,6 @@
 # Trace-TN Case Research Template
 
-Use this template for manual pilot cases. Keep it simple and source-based. Do not treat observations, unanswered questions, or reported investigative assessments as established facts.
+Use this template for manual pilot cases. Keep it simple and source-based. Do not treat observations, unanswered questions, reported investigative assessments, or legal allegations as established facts.
 
 # CASE#### — [Name]
 
@@ -9,11 +9,13 @@ Use this template for manual pilot cases. Keep it simple and source-based. Do no
 - **Name:**
 - **Missing since:**
 - **Tennessee connection:**
-- **Investigating agency:**
+- **Investigating agency/agencies:**
+- **Current lead agency, if publicly stated:**
 - **Official identifiers:**
-- **Current documented status:**
+- **Current documented law-enforcement status:**
 - **Status source:**
-- **Investigative assessment, if publicly stated:**
+- **Investigative classification/assessment, if publicly stated:**
+- **Other legal/civil status, if materially relevant:**
 - **Last checked:**
 
 ## Primary source log
@@ -58,7 +60,7 @@ Use this section only when established journalism preserves relevant attributed 
 
 - **Earlier/source A account:**
 - **Later/source B account:**
-- **Status:** unresolved / corrected / superseded / evolving / unexplained
+- **Status:** unresolved / corrected / superseded / ruled out / evolving / unexplained
 - **Notes:**
 
 ## Public-source coverage gaps
@@ -90,4 +92,6 @@ Before finalizing the case notes, check:
 - Is any inference being presented too strongly?
 - Is every factual assertion traceable to an identifiable source?
 - Are secondary-source claims clearly labeled as secondary evidence?
-- Is any investigative belief being confused with formal case status?
+- Is any investigative belief being confused with formal law-enforcement status?
+- Is any civil or legal status being confused with law-enforcement case status?
+- Are allegations in court filings clearly preserved as allegations rather than facts?
