@@ -28,6 +28,10 @@ Juvenile cases are out of scope for v0.1.
 6. Automated or AI-assisted extraction may generate candidate findings only. Human review is required before a finding is treated as verified.
 7. The project must distinguish clearly between sourced facts, unresolved discrepancies, and researcher observations.
 
+## Minimum Source Capture
+
+For each source used as evidence, record at minimum the URL, publisher, title, publication date when available, retrieval date, and the factual notes relevant to the case. Do not copy entire copyrighted articles into the repository. Preserve only what is needed to identify, verify, and understand the source-backed claim.
+
 ## Source Preference
 
 Prefer sources in roughly this order when available:
