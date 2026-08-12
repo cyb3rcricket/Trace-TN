@@ -16,13 +16,19 @@ Trace-TN has completed its initial three-case methodology pilot:
 
 All three are currently marked **Complete for now** for Trace-TN research purposes. That label describes the current research pass, not the status of the underlying missing-person investigation.
 
-The methodology is now intentionally stable unless a later case exposes a genuinely new evidence, safety, or reproducibility problem.
+Active post-pilot research:
+
+- CASE0004 — Bethany Leanne Markowski — **Active research**
+
+CASE0004 is the project's first historical juvenile-at-disappearance case. The scope was expanded narrowly to allow cases in which the missing person would now be an adult and remains publicly listed as missing by an official source. Current minors remain out of scope for v0.1.
+
+The methodology remains intentionally stable unless a later case exposes a genuinely new evidence, safety, or reproducibility problem.
 
 ## Public website
 
 The reader-facing static site lives in [`docs/`](docs/) and uses Bootstrap 5.3.8 with a small project-specific stylesheet.
 
-The public site is intentionally separate from the research files. Case pages are curated public renderings rather than verbatim copies of working research notes.
+The public site is intentionally separate from the research files. Case pages are curated public renderings rather than verbatim copies of working research notes. Active research does not need to be published until the evidence record is mature enough for responsible presentation.
 
 To publish with GitHub Pages using branch publishing:
 
@@ -44,9 +50,11 @@ No build step, package manager, or GitHub Actions workflow is required for the c
 
 ## v0.1 scope
 
-The initial pilot is limited to publicly documented missing adults with a Tennessee nexus. Juvenile cases are intentionally out of scope while the project's privacy and evidence practices are being tested.
+The initial pilot focused on publicly documented missing adults with a Tennessee nexus. Trace-TN may also include a historical juvenile-at-disappearance case when the person would now be an adult and remains publicly listed as missing by an official law-enforcement source, NCMEC, NamUs, or a comparable official repository.
 
-An in-scope adult case may make limited reference to a minor when necessary to accurately document the adult case, but Trace-TN does not create a separate juvenile case record in v0.1.
+People who are still minors at the time of Trace-TN research remain out of scope for v0.1. Historical juvenile-at-disappearance cases receive additional privacy restraint: collect and republish only information materially necessary to document the disappearance, current status, public appeals, discrepancies, and source provenance.
+
+An in-scope adult case may make limited reference to a minor when necessary to accurately document the adult case, but information about the minor must be limited to what is necessary to understand the adult case.
 
 See [PROTOCOL.md](PROTOCOL.md) for the research rules and [ETHICS.md](ETHICS.md) for the project's safety and privacy boundaries.
 
