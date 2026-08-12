@@ -27,6 +27,10 @@ Trace-TN deals with real people, families, and unresolved events. Accuracy and r
 
 Trace-TN may record questions, discrepancies, or patterns noticed during research. These must be clearly labeled as observations and must never be presented as proof of what happened.
 
+## Resolved cases
+
+When an authoritative source confirms that a missing person has been located or the case has otherwise been resolved, active investigative-style analysis should stop unless there is a clear public-interest research reason to continue. Existing material should be reviewed for information that is no longer necessary to retain, especially sensitive or identifying details that could create avoidable harm after resolution.
+
 ## Removal and correction
 
 If the project publishes inaccurate, unnecessarily invasive, or unsafe information, correcting or removing that material takes priority over preserving it for completeness.
