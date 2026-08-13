@@ -9,7 +9,7 @@ This case remains **Active research** and is not yet ready for a public Trace-TN
 - **Name:** Bethany Leanne Markowski
 - **Missing since:** March 4, 2001
 - **Tennessee connection:** Jackson, Tennessee. TBI currently lists Bethany on its `Missing Children 18 & Older` page and maintains an official case flyer; NCMEC also identifies TBI as the current law-enforcement contact on its active poster.
-- **Investigating agency/agencies:** Tennessee Bureau of Investigation is the strongest current case-specific public law-enforcement contact located in this pass. TBI's current `Missing Children 18 & Older` page lists Bethany and directs information about her to TBI. The FBI Nashville Field Office currently features Bethany under Kidnappings & Missing Persons. Historical Jackson Police Department involvement is preserved in reputable secondary reporting; JPD's current site confirms that the department still has a Missing Persons function, but no current JPD Bethany-specific page was located.
+- **Investigating agency/agencies:** Tennessee Bureau of Investigation is the strongest current case-specific public law-enforcement contact located in this pass. TBI's current `Missing Children 18 & Older` page lists Bethany and directs information about her to TBI. The FBI Nashville Field Office currently features Bethany under Kidnappings & Missing Persons. Historical Jackson Police Department involvement is documented in reputable secondary reporting; JPD's current site confirms that the department still has a Missing Persons function, but no current JPD Bethany-specific page was located.
 - **Current lead agency, if publicly stated:** Not formally established by a located current primary source. TBI is the strongest current case-specific public contact: both TBI's own current Bethany entry and NCMEC direct information to TBI.
 - **Official identifiers:** NCMEC #906662; NamUs #MP4238; NCIC #M902527659 as displayed by NCMEC and the TBI flyer (the TBI flyer labels the field `NIC #`).
 - **Current documented law-enforcement status:** Missing / active. TBI currently lists Bethany among missing children who have reached adulthood and states that cases on that page remain under investigation and active until the person is recovered or their whereabouts are discovered. Bethany also remains listed by the FBI and NCMEC.
@@ -137,12 +137,12 @@ A targeted official-source pass focused on the current lead/contact agency, pres
 - The FBI continues to feature Bethany under Kidnappings & Missing Persons through the Nashville Field Office. (SRC0001)
 - JPD's current public website confirms that the department maintains a Missing Persons function, but targeted searching did not locate a current Bethany-specific JPD page or release. (SRC0006)
 - No located current primary source formally labels TBI, JPD, or the FBI as the `lead agency`. Trace-TN therefore preserves that field as not formally established rather than inferring lead responsibility from tip-routing information.
-- No located primary source established the exact time the missing-person report was made on March 4, 2001.
-- No located primary source established a more detailed official chronology between the Little Rock trip and the father-reported mall account.
-- No located primary source stated what investigators concluded from Old Hickory Mall surveillance footage. The surveillance conclusion presently available to Trace-TN remains an attributable family statement rather than an agency finding.
+- No located case-specific primary publication established the exact time the missing-person report was made on March 4, 2001.
+- No located case-specific primary publication exposes a detailed official March 2–4 chronology.
+- No located case-specific TBI or JPD primary publication describes the mall-surveillance review. Later established journalism, however, directly quotes TBI personnel saying investigators reviewed the available surveillance and were unable to corroborate that Bethany was at the mall. (SEC0003, SEC0004)
 - The detailed NamUs application fields still did not render in the retrievable public page, so no hidden field was promoted into the verified record. (SRC0004)
 
-The primary-source pass materially strengthens the current status and TBI-contact evidence but does not resolve the core March 4 chronology or mall-surveillance question. CASE0004 therefore remains **Active research**.
+The primary-source pass materially strengthens the current status and TBI-contact evidence. The secondary chronology pass below adds direct TBI-attributed historical information without converting secondary preservation into primary evidence. CASE0004 therefore remains **Active research**.
 
 ## Reputable secondary source log
 
@@ -158,8 +158,8 @@ The primary-source pass materially strengthens the current status and TBI-contac
 
 - Bethany's mother wrote that Bethany was away on a weekend visitation and did not return at the expected Sunday exchange.
 - She described receiving a call that Bethany had reportedly gone into a mall in Jackson and could not be found.
-- She later wrote that the family learned Bethany did not appear on surveillance tapes from mall stores and characterized that as learning Bethany had not been at the mall.
-- Trace-TN preserves this as an attributable family statement. The located primary sources in this pass do not independently establish what the mall surveillance did or did not prove.
+- She later wrote that the family learned Bethany did not appear on surveillance tapes from mall stores.
+- Trace-TN preserves the letter as an attributable family account rather than an agency investigative finding.
 
 ### SEC0002 — WBBJ: Break in Bobo case renews hope for missing persons investigators
 
@@ -176,27 +176,75 @@ The primary-source pass materially strengthens the current status and TBI-contac
 - The 2014 report directed information about Bethany to the Jackson Police Department.
 - This source documents historical JPD involvement but does not establish the current lead agency in 2026.
 
-## Timeline
+### SEC0003 — WBBJ: Mother remains hopeful for missing daughter 17 years after disappearance
+
+- **Publisher:** WBBJ-TV 7 Eyewitness News
+- **Published:** May 16, 2018
+- **Retrieved:** August 12, 2026
+- **URL:** https://www.wbbjtv.com/2018/05/16/bethany-markowskis-mother-talks-girls-disappearance-17-years-later/
+- **Attribution:** TBI spokesman Micheal Jones; Bethany's mother; archival WBBJ footage of Bethany's father from shortly after the disappearance.
+
+**Relevant reported statements**
+
+- WBBJ reported, attributing the chronology to TBI, that Bethany's father picked her up in Waverly on March 2, 2001 for a scheduled visitation and that they traveled to Little Rock, Arkansas to visit friends.
+- According to the TBI account reported by WBBJ, Bethany's father said they left Little Rock around 10:00 p.m. on March 3 and returned to Gleason around 9:30 a.m. March 4.
+- TBI spokesman Micheal Jones said Bethany's father stated they arrived in Jackson around 2:30 p.m., slept in the Old Hickory Mall parking lot for about 30 minutes, and that Bethany then asked to go into the mall alone while he continued sleeping. These are preserved as the father's reported account, not as independently observed events.
+- WBBJ preserved archival footage from shortly after the disappearance in which Bethany's father described the van/mall account and used uncertain wording about whether Bethany actually entered the mall.
+- WBBJ reported that mall surveillance did not show Bethany entering.
+- Jones said TBI could corroborate that Bethany's father was at Old Hickory Mall at some point because he reported her missing there, but TBI had no evidence corroborating his story that Bethany herself had been at the mall.
+- Bethany's mother described the scheduled 5:00 p.m. return and the family realizing the exchange had been missed.
+
+### SEC0004 — True Crime News / Crime Watch Daily: What happened to Bethany Markowski?
+
+- **Publisher:** True Crime News / Crime Watch Daily
+- **Published:** May 18, 2018
+- **Retrieved:** August 12, 2026
+- **URL:** https://truecrimenews.com/2018/05/18/what-happened-to-bethany-markowski-girl-remains-missing-after-reported-mall-disappearance/
+- **Attribution:** TBI Special Agent Cathy Ferguson; Bethany's mother and aunt; Bethany's father; archival WBBJ footage.
+
+**Relevant reported statements**
+
+- TBI Special Agent Cathy Ferguson said she began working the case while she was a Jackson Police detective.
+- Ferguson said investigators reviewed the available mall surveillance footage and found no one who saw Bethany at Old Hickory Mall.
+- Ferguson said there was no evidence Bethany was ever at the mall and that investigators were never able to corroborate her father's account placing her there.
+- Bethany's mother said she spoke with Bethany at 9:38 a.m. on March 4 and expected to see her at the 5:00 p.m. exchange. Trace-TN preserves the exact time as a directly attributable family statement because no located public phone record independently exposes the timestamp.
+- In his 2018 interview, Bethany's father said he picked Bethany up Friday, traveled to Arkansas, returned to Gleason, and reached the Jackson mall around 1:30–2:00 p.m.; he described sleeping for about 30 minutes before looking for her. This later account differs in timing from the approximately 2:30 p.m. arrival attributed to him by TBI in SEC0003.
+- Ferguson said no one had been charged in Bethany's disappearance and discussed the continuing investigation without establishing a definitive explanation for what happened.
+
+## Reconstructed March 2–4 chronology
+
+This chronology intentionally distinguishes independently supported events, agency-attributed chronology, family statements, and the father's reported account. A timestamp appearing here does not mean Trace-TN considers every part of the associated account independently verified.
 
 | Date/time | Event | Source | Notes |
 |---|---|---|---|
-| March 4, 2001 | Bethany becomes missing in the public official record | SRC0001, SRC0002, SRC0003, SRC0005 | FBI, NCMEC and TBI agree on the date and Jackson, Tennessee connection. |
-| March 4, 2001, afternoon | Father-reported Old Hickory Mall account | SRC0001, SRC0003, SRC0005 | TBI explicitly frames the mall location as reported by Bethany's father; FBI gives a more detailed version of the same reported circumstance. |
-| February 10, 2009 | Date printed on current TBI-hosted missing-child flyer | SRC0003 | Publication/flyer date, not a case-event date. |
-| September 12, 2014 | Jackson Police investigator publicly discusses the unresolved case | SEC0002 | Historical evidence of JPD investigative involvement. |
-| March 4, 2021 | NCMEC publishes a 20-year anniversary letter from Bethany's mother | SEC0001 | Family account preserved as attributed secondary evidence. |
+| March 2, 2001 | Bethany's scheduled visitation begins with pickup in Waverly | SEC0003 | **TBI-attributed chronology preserved by WBBJ.** WBBJ says TBI reported that Bethany's father picked her up in Waverly for scheduled visitation. |
+| March 2–3, 2001 | Bethany travels to Little Rock, Arkansas with her father | SRC0001, SRC0002, SEC0003, SEC0004 | **Trip itself strongly supported.** Current FBI and NCMEC records both refer to the Little Rock trip; later reporting supplies the weekend sequence. |
+| March 3, 2001, about 10:00 p.m. | Reported departure from Little Rock | SEC0003 | **Father-reported time relayed through TBI.** WBBJ says TBI reported that Bethany's father said they left Little Rock around 10 p.m. This is not treated as an independently observed departure time. |
+| March 4, 2001, about 9:30 a.m. | Reported return to Gleason | SEC0003 | **TBI-attributed chronology.** WBBJ reports the return to Gleason at about 9:30 a.m. An independently retrieved primary record exposing this timestamp has not been located. |
+| March 4, 2001, 9:38 a.m. | Bethany's mother reports speaking with Bethany by phone | SEC0004 | **Direct family statement.** The exact timestamp is consistent in later public accounts but has not been independently verified from a located public phone record or agency publication. |
+| March 4, 2001, approximately 1:30–2:30 p.m. | Conflicting reported arrival times for Old Hickory Mall / Jackson | SEC0003, SEC0004 | **Father-reported chronology with conflicting times.** WBBJ's TBI-attributed account says he stated about 2:30 p.m.; in his 2018 interview he recalled about 1:30–2:00 p.m. |
+| March 4, 2001, afternoon | Father-reported account that Bethany went toward/into the mall while he remained with the van | SRC0001, SRC0003, SRC0005, SEC0003, SEC0004 | **Attributed account, not independently corroborated placement of Bethany.** TBI's own current wording says she was `reported by her father` to have been last seen at the mall. |
+| March 4, 2001, by 5:00 p.m. | Scheduled return/exchange is missed | SEC0003, SEC0004 | **Family-account component of the chronology.** Bethany's mother described expecting the return at 5 p.m. and contacting the relative handling the exchange when Bethany had not arrived. |
+| March 4, 2001, later afternoon/evening | Bethany's father reports her missing at Old Hickory Mall | SEC0003 | **TBI-corroborated presence of the father at the mall at some point.** TBI spokesman Micheal Jones said the agency could corroborate his presence there because he reported Bethany missing there. The exact public report time is not established by the strongest located sources. |
+| March 4, 2001, investigative response | Available mall surveillance is reviewed; Bethany is not corroborated at the mall | SEC0003, SEC0004 | **Direct TBI-attributed investigative finding preserved in established journalism.** TBI personnel said there was no evidence corroborating the father's account that Bethany had been at Old Hickory Mall. |
 | August 12, 2026 | Bethany remains actively listed by TBI, FBI and NCMEC; NamUs record remains publicly accessible | SRC0001, SRC0002, SRC0004, SRC0005 | TBI's current `Missing Children 18 & Older` page provides the strongest state-level current-status confirmation. |
+
+### Archived contemporaneous-material leads not yet promoted to evidence
+
+An independent missing-person research site, We The Missing, reproduces images it identifies as a Jackson Police Department missing poster and *The Jackson Sun* articles dated March 6, March 7, and March 11, 2001. The reproduced JPD poster appears to contain additional times, including an approximately 3:45 p.m. wake time, approximately 5:15 p.m. mall-security contact, and police contact around mall closing. It also appears to contain a March 5 date error for an event that occurred Sunday, March 4.
+
+Trace-TN has not located those original artifacts in a current JPD archive or directly retrievable *Jackson Sun* archive. Their images are therefore treated as **retrieval leads**, not as independent primary evidence. The additional timestamps are not promoted into the verified chronology unless the underlying artifact can be independently authenticated or an established source preserves the same information with clear attribution.
 
 ## Discrepancies, corrections, and evolving understanding
 
 ### DIS0001 — What does the public record establish about the Old Hickory Mall location?
 
-- **TBI account:** Bethany was `reported by her father` to have been last seen at Old Hickory Mall. This wording appears both on the 2009 flyer and TBI's current `Missing Children 18 & Older` page. (SRC0003, SRC0005)
-- **FBI account:** Bethany was last seen by her father in the mall parking lot and went into the mall alone while he waited in the car. (SRC0001)
+- **TBI current account:** Bethany was `reported by her father` to have been last seen at Old Hickory Mall. This wording appears both on the 2009 flyer and TBI's current `Missing Children 18 & Older` page. (SRC0003, SRC0005)
+- **FBI current account:** Bethany was last seen by her father in the mall parking lot and went into the mall alone while he waited in the car. (SRC0001)
 - **NCMEC current poster:** Describes Bethany as last seen returning to Jackson after a trip to Little Rock without making the mall the final observed location in its short circumstance summary. (SRC0002)
-- **Family account published by NCMEC:** Bethany's mother later stated that the family learned Bethany did not appear on mall-store surveillance and characterized this as learning she had not been at the mall. (SEC0001)
-- **Status:** unresolved / attribution-sensitive
-- **Notes:** The located primary sources do not establish an independent witness or surveillance observation placing Bethany inside the mall, nor do they publish an agency conclusion about the surveillance review. Trace-TN should preserve the difference between a reported last-seen account and an independently corroborated observation.
+- **TBI investigative statements preserved in 2018 reporting:** TBI personnel said the available mall surveillance was reviewed, no one was found who saw Bethany there, and investigators were unable to corroborate the father's account that Bethany was at the mall. (SEC0003, SEC0004)
+- **Status:** unresolved as Bethany's actual location; corroboration issue clarified
+- **Notes:** The public record now supports a stronger conclusion than the initial CASE0004 pass: established reporting directly quotes TBI saying the mall account was not corroborated. That does **not** establish where Bethany actually was or what happened to her. Trace-TN therefore records the mall as a father-reported location that investigators publicly said they could not corroborate.
 
 ### DIS0002 — Official eye-color descriptions differ
 
@@ -205,13 +253,22 @@ The primary-source pass materially strengthens the current status and TBI-contac
 - **Status:** unresolved
 - **Notes:** This is a direct difference between two official descriptions. Trace-TN does not choose one without stronger evidence and should preserve source attribution when presenting the detail.
 
+### DIS0003 — Reported Old Hickory Mall timing differs across public accounts
+
+- **WBBJ's TBI-attributed 2018 chronology:** Bethany's father stated they arrived in Jackson around 2:30 p.m. and slept in the mall parking lot for about 30 minutes before Bethany asked to go inside. (SEC0003)
+- **Father's 2018 interview:** He recalled reaching the mall around 1:30–2:00 p.m. and described a roughly 30-minute nap before looking for Bethany. (SEC0004)
+- **Current FBI summary:** Describes the father waiting in the car and later looking for Bethany after approximately two hours. (SRC0001)
+- **Status:** unresolved / account variation
+- **Notes:** These differences may reflect changing recollection, summarization, or different definitions of the relevant interval. Trace-TN does not select one timing as authoritative without a stronger contemporaneous record.
+
 ## Public-source coverage gaps
 
 - No current primary source located in this pass formally identifies the present lead investigative agency. TBI is the strongest current public case contact because its own current Bethany entry and NCMEC both direct information to TBI, but Trace-TN does not convert tip routing into a formal `lead agency` claim.
 - A current Jackson Police Department Bethany-specific case page or original public missing-person release has not been located. JPD's current website confirms that the department maintains a Missing Persons function, but does not identify Bethany's case assignment.
-- The located primary sources do not establish the exact time Bethany was reported missing on March 4, 2001.
-- The located primary sources do not establish the full chronology between the Little Rock trip and the father-reported Old Hickory Mall circumstances.
-- The located primary sources do not establish what investigators concluded from mall surveillance footage; the surveillance claim currently available to Trace-TN is an attributable family statement published by NCMEC.
+- The strongest located public sources do not establish the exact clock time at which Bethany was formally reported missing to law enforcement on March 4, 2001.
+- No located primary publication exposes the complete March 2–4 investigative chronology or the underlying phone, dispatch, security, or interview records.
+- Established journalism directly quotes TBI saying the mall account was not corroborated, but Trace-TN has not located a case-specific TBI/JPD primary publication documenting the surveillance review itself.
+- Independent archives reproduce what appear to be a JPD missing poster and March 2001 *Jackson Sun* clippings, but the original artifacts have not yet been independently retrieved and authenticated by Trace-TN.
 - The NamUs static page confirms MP4238 but did not render detailed case fields in this retrieval.
 
 A gap in these public sources is not evidence that the underlying investigation lacks this information.
@@ -220,9 +277,9 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ### OBS0001 — Last-seen claims need attribution, not just a date and place
 
-- **Observation:** TBI's current page and older flyer both distinguish a father-reported mall account from an independently established last observation.
-- **Based on:** SRC0001, SRC0002, SRC0003, SRC0005
-- **Why it may matter:** A normalized record that simply states `last seen at Old Hickory Mall` would erase an important provenance distinction present in the official evidence.
+- **Observation:** TBI's current page and older flyer both distinguish a father-reported mall account from an independently established last observation, while later TBI statements preserved by established journalism explicitly say the mall placement could not be corroborated.
+- **Based on:** SRC0001, SRC0002, SRC0003, SRC0005, SEC0003, SEC0004
+- **Why it may matter:** A normalized record that simply states `last seen at Old Hickory Mall` would erase an important provenance distinction present in the official and investigator-attributed evidence.
 - **Status:** Source-supported methodological observation.
 
 ### OBS0002 — Official identifying descriptions can conflict
@@ -239,9 +296,23 @@ A gap in these public sources is not evidence that the underlying investigation 
 - **Why it may matter:** Public contact information can show where tips are currently being routed without necessarily establishing the internal division of investigative responsibility among agencies.
 - **Status:** Source-supported methodological observation.
 
-### OBS0004 — Historical juvenile cases can be researched without building a child or family dossier
+### OBS0004 — A chronology should classify the evidence type behind each timestamp
 
-- **Observation:** The core public record can be documented using official missing-person identifiers, broad chronology, source discrepancies, current status, and public tip channels without reproducing unnecessary family, school, residential, or other sensitive detail.
+- **Observation:** The March 2–4 public timeline mixes TBI-attributed chronology, a father's reported account, family recollection, current agency summaries, and later investigator statements. Those sources do not all establish events in the same way.
+- **Based on:** SRC0001–SRC0005, SEC0001–SEC0004
+- **Why it may matter:** Treating every timestamp as equally verified can create a false sense of precision. Trace-TN should preserve whether a time is independently supported, agency-attributed, family-reported, or part of a disputed account.
+- **Status:** Source-supported methodological observation; no template change required.
+
+### OBS0005 — Reputable secondary reporting can preserve an agency finding absent from a located primary publication
+
+- **Observation:** Trace-TN has not located a TBI/JPD primary publication describing the mall-surveillance review, but both WBBJ and Crime Watch Daily directly interviewed TBI personnel who said the mall account could not be corroborated.
+- **Based on:** SEC0003, SEC0004
+- **Why it may matter:** The protocol already permits reputable secondary reporting to preserve attributed official statements when the underlying primary publication is unavailable. This case demonstrates why that distinction is useful.
+- **Status:** Source-supported methodological observation.
+
+### OBS0006 — Historical juvenile cases can be researched without building a child or family dossier
+
+- **Observation:** The core public record can be documented using official missing-person identifiers, a restrained chronology, source discrepancies, current status, and public tip channels without reproducing unnecessary childhood, school, residential, medical, or family detail.
 - **Based on:** SRC0001–SRC0006 and the Trace-TN protocol
 - **Why it may matter:** CASE0004 tests whether the narrow historical-juvenile exception can remain useful while preserving the project's privacy and restraint principles.
 - **Status:** Requires review as the case develops.
@@ -249,9 +320,11 @@ A gap in these public sources is not evidence that the underlying investigation 
 ## Open questions
 
 - Can an archived or current Jackson Police Department primary source be located that documents the original report and the agency's case-specific role?
+- Can the reproduced Jackson Police missing poster be independently authenticated from an agency archive, newspaper archive, library collection, or another authoritative provenance chain?
+- Can the original *Jackson Sun* reporting from March 6, 7, and 11, 2001 be retrieved directly rather than through later reproductions?
 - Does TBI's exclusive contact listing on its current Bethany entry reflect formal lead-agency responsibility, or only current public tip routing?
-- Can an official source establish the exact report time and a more precise March 4, 2001 chronology?
-- Is there an official investigative source describing the mall surveillance review and what investigators concluded from it?
+- Can a primary record establish the exact report time and independently verify the more precise March 4 timestamps preserved in later reporting?
+- Can underlying phone records or an authoritative agency statement verify the 9:38 a.m. call and any later March 4 calls without relying on family recollection or independent case compilations?
 - Can the detailed NamUs fields for MP4238 be independently rendered and verified?
 - Is there an authoritative source that resolves the blue-versus-green eye-color discrepancy?
 - Are there later official TBI, JPD, or FBI case updates that materially change the disappearance chronology or investigative assessment?
@@ -260,10 +333,11 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 - Bethany was a child at the time of disappearance, so this case is subject to the protocol's historical juvenile-at-disappearance safeguards.
 - This record uses official identifying information published for the purpose of locating Bethany and avoids unnecessary childhood, school, residential, medical, and family detail.
-- Relatives and other private individuals are not profiled. Family statements are described by relationship and source attribution only where materially necessary to understand an evidence discrepancy.
+- Relatives, friends, witnesses, and other private individuals are not profiled. Relationship labels and attributed statements are included only where materially necessary to understand chronology or provenance.
 - No suspect list, accusation, amateur theory, or claim about what happened to Bethany is included.
 - The father-reported mall account is preserved as an attributed account where TBI itself uses attribution.
-- The NCMEC-published family statement about mall surveillance is not treated as an agency investigative finding.
+- The fact that TBI publicly said the mall account was uncorroborated is not converted into an accusation against any person or into a theory of what happened.
 - Current tip-routing information is not converted into an unsupported formal lead-agency designation.
+- Independent research reproductions are treated as retrieval leads rather than silently promoted to primary evidence.
 - No private contact information or unnecessary location precision is reproduced.
 - Every factual assertion in this pass is traceable to an identified source.
