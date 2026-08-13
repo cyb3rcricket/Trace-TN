@@ -1,8 +1,8 @@
 # CASE0004 — Bethany Leanne Markowski
 
-This is Trace-TN's first post-pilot case and its first historical juvenile-at-disappearance case. Bethany was 11 when she disappeared in 2001 and would be an adult today. The case is being researched under the protocol's historical-juvenile safeguard: collect only information materially necessary to document the disappearance, current status, public appeals, discrepancies, and source provenance.
+This is Trace-TN's first post-pilot case and its first historical juvenile-at-disappearance case. Bethany was 11 when she disappeared in 2001 and would be an adult today. The case was researched under the protocol's historical-juvenile safeguard: collect only information materially necessary to document the disappearance, current status, public appeals, discrepancies, and source provenance.
 
-This case remains **Active research** and is not yet ready for a public Trace-TN case page.
+This case is **Complete for now** for Trace-TN research purposes. That label describes the current public-source research pass, not the status of the underlying missing-person investigation. The remaining gaps require archival or custodial records that were not retrievable in the final public-source pass.
 
 ## Case identification
 
@@ -16,7 +16,7 @@ This case remains **Active research** and is not yet ready for a public Trace-TN
 - **Status source:** SRC0001, SRC0002, SRC0005
 - **Investigative classification/assessment, if publicly stated:** No more specific current investigative classification established from the located primary sources.
 - **Other legal/civil status, if materially relevant:** None located.
-- **Research status:** Active research.
+- **Research status:** Complete for now.
 - **Last checked:** August 12, 2026
 
 ## Primary source log
@@ -267,7 +267,9 @@ These sources are recorded because they preserve direct participant statements, 
   - `Missing girl's parents suspect each other` — March 7, 2001 — image record `283917854`.
   - `Search for missing Markowski girl goes on` — March 11, 2001 — image record `283922580`.
   - `Police still probing girl's disappearance` — March 23, 2001 — image record `283940431`.
-- Trace-TN has not directly inspected the underlying newspaper archive images. Article text and detailed claims remain unpromoted pending direct inspection or another authoritative copy.
+- In the final archival pass, Trace-TN followed all four archive links and confirmed that they resolve to those specific Newspapers.com image-record URLs, but the archive images still did not render in the available research environment.
+- Targeted public-web searches also did not locate an authoritative JPD copy of the original poster, a dispatch/incident record, or public carrier/cell-site records.
+- Article text, the original JPD artifact, and underlying phone/dispatch records therefore remain unpromoted pending direct custodial access or another authoritative copy.
 
 ## Timeline
 
@@ -331,7 +333,7 @@ This chronology distinguishes agency records, agency-attributed reporting, direc
 - Established reporting directly quotes TBI saying the mall account was not corroborated, but Trace-TN has not located a case-specific TBI/JPD primary publication documenting the surveillance review itself.
 - The later sister-to-sister phone conversation has direct participant support, but the underlying record needed to verify the exact 12:12 p.m. time and Natchez Trace-area cell-site interpretation has not been located.
 - The first JPD missing poster has stronger secondary provenance but has not been directly retrieved from an authoritative custodian.
-- Specific Newspapers.com image records for March 2001 *Jackson Sun* articles have been identified, but the archive images have not been directly inspected by Trace-TN.
+- Specific Newspapers.com image records for March 2001 *Jackson Sun* articles have been identified and directly followed, but the archive images did not render in the available research environment.
 - The NamUs static page confirms MP4238 but did not render detailed case fields in this retrieval.
 
 A gap in these public sources is not evidence that the underlying investigation lacks this information.
@@ -368,12 +370,30 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ### OBS0005 — Archive provenance can improve in stages
 
-- **Observation:** The first JPD poster and original *Jackson Sun* articles have not been directly retrieved, but independent source paths now support their existence and provide specific archive targets.
+- **Observation:** The first JPD poster and original *Jackson Sun* articles have not been directly retrieved, but independent source paths support their existence and provide specific archive targets.
 - **Based on:** PUB0003, LEAD0002
 - **Why it may matter:** Document existence, publication metadata, and document contents can carry different verification levels.
 - **Status:** Source-supported methodological observation.
 
+## Completion decision — August 12, 2026
+
+CASE0004 is marked **Complete for now** because the accessible public-source record is mature enough to support a careful case summary while preserving the important unresolved provenance issues.
+
+The final targeted archival pass did not produce a new authoritative JPD poster, incident/dispatch record, carrier/cell-site record, or directly viewable *Jackson Sun* archive image. The four identified newspaper records remain concrete retrieval targets, but following their Newspapers.com links did not expose the underlying images in the available research environment.
+
+The remaining gaps do not prevent Trace-TN from accurately documenting the current missing status, the disputed provenance of the Old Hickory Mall account, the broad March 2–4 chronology, the later direct participant account of a phone conversation, the unresolved exact timing/location metadata, and the eye-color discrepancy.
+
+**Reopen this case for research if:**
+
+- an original or authenticated JPD poster, incident report, dispatch record, or other contemporaneous agency document becomes publicly available;
+- the identified *Jackson Sun* archive pages become directly inspectable;
+- underlying carrier/cell-site records or an authoritative agency statement verify or contradict the reported phone chronology;
+- TBI, FBI, JPD, NCMEC, or NamUs publishes a material new case update; or
+- a new reliable source materially changes the documented chronology, status, or provenance assessment.
+
 ## Open questions
+
+These questions are preserved as explicit public-source gaps and potential reopen triggers rather than reasons to continue ordinary web research indefinitely.
 
 - Can an archived or current JPD primary source be located that documents the original report and the agency's case-specific role?
 - Can the original JPD missing poster be directly retrieved from JPD, a library/archive collection, or another authoritative custodian?
