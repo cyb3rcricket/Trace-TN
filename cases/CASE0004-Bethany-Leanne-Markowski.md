@@ -211,6 +211,23 @@ The primary-source pass materially strengthens the current status and TBI-contac
 - In his 2018 interview, Bethany's father said he picked Bethany up Friday, traveled to Arkansas, returned to Gleason, and reached the Jackson mall around 1:30–2:00 p.m.; he described sleeping for about 30 minutes before looking for her. This later account differs in timing from the approximately 2:30 p.m. arrival attributed to him by TBI in SEC0003.
 - Ferguson said no one had been charged in Bethany's disappearance and discussed the continuing investigation without establishing a definitive explanation for what happened.
 
+## Phone-contact verification pass — August 12, 2026
+
+Trace-TN performed a focused pass to determine whether the widely reported 9:38 a.m. March 4 call can be treated as Bethany's last confirmed contact and whether a reported later 12:12 p.m. call can be independently verified.
+
+### Verification outcome
+
+- Established 2018 reporting directly quotes Bethany's mother saying she spoke with Bethany at **9:38 a.m.** on March 4. The report preserves her description of the conversation but does not state that the outlet independently inspected a phone record or that an identified agency verified the timestamp. (SEC0004)
+- The Bethany Markowski Foundation / Project currently states that the 9:38 a.m. call came from the Gleason home number, appeared on caller ID, and was verified by law enforcement. The site does not expose the underlying phone record or identify a public agency publication containing that verification. Trace-TN therefore treats the additional verification claim as a **research lead**, not as established evidence.
+- The same family-run project states that Bethany later spoke with her sister at approximately **12:12 p.m.** on her father's cell phone and that the call registered near Natchez Trace State Park. Several later independent case compilations repeat this account, but the targeted search did not locate a primary record or established-journalism source that independently documents the call and cell-site information.
+- Because the 12:12 p.m. account, if authenticated, would postdate the 9:38 a.m. call, Trace-TN does **not** label the 9:38 a.m. conversation Bethany's `last confirmed contact`.
+- The strongest responsible formulation at this stage is: **9:38 a.m. is a well-preserved family-reported phone contact in established journalism; a potentially later 12:12 p.m. contact remains an unverified research lead pending stronger provenance.**
+
+**Lead URLs**
+
+- https://bethanymarkowski.com/faq/
+- https://bethanymarkowski.com/bethany-markowski-case/
+
 ## Reconstructed March 2–4 chronology
 
 This chronology intentionally distinguishes independently supported events, agency-attributed chronology, family statements, and the father's reported account. A timestamp appearing here does not mean Trace-TN considers every part of the associated account independently verified.
@@ -221,7 +238,8 @@ This chronology intentionally distinguishes independently supported events, agen
 | March 2–3, 2001 | Bethany travels to Little Rock, Arkansas with her father | SRC0001, SRC0002, SEC0003, SEC0004 | **Trip itself strongly supported.** Current FBI and NCMEC records both refer to the Little Rock trip; later reporting supplies the weekend sequence. |
 | March 3, 2001, about 10:00 p.m. | Reported departure from Little Rock | SEC0003 | **Father-reported time relayed through TBI.** WBBJ says TBI reported that Bethany's father said they left Little Rock around 10 p.m. This is not treated as an independently observed departure time. |
 | March 4, 2001, about 9:30 a.m. | Reported return to Gleason | SEC0003 | **TBI-attributed chronology.** WBBJ reports the return to Gleason at about 9:30 a.m. An independently retrieved primary record exposing this timestamp has not been located. |
-| March 4, 2001, 9:38 a.m. | Bethany's mother reports speaking with Bethany by phone | SEC0004 | **Direct family statement.** The exact timestamp is consistent in later public accounts but has not been independently verified from a located public phone record or agency publication. |
+| March 4, 2001, 9:38 a.m. | Bethany's mother reports speaking with Bethany by phone | SEC0004 | **Direct family statement preserved in established journalism.** The exact timestamp has not been independently verified from a located public phone record or agency publication. Trace-TN does not label this the last confirmed contact because a potentially later 12:12 p.m. call remains an unresolved research lead. |
+| March 4, 2001, 12:12 p.m. | Reported later phone contact with Bethany | Research lead only | **Not yet promoted to evidence.** A family-run case project and later independent compilations say Bethany spoke with her sister on her father's cell phone and that the call registered near Natchez Trace State Park. No sufficiently strong underlying record or established-journalism verification was located in this pass. |
 | March 4, 2001, approximately 1:30–2:30 p.m. | Conflicting reported arrival times for Old Hickory Mall / Jackson | SEC0003, SEC0004 | **Father-reported chronology with conflicting times.** WBBJ's TBI-attributed account says he stated about 2:30 p.m.; in his 2018 interview he recalled about 1:30–2:00 p.m. |
 | March 4, 2001, afternoon | Father-reported account that Bethany went toward/into the mall while he remained with the van | SRC0001, SRC0003, SRC0005, SEC0003, SEC0004 | **Attributed account, not independently corroborated placement of Bethany.** TBI's own current wording says she was `reported by her father` to have been last seen at the mall. |
 | March 4, 2001, by 5:00 p.m. | Scheduled return/exchange is missed | SEC0003, SEC0004 | **Family-account component of the chronology.** Bethany's mother described expecting the return at 5 p.m. and contacting the relative handling the exchange when Bethany had not arrived. |
@@ -234,6 +252,8 @@ This chronology intentionally distinguishes independently supported events, agen
 An independent missing-person research site, We The Missing, reproduces images it identifies as a Jackson Police Department missing poster and *The Jackson Sun* articles dated March 6, March 7, and March 11, 2001. The reproduced JPD poster appears to contain additional times, including an approximately 3:45 p.m. wake time, approximately 5:15 p.m. mall-security contact, and police contact around mall closing. It also appears to contain a March 5 date error for an event that occurred Sunday, March 4.
 
 Trace-TN has not located those original artifacts in a current JPD archive or directly retrievable *Jackson Sun* archive. Their images are therefore treated as **retrieval leads**, not as independent primary evidence. The additional timestamps are not promoted into the verified chronology unless the underlying artifact can be independently authenticated or an established source preserves the same information with clear attribution.
+
+The phone-contact pass also located a family-run case project that describes a 9:38 a.m. home-phone call and a later 12:12 p.m. cell-phone call involving Bethany. The project attributes additional verification to caller ID, law enforcement, and cell-site records, but Trace-TN has not located the underlying records or a sufficiently independent authoritative publication exposing them. These details remain retrieval targets rather than established facts.
 
 ## Discrepancies, corrections, and evolving understanding
 
@@ -261,6 +281,13 @@ Trace-TN has not located those original artifacts in a current JPD archive or di
 - **Status:** unresolved / account variation
 - **Notes:** These differences may reflect changing recollection, summarization, or different definitions of the relevant interval. Trace-TN does not select one timing as authoritative without a stronger contemporaneous record.
 
+### DIS0004 — Which March 4 phone contact is the latest supportable contact with Bethany?
+
+- **9:38 a.m. account:** Bethany's mother directly told established media that she spoke with Bethany at 9:38 a.m. (SEC0004)
+- **12:12 p.m. account:** A family-run case project and later independent compilations state that Bethany later spoke with her sister on her father's cell phone and associate that call with a Natchez Trace-area cell-site record.
+- **Status:** unresolved / provenance gap
+- **Notes:** Trace-TN has not located the underlying phone or cell-site records or a sufficiently strong independent publication verifying the 12:12 p.m. account. The 9:38 a.m. call is therefore better sourced publicly, but it should not be labeled Bethany's `last confirmed contact` while the potentially later call remains unresolved.
+
 ## Public-source coverage gaps
 
 - No current primary source located in this pass formally identifies the present lead investigative agency. TBI is the strongest current public case contact because its own current Bethany entry and NCMEC both direct information to TBI, but Trace-TN does not convert tip routing into a formal `lead agency` claim.
@@ -268,6 +295,7 @@ Trace-TN has not located those original artifacts in a current JPD archive or di
 - The strongest located public sources do not establish the exact clock time at which Bethany was formally reported missing to law enforcement on March 4, 2001.
 - No located primary publication exposes the complete March 2–4 investigative chronology or the underlying phone, dispatch, security, or interview records.
 - Established journalism directly quotes TBI saying the mall account was not corroborated, but Trace-TN has not located a case-specific TBI/JPD primary publication documenting the surveillance review itself.
+- No located primary record or sufficiently independent established-journalism source verifies the reported 12:12 p.m. call with Bethany or the associated Natchez Trace-area cell-site claim.
 - Independent archives reproduce what appear to be a JPD missing poster and March 2001 *Jackson Sun* clippings, but the original artifacts have not yet been independently retrieved and authenticated by Trace-TN.
 - The NamUs static page confirms MP4238 but did not render detailed case fields in this retrieval.
 
@@ -298,9 +326,9 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ### OBS0004 — A chronology should classify the evidence type behind each timestamp
 
-- **Observation:** The March 2–4 public timeline mixes TBI-attributed chronology, a father's reported account, family recollection, current agency summaries, and later investigator statements. Those sources do not all establish events in the same way.
-- **Based on:** SRC0001–SRC0005, SEC0001–SEC0004
-- **Why it may matter:** Treating every timestamp as equally verified can create a false sense of precision. Trace-TN should preserve whether a time is independently supported, agency-attributed, family-reported, or part of a disputed account.
+- **Observation:** The March 2–4 public timeline mixes TBI-attributed chronology, a father's reported account, family recollection, current agency summaries, later investigator statements, and lower-provenance phone-contact claims. Those sources do not all establish events in the same way.
+- **Based on:** SRC0001–SRC0005, SEC0001–SEC0004, and the phone-contact research leads
+- **Why it may matter:** Treating every timestamp as equally verified can create a false sense of precision. Trace-TN should preserve whether a time is independently supported, agency-attributed, family-reported, disputed, or only a retrieval lead.
 - **Status:** Source-supported methodological observation; no template change required.
 
 ### OBS0005 — Reputable secondary reporting can preserve an agency finding absent from a located primary publication
@@ -310,7 +338,14 @@ A gap in these public sources is not evidence that the underlying investigation 
 - **Why it may matter:** The protocol already permits reputable secondary reporting to preserve attributed official statements when the underlying primary publication is unavailable. This case demonstrates why that distinction is useful.
 - **Status:** Source-supported methodological observation.
 
-### OBS0006 — Historical juvenile cases can be researched without building a child or family dossier
+### OBS0006 — A plausible later contact should prevent premature `last confirmed contact` labeling
+
+- **Observation:** The 9:38 a.m. call is preserved in established journalism as a direct family statement, while a family-run project reports a later 12:12 p.m. call that Trace-TN has not yet independently verified.
+- **Based on:** SEC0004 and the phone-contact verification pass
+- **Why it may matter:** Calling the earlier event the `last confirmed contact` would imply that later-contact evidence has been ruled out or discredited. The public record available to Trace-TN does not support that conclusion.
+- **Status:** Source-supported methodological observation.
+
+### OBS0007 — Historical juvenile cases can be researched without building a child or family dossier
 
 - **Observation:** The core public record can be documented using official missing-person identifiers, a restrained chronology, source discrepancies, current status, and public tip channels without reproducing unnecessary childhood, school, residential, medical, or family detail.
 - **Based on:** SRC0001–SRC0006 and the Trace-TN protocol
@@ -324,7 +359,7 @@ A gap in these public sources is not evidence that the underlying investigation 
 - Can the original *Jackson Sun* reporting from March 6, 7, and 11, 2001 be retrieved directly rather than through later reproductions?
 - Does TBI's exclusive contact listing on its current Bethany entry reflect formal lead-agency responsibility, or only current public tip routing?
 - Can a primary record establish the exact report time and independently verify the more precise March 4 timestamps preserved in later reporting?
-- Can underlying phone records or an authoritative agency statement verify the 9:38 a.m. call and any later March 4 calls without relying on family recollection or independent case compilations?
+- Can underlying phone records or an authoritative agency statement verify the 9:38 a.m. call and the reported 12:12 p.m. call, including any associated cell-site information?
 - Can the detailed NamUs fields for MP4238 be independently rendered and verified?
 - Is there an authoritative source that resolves the blue-versus-green eye-color discrepancy?
 - Are there later official TBI, JPD, or FBI case updates that materially change the disappearance chronology or investigative assessment?
@@ -338,6 +373,6 @@ A gap in these public sources is not evidence that the underlying investigation 
 - The father-reported mall account is preserved as an attributed account where TBI itself uses attribution.
 - The fact that TBI publicly said the mall account was uncorroborated is not converted into an accusation against any person or into a theory of what happened.
 - Current tip-routing information is not converted into an unsupported formal lead-agency designation.
-- Independent research reproductions are treated as retrieval leads rather than silently promoted to primary evidence.
+- Independent research reproductions and family-run case compilations are treated as retrieval leads when their underlying records cannot be independently verified.
 - No private contact information or unnecessary location precision is reproduced.
-- Every factual assertion in this pass is traceable to an identified source.
+- Every factual assertion in this pass is traceable to an identified source or explicitly labeled as a research lead.
