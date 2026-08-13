@@ -8,17 +8,14 @@ The goal is not to conduct amateur criminal investigations. The goal is to make 
 
 ## Current status
 
-Trace-TN has completed its initial three-case methodology pilot:
+Trace-TN has completed its initial three-case methodology pilot and its first post-pilot case:
 
-- CASE0001 — Layla Santanello
-- CASE0002 — Jennifer Wix
-- CASE0003 — Daniel James Dewey
+- CASE0001 — Layla Santanello — **Complete for now**
+- CASE0002 — Jennifer Wix — **Complete for now**
+- CASE0003 — Daniel James Dewey — **Complete for now**
+- CASE0004 — Bethany Leanne Markowski — **Complete for now**
 
-All three are currently marked **Complete for now** for Trace-TN research purposes. That label describes the current research pass, not the status of the underlying missing-person investigation.
-
-Active post-pilot research:
-
-- CASE0004 — Bethany Leanne Markowski — **Active research**
+**Complete for now** describes the current Trace-TN research pass, not the status of the underlying missing-person investigation. A case can be reopened when a material new primary source, authoritative update, or previously inaccessible archival record becomes available.
 
 CASE0004 is the project's first historical juvenile-at-disappearance case. The scope was expanded narrowly to allow cases in which the missing person would now be an adult and remains publicly listed as missing by an official source. Current minors remain out of scope for v0.1.
 
@@ -28,7 +25,7 @@ The methodology remains intentionally stable unless a later case exposes a genui
 
 The reader-facing static site lives in [`docs/`](docs/) and uses Bootstrap 5.3.8 with a small project-specific stylesheet.
 
-The public site is intentionally separate from the research files. Case pages are curated public renderings rather than verbatim copies of working research notes. Active research does not need to be published until the evidence record is mature enough for responsible presentation.
+The public site is intentionally separate from the research files. Case pages are curated public renderings rather than verbatim copies of working research notes. A completed research record does not need to be published until it has been separately reviewed for responsible public presentation.
 
 To publish with GitHub Pages using branch publishing:
 
