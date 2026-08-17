@@ -71,6 +71,11 @@ body {
   color: #214f51;
 }
 
+.status-queued {
+  background: #eef2f5;
+  color: #46515c;
+}
+
 .source-primary {
   background: #e9eefb;
   color: #25447a;
