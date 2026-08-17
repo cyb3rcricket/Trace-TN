@@ -17,7 +17,8 @@
     </button>
     <div class="collapse navbar-collapse" id="mainNav">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Cases</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#cases">Reviewed cases</a></li>
+        <li class="nav-item"><a class="nav-link" href="research-queue.html">Research queue</a></li>
         <li class="nav-item"><a class="nav-link" href="methodology.html">Methodology &amp; ethics</a></li>
       </ul>
     </div>
@@ -31,7 +32,8 @@
     <p class="fs-3 mb-3">An Open Evidence Project for Tennessee Missing Persons</p>
     <p class="lead lead-narrow text-secondary mb-4">Trace-TN organizes, compares, and preserves publicly available information about missing-person cases connected to Tennessee. The goal is to make the public record easier to understand without turning uncertainty into speculation.</p>
     <div class="d-flex flex-wrap gap-2">
-      <a class="btn btn-dark" href="#cases">Browse cases</a>
+      <a class="btn btn-dark" href="#cases">Reviewed cases</a>
+      <a class="btn btn-outline-dark" href="research-queue.html">Browse research queue</a>
       <a class="btn btn-outline-secondary" href="methodology.html">How the research works</a>
     </div>
   </div>
@@ -42,11 +44,11 @@
     <div class="container">
       <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
         <div>
-          <div class="site-kicker mb-2">Reviewed cases</div>
-          <h2 class="h1 mb-1">Cases</h2>
-          <p class="text-secondary mb-0">Each page separates official sources, attributed reporting, corrections, unresolved gaps, and researcher observations.</p>
+          <div class="site-kicker mb-2">Full evidence passes</div>
+          <h2 class="h1 mb-1">Reviewed cases</h2>
+          <p class="text-secondary mb-0">Each completed page separates official sources, attributed reporting, corrections, unresolved gaps, and researcher observations.</p>
         </div>
-        <span class="status-pill status-complete">4 cases complete for now</span>
+        <span class="status-pill status-complete">4 complete for now</span>
       </div>
 
       <div class="row g-4">
@@ -115,6 +117,22 @@
 
   <section class="py-5 bg-light border-top border-bottom">
     <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-8">
+          <div class="site-kicker mb-2">Research queue</div>
+          <h2 class="h2">52 additional cases are queued for review</h2>
+          <p class="mb-3">These preliminary listings come from the candidate registry and have not yet received a full Trace-TN source-by-source evidence pass. Public placeholders show only basic registry-level information and clearly mark the research as pending.</p>
+          <p class="text-secondary mb-0">Internal research-priority scores stay in GitHub. The public site does not rank missing people or present intake notes as established facts.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-dark" href="research-queue.html">Browse the 52-case queue →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
       <div class="row g-4 align-items-start">
         <div class="col-lg-7">
           <div class="site-kicker mb-2">What Trace-TN does</div>
@@ -135,7 +153,10 @@
 <footer class="py-4 mt-5">
   <div class="container small d-flex flex-column flex-md-row justify-content-between gap-2">
     <span>Trace-TN · Evidence-first public research</span>
-    <a href="methodology.html">Methodology &amp; ethics</a>
+    <div class="d-flex gap-3">
+      <a href="research-queue.html">Research queue</a>
+      <a href="methodology.html">Methodology &amp; ethics</a>
+    </div>
   </div>
 </footer>
 
