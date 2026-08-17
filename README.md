@@ -21,11 +21,34 @@ CASE0004 is the project's first historical juvenile-at-disappearance case. The s
 
 The methodology remains intentionally stable unless a later case exposes a genuinely new evidence, safety, or reproducibility problem.
 
+## Candidate registry and research queue
+
+Trace-TN now maintains a structured intake and triage layer separately from completed CASE files.
+
+- [`data/candidates.csv`](data/candidates.csv) — source-of-truth candidate registry, including intake provenance, status uncertainty, and internal research-priority triage.
+- [`RESEARCH-QUEUE.md`](RESEARCH-QUEUE.md) — generated human-readable GitHub dashboard of the full candidate registry.
+- [`scripts/build-candidate-pages.py`](scripts/build-candidate-pages.py) — dependency-free generator for the internal dashboard and public research queue.
+- [`docs/research-queue.html`](docs/research-queue.html) — public placeholder index for candidates currently classified `strong` or `good` and not already represented by a completed Trace-TN CASE file.
+
+The internal research-priority score measures researchability, source quality, verification potential, project fit, and Trace-TN's ability to add useful organization. It is **not** a ranking of the importance of missing people and is not displayed on the public site.
+
+Public research-queue entries are intentionally limited. They are preliminary placeholders, not completed case records, and they do not automatically promote a candidate into a CASE file.
+
+To regenerate the queue after changing `data/candidates.csv`:
+
+```bash
+python3 scripts/build-candidate-pages.py
+```
+
+Do not hand-edit `RESEARCH-QUEUE.md` or `docs/research-queue.html`; update the CSV and regenerate.
+
 ## Public website
 
 The reader-facing static site lives in [`docs/`](docs/) and uses Bootstrap 5.3.8 with a small project-specific stylesheet.
 
-The public site is intentionally separate from the research files. Case pages are curated public renderings rather than verbatim copies of working research notes. A completed research record does not need to be published until it has been separately reviewed for responsible public presentation.
+The public site is intentionally separate from the research files. Completed case pages are curated public renderings rather than verbatim copies of working research notes. A completed research record does not need to be published until it has been separately reviewed for responsible public presentation.
+
+The public research queue is a separate preliminary layer. It exposes only basic registry-level information and clearly states that full source review is pending.
 
 To publish with GitHub Pages using branch publishing:
 
@@ -63,6 +86,6 @@ Information that may materially help locate a missing person should be provided 
 
 ## Development approach
 
-The research record remains the source of truth. The website is a public reading layer for reviewed material.
+The research record remains the source of truth. The website is a public reading layer for reviewed material plus a clearly separated preliminary research queue.
 
 Keep both sides simple until actual use demonstrates a need for additional data structures, automation, navigation, or tooling.
