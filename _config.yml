@@ -1,0 +1,12 @@
+# GitHub Pages currently builds from the repository root.
+# Keep the public site limited to the curated docs/ layer plus the root redirect.
+exclude:
+  - AGENTS.md
+  - CASE-TEMPLATE.md
+  - ETHICS.md
+  - PROTOCOL.md
+  - README.md
+  - RESEARCH-QUEUE.md
+  - cases
+  - data
+  - scripts
