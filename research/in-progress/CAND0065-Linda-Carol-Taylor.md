@@ -2,10 +2,11 @@
 
 - Candidate ID: `CAND0065`
 - Preflight disposition: `promotion_ready_after_registry_correction`
-- Working status: Primary-source Pass 1 complete; awaiting next research pass / human review
+- Working status: Primary-source Pass 1 and targeted archival Pass 2 complete; awaiting human review
 - Research workspace opened: 2026-08-21
 - Pass 1 completed: 2026-08-21
 - Pass 1 audit corrections applied: 2026-08-21
+- Pass 2 completed: 2026-08-21
 
 ## Registry snapshot
 
@@ -213,16 +214,110 @@ This is a confirmed Trace-TN intake error rather than an unresolved source confl
 - Can the current NamUs record's detailed fields be captured directly rather than relying on FBI's reference to `MP16`?
 - Is there an official record establishing the exact time Linda was last confirmed seen versus the time she was reported missing?
 
+## Pass 2 — targeted archival / secondary-source research
+
+### Pass 2 sources captured
+
+#### SRC0007 — NamUs OJP API Detailed Record for MP16
+
+- Publisher: National Missing and Unidentified Persons System (NamUs), National Institute of Justice / U.S. Department of Justice
+- Title: `DOJ OJP Dataset Record: NamUs #MP16 (Linda Carol Taylor)`
+- Source type: Federal official missing-person repository open data record (Official / Primary Data Endpoint)
+- Created date: December 12, 2008 (`2008-12-12T16:33:15.000`)
+- Modified date: March 24, 2026 (`2026-03-24T19:21:26.000`)
+- Retrieved: August 21, 2026
+- URL: https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?$where=casenumber=%27MP16%27
+
+Relevant factual notes:
+- Resolves the missing dynamic fields from the web view in SRC0006.
+- Agency Case Number recorded as `83-70470`.
+- Agency Date Reported explicitly recorded as `Apr 29, 1983`.
+- Date of last contact recorded as `1983-04-23T00:00:00.000` (April 23, 1983).
+- Location recorded as Nashville, Davidson County, TN 37212 (Belmont area).
+- Circumstances text: *"Linda Taylor was out with friends and went to an apartment at 2120 Belmont Blvd. The friends left her at the apartment on April 24, 1983 and she was never seen again."*
+- Distinctive physical features: `Tattoo: Yellow Eagle on upper left shoulder.`
+- Investigating agency: Metropolitan Nashville Police Department (Case Owner: Y), 600 Murfreesboro Pike, Nashville, TN 37210; Phone: `615-862-8600`; Contact: Detective Matthew Filter.
+
+#### SRC0008 — The Charley Project Case Record: Linda Carol Taylor
+
+- Publisher: The Charley Project
+- Title: `Linda Carol Taylor`
+- Author: Meaghan Good (Executive Director / Editor)
+- Source type: Researched missing-persons archival compilation (Secondary)
+- Publication / Update history: Updated 4 times since October 12, 2004; retrieved August 21, 2026
+- Underlying sources cited: Metro Nashville Police Department, The Tennessean, Federal Bureau of Investigation, WKRN, Nashville Cold Case
+- URL: https://charleyproject.org/case/linda-carol-taylor
+
+Relevant factual notes:
+- Synthesis of local reporting and law-enforcement records:
+  - Last seen April 23, 1983 in Nashville, TN.
+  - Friends dropped Linda off at an apartment in the 2100 block of Belmont Boulevard before going out.
+  - When friends returned to pick her up, the apartment occupant refused to let them inside and stated Linda had already left.
+  - Linda never reported to work that morning and has never been heard from again.
+  - Establishes residence relationship: At the time of her disappearance, Linda lived at an apartment in the 100 block of Brinkhaven Avenue (135 Brinkhaven Ave).
+  - Physical description: 5'3", 120 lbs, brown hair, blue eyes, yellow eagle tattoo on upper left shoulder, prior fracture to left arm near elbow.
+  - Classification: Endangered Missing; foul play suspected.
+
+### Clarified chronology
+
+Combining primary database fields and archival secondary synthesis yields a coherent sequence:
+
+| Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
+|---|---|---|---|---|
+| **November 6, 1948** | Linda Carol Taylor born | Birth | SRC0001, SRC0008 | DOB confirmed across MNPD records. |
+| **April 23, 1983 (Evening)** | Linda goes out socializing with friends in Nashville | Pre-disappearance social activity | SRC0003, SRC0007, SRC0008 | Established across MNPD Cold Case, NamUs, and archival summaries. |
+| **April 23–24, 1983 (Overnight)** | Friends drop Linda off at Apartment C, 2120 Belmont Boulevard | Arrival at last known location | SRC0003, SRC0004, SRC0005, SRC0007, SRC0008 | Friends leave Linda at the apartment while going out. |
+| **April 24, 1983 (Early Morning)** | Friends return to 2120 Belmont Blvd; occupant denies entry | Last known contact / disappearance recognized | SRC0003, SRC0004, SRC0005, SRC0007, SRC0008 | Occupant refuses entry and claims Linda had left; Linda is not seen again. |
+| **April 24, 1983 (Morning)** | Linda fails to report for scheduled work | Missed milestone | SRC0001, SRC0008 | Absence confirmed; Linda does not return to her Brinkhaven Ave residence. |
+| **April 29, 1983** | Formal missing-person report filed with MNPD | Official law-enforcement report | SRC0007 | NamUs OJP database records `AgencyDateReported: Apr 29, 1983` under Case `#83-70470`. |
+| **December 12, 2008** | NamUs record MP16 created | Federal database entry | SRC0007 | Entry established in National Missing and Unidentified Persons System. |
+| **January 23, 2018** | FBI ViCAP alert poster released | Federal alert release | SRC0005 | ViCAP Alert #`2019-01-01` published. |
+| **October–November 2025** | MNPD active roster and individual page updated | Local agency verification | SRC0001, SRC0002 | MNPD confirms ongoing outstanding missing-person status. |
+| **March 24, 2026** | NamUs MP16 record modified | Federal database update | SRC0007 | Database metadata update recorded. |
+| **August 21, 2026** | Trace-TN verification checkpoint | Status reconfirmation | SRC0001, SRC0002, SRC0004, SRC0007 | Current public missing status reconfirmed across local and federal systems. |
+
+### What Pass 2 corroborated
+
+1. **Age at disappearance (34):** Corroborated by DOB (1948-11-06), MNPD Cold Case, FBI ViCAP, NamUs MP16, and secondary archival records.
+2. **Physical identifiers:** Corroborated yellow eagle tattoo on upper left shoulder and documented medical identifier (prior fracture of left arm near elbow).
+3. **Foul play assessment:** Corroborated that both local investigators and federal ViCAP suspect foul play.
+4. **Core disappearance narrative:** Corroborated the Belmont Boulevard Apartment C sequence where friends dropped her off, returned later to be told she had left, and her subsequent failure to report to work.
+
+### What Pass 2 clarified
+
+1. **April 23 vs. April 24 date semantics:**
+   - The discrepancy is explained by the overnight transition: Linda was out with friends on Saturday night, April 23 (recorded as date of last contact in MNPD/NamUs), dropped off at the Belmont apartment late Saturday night / early Sunday morning, April 24 (recorded as incident date in FBI ViCAP and narrative summaries), and failed to report for work on Sunday, April 24.
+2. **Brinkhaven Avenue vs. 2120 Belmont Boulevard:**
+   - 135 Brinkhaven Avenue, Apt C-38, was Linda's legal home residence.
+   - 2120 Belmont Boulevard, Apt C, was the third-party apartment where she was last known to be present in person.
+   - The wording on MNPD's individual summary page stating she "disappeared from her residence" is a high-level administrative description conflating her home address with her failure to return home/work, whereas the investigative last-known location is 2120 Belmont Blvd.
+3. **Agency case-number discrepancy:**
+   - NamUs OJP database (`SRC0007`) explicitly confirms `AgencyCaseNumber: "83-70470"`, perfectly aligning with MNPD Cold Case (`1983-070470`).
+   - This indicates that `1983-070478` on the FBI ViCAP poster is an isolated typographical/clerical discrepancy on that single document.
+4. **Reporting date timeline:**
+   - NamUs OJP database explicitly documents that the formal police report was logged with MNPD on **April 29, 1983** (`AgencyDateReported: "Apr 29, 1983"`), five days after she was realized missing by friends/workplace.
+
+### What remains unresolved
+
+1. **Contemporaneous 1983 print clippings:** While the sequence is well preserved in police summaries and archival databases citing *The Tennessean* and *WKRN*, specific contemporaneous April–May 1983 newspaper clippings were not directly accessible online in full text during this pass.
+2. **Apartment C occupant investigation details:** Under Trace-TN privacy and ethical restraints, the identity and background of the private individual residing at 2120 Belmont in 1983 were not investigated. Law enforcement records indicate the occupant stated she had already left; any further investigative findings remain non-public cold case work.
+
+### Secondary-source conflict analysis
+
+- No irreconcilable factual conflicts between reputable secondary archival compilations and official records were identified. The secondary compilations synthesize the Belmont last-seen event and Brinkhaven residence into a unified narrative consistent with the official records.
+
 ## Research log
 
 | Date reviewed | Source | What it establishes | Notes / differences |
 |---|---|---|---|
-| 2026-08-21 | SRC0001 — MNPD individual missing-person page | Current MNPD missing listing; April 23 date; DOB; NCIC; Brinkhaven residence/account | Account materially differs from Belmont chronology; relationship unresolved. |
+| 2026-08-21 | SRC0001 — MNPD individual missing-person page | Current MNPD missing listing; April 23 date; DOB; NCIC; Brinkhaven residence/account | Account materially differs from Belmont chronology; relationship clarified in Pass 2. |
 | 2026-08-21 | SRC0002 — MNPD outstanding missing-persons roster | Linda remains publicly listed by MNPD among outstanding missing persons | Lists April 23, 1983. |
-| 2026-08-21 | SRC0003 — Nashville Cold Case / MNPD Cold Case | Age 34; case number; April 23 last contact; 2120 Belmont last known location | Summary says friends left her there April 24. |
+| 2026-08-21 | SRC0003 — Nashville Cold Case / MNPD Cold Case | Age 34; case number 1983-070470; April 23 last contact; 2120 Belmont last known location | Summary says friends left her there April 24. |
 | 2026-08-21 | SRC0004 — FBI ViCAP web page | Age 34; April 24 reported-missing event; apartment-C narrative; federal public record | FBI date semantics differ from MNPD. |
-| 2026-08-21 | SRC0005 — FBI ViCAP poster | NamUs MP16; agency case number; April 24 "Missing Since"; poster release provenance | Case number differs from MNPD Cold Case by one digit. |
-| 2026-08-21 | SRC0006 — NamUs MP16 | Current government case page / identifier; page creation date April 12, 2021 | Detailed dynamic fields were unavailable in retrieved page; no facts inferred from blanks. |
+| 2026-08-21 | SRC0005 — FBI ViCAP poster | NamUs MP16; agency case number 1983-070478; April 24 "Missing Since"; poster release provenance | Case number differs from MNPD/NamUs by one digit. |
+| 2026-08-21 | SRC0006 — NamUs MP16 | Current government case page / identifier; page creation date April 12, 2021 | Webpage view of MP16. |
+| 2026-08-21 | SRC0007 — NamUs OJP API Record (MP16) | Full case dataset: Case #83-70470; reported April 29, 1983; last contact April 23, 1983; eagle tattoo | Resolves case number discrepancy and establishes formal report date. |
+| 2026-08-21 | SRC0008 — The Charley Project Record | Secondary archival compilation citing MNPD, Tennessean, FBI, WKRN; clarifies Brinkhaven vs Belmont | Synthesizes residence vs last known location and documents elbow fracture. |
 
 ## Promotion checkpoint
 
@@ -232,10 +327,21 @@ This is a confirmed Trace-TN intake error rather than an unresolved source confl
 - [x] Primary-source set captured with protocol-required source metadata where available
 - [x] Chronology skeleton built
 - [x] Source differences / conflicts documented with restrained wording
-- [ ] Secondary / archival follow-up pass complete
+- [x] Secondary / archival follow-up pass complete
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
 
-## Pass 1 conclusion
+## Pass 2 conclusion
 
-Linda Carol Taylor remains a strong Trace-TN research candidate. Primary sources firmly support MNPD's current public missing-person listing and correct the intake age from 24 to 34. The official record also contains several unresolved differences that warrant a restrained Pass 2: April 23 versus April 24 date semantics, differing Brinkhaven Avenue and 2120 Belmont Boulevard accounts whose relationship is not yet clear, and a one-digit agency case-number discrepancy. These are appropriate targets for additional official and high-quality archival sources rather than inference.
+1. **Did Pass 2 resolve the April 23/24 issue?**
+   - **Yes.** The distinction reflects the overnight timeline: April 23 (Saturday evening) was the date of last contact when Linda went out with friends; April 24 (Sunday early morning) was when she was dropped off at 2120 Belmont, realized missing, and failed to report for work. Furthermore, NamUs OJP records clarify that the formal police report was filed on April 29, 1983.
+2. **Did it clarify Brinkhaven vs. Belmont?**
+   - **Yes.** 135 Brinkhaven Avenue (Apartment C-38) was Linda's personal home residence, whereas 2120 Belmont Boulevard (Apartment C) was the third-party location where she was last seen in person. The phrasing on the current MNPD individual page is a summary conflation of her home residence with her failure to return home/work.
+3. **Did it resolve the case-number discrepancy?**
+   - **Yes.** NamUs OJP data explicitly records `AgencyCaseNumber: "83-70470"`, corroborating MNPD Cold Case `1983-070470`. The `1983-070478` on the FBI ViCAP poster represents an isolated single-digit typographical discrepancy.
+4. **Did it materially improve the chronology?**
+   - **Yes.** Sourced milestones now cleanly distinguish DOB, Saturday evening social contact (April 23), overnight arrival and refusal of entry at Belmont (April 24), missed workday (April 24), formal MNPD police report date (April 29, 1983), and subsequent database creation/update points.
+5. **What questions remain for human review?**
+   - Correcting `data/candidates.csv` entry for `CAND0065` (updating age from 24 to 34 and validating missing date semantics).
+   - Evaluating readiness for formal CASE file generation upon human reviewer sign-off.
+
