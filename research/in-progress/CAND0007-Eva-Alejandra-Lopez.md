@@ -5,6 +5,7 @@
 - Working status: Primary Source Pass 1 complete (primary-source foundation and timeline skeleton established; secondary source review pending)
 - Research workspace opened: 2026-08-21
 - Last verified: August 21, 2026
+- Pass 1 audit corrections applied: 2026-08-21
 
 ## Registry snapshot
 
@@ -20,7 +21,7 @@
   - NCMEC: `1255161`
   - NCIC Number: `M132841724` (`NIC#M132841724`)
   - Winchester Police Department Case Number: `2015-52474`
-- Current documented law-enforcement status: Active Missing Child / Active Tennessee Endangered Child Alert (reconfirmed August 21, 2026 via TBI and NamUs)
+- Current public missing status: TBI currently maintains Eva's juvenile-disappearance case on its `Active Missing Child Alerts` roster under `Tennessee Endangered Child Alert`. Eva would now be an adult. NamUs currently maintains a published public case page for `MP38534`.
 
 ## Physical and descriptive profile
 
@@ -59,7 +60,8 @@
 - Publisher: Tennessee Bureau of Investigation / Winchester Police Department
 - Document / Page title: `MISSING CHILD / Endangered Runaway: EVA ALEJANDRA LOPEZ`
 - Source type: Official state/local law-enforcement alert poster (Official / Primary)
-- Published / Created: Initial alert dated September 25, 2015 (`09/25/2015`); PDF update metadata records April 30, 2026 (`2026-04-30T15:01:56-05:00`)
+- Document dating: Flyer displays `09/25/2015` and states that an Endangered Child Alert had been issued; the exact original alert-issuance date is not established by the flyer alone.
+- PDF metadata: Includes an April 30, 2026 timestamp (`2026-04-30T15:01:56-05:00`). This is preserved as file provenance only; Pass 1 does not establish whether it reflects a substantive case update, a re-export, or another document-system event.
 - Retrieved: August 21, 2026
 - URL: https://www.tn.gov/content/dam/tn/tbi/documents/missing-children/USTN_LOPEZWinchesterPD-UPDATE.pdf
 
@@ -69,7 +71,7 @@
 - Identifies NCIC number as `M132841724` (`NIC#M132841724`).
 - Documents disappearance: *"She was last seen on September 22, 2015 at her residence. Clothing and direction of travel is unknown."*
 - Documents official companion/warrant information: *"Eva is possibly in the company of 25 year old Avaro Gamez Martinez. Martinez is wanted for 6 counts of Aggravated Statutory Rape, NIC#W764426380."*
-- Documents issuing date on flyer as `09/25/2015` (`Tennessee 09/25/2015`).
+- Flyer displays the date `09/25/2015`; Pass 1 does not treat that date alone as proof of the exact original alert-issuance date.
 - Lists contact numbers: Winchester Police Department at `(931) 967-2331` and TBI at `1-800-TBI-FIND`.
 
 ### SRC0003 — NamUs Missing Person Case #MP38534
@@ -83,7 +85,7 @@
 - API Endpoint: https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?$where=lastname%20like%20%27%25Lopez%25%27%20and%20firstname%20like%20%27%25Eva%25%27
 
 **Relevant factual notes**
-- Record status: Published (Active missing person record).
+- Record status: Published.
 - Full legal name: `Eva Alejandra Lopez`.
 - Date of last contact recorded as `2015-09-22` (`September 22, 2015`).
 - Location: Winchester, Franklin County, Tennessee 37398.
@@ -99,12 +101,11 @@
 
 | Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
 |---|---|---|---|---|
-| **September 22, 2015** | Eva Alejandra Lopez last seen at her residence in Winchester, TN | Last confirmed in-person sighting | SRC0001, SRC0002, SRC0003 | TBI flyer states last seen at residence; clothing and direction of travel unknown. Date of last contact in NamUs. |
-| **September 25, 2015** | TBI issues Endangered Child Alert on behalf of Winchester Police Department | Alert issuance | SRC0002 | Flyer dated 09/25/2015; body text describes "East Tennessee Endangered Child Alert"; NCIC #`M132841724` recorded. |
+| **September 22, 2015** | Eva Alejandra Lopez is officially reported as last seen at her residence in Winchester, TN | Officially reported last-seen / last-contact event | SRC0001, SRC0002, SRC0003 | TBI flyer states she was last seen at her residence; clothing and direction of travel unknown. NamUs records this date as last contact. Pass 1 does not independently characterize the sighting as "confirmed." |
+| **By September 25, 2015** | Official TBI flyer states that an Endangered Child Alert had been issued on behalf of Winchester Police Department | Alert documented | SRC0002 | Flyer displays `09/25/2015`, but the exact original alert-issuance date is not established by this document alone. NCIC #`M132841724` appears on the flyer. |
 | **June 9, 2017** | NamUs missing person record #MP38534 created | Federal database entry | SRC0003 | Initial NamUs record entry created; NCMEC case #`1255161` linked. |
 | **July 9, 2025** | NamUs record #MP38534 modified | Federal database update | SRC0003 | Metadata modification timestamp in NamUs. |
-| **April 30, 2026** | TBI PDF flyer updated / exported | State agency document update | SRC0002 | Embedded PDF metadata timestamp (`2026-04-30T15:01:56-05:00`). |
-| **August 21, 2026** | Active missing status reconfirmed | Verification checkpoint | SRC0001, SRC0003 | Eva remains actively listed on TBI's Active Missing Child Alerts roster and NamUs MP38534 remains published. |
+| **August 21, 2026** | Current public missing status rechecked | Verification checkpoint | SRC0001, SRC0003 | TBI continues to list Eva's juvenile-disappearance case on its Active Missing Child Alerts roster under Tennessee Endangered Child Alert; Eva would now be an adult. NamUs continues to publish MP38534. |
 
 ## Date semantics and source conflict analysis
 
@@ -114,7 +115,7 @@
 - **TBI Official Alert flyer body (`SRC0002`):** States *"An East Tennessee Endangered Child Alert has been issued for the Winchester Police Department..."*
 - **TBI Official Alert flyer header (`SRC0002`):** Displays `MISSING CHILD` and `Endangered Runaway`.
 - **Secondary reporting (e.g., WKRN 2024):** Grouped Eva Lopez under a general headline of unsolved "TN AMBER Alerts".
-- **Trace-TN disposition:** These terminology differences are preserved exactly with source attribution. In primary state records, the alert was issued as an Endangered Child Alert (and labeled Endangered Runaway on the poster header), rather than an AMBER Alert. Secondary grouping under AMBER Alerts appears to be a loose media categorization.
+- **Trace-TN disposition:** These terminology differences are preserved exactly with source attribution. Current primary TBI records classify Eva's case as an Endangered Child Alert, while the official poster also uses `Endangered Runaway`. Some secondary reporting has grouped the case under AMBER Alert coverage. Pass 1 does not establish whether an AMBER Alert was ever formally issued at another point; that remains a Pass 2 question.
 
 ### CON0002 — Companion and travel destination statements
 
@@ -133,24 +134,24 @@
 ## Primary-source coverage gaps
 
 1. **Exact date of birth (DOB):** The exact date of birth is not stated in the located official TBI flyer or NamUs record (both specify age 15 at disappearance on September 22, 2015).
-2. **Initial report timestamp:** The exact date and time the missing-person report was first filed with the Winchester Police Department (between September 22 and the September 25 alert issuance) is not specified in the primary summaries.
+2. **Initial report / alert chronology:** The exact date and time the missing-person report was first filed with the Winchester Police Department is not specified in the primary summaries. The official TBI flyer displays September 25, 2015 and says an Endangered Child Alert had been issued, but Pass 1 does not establish the exact original alert-issuance date.
 3. **Local agency web publication:** No case-specific Winchester Police Department webpage was located during Pass 1.
 4. **NCMEC public poster rendering:** The direct static URL for NCMEC poster #1255161 returned 404 during web retrieval, though the NCMEC case manager and identifier are verified via NamUs.
 
 ## Explicit Pass 2 research questions
 
 1. **Exact date of birth:** Can contemporaneous local reporting or official notices verify Eva's exact date of birth?
-2. **Disappearance and report chronology (Sept 22–25, 2015):** What do contemporaneous local news accounts record regarding when Winchester Police were first notified, when the initial search began, and when TBI was requested to issue the alert?
+2. **Disappearance, report, and alert chronology:** What do contemporaneous local news accounts or official notices establish about when Winchester Police were first notified, when the initial search began, when TBI was requested to issue an alert, and the exact date the Endangered Child Alert was issued?
 3. **Investigation of travel to Mexico / Companion warrants:** What did contemporaneous reporting or subsequent law-enforcement briefings report regarding the lead that Eva and her companion may have traveled toward Mexico?
-4. **Origin of secondary AMBER Alert references:** Did any official entity ever issue an AMBER Alert for Eva Lopez, or was the WKRN reference solely a loose media grouping of active missing-child alerts?
+4. **Origin of secondary AMBER Alert references:** Did any official entity ever issue an AMBER Alert for Eva Lopez, or did later secondary reporting group the case under AMBER Alert coverage without establishing a formal AMBER issuance?
 
 ## Research log
 
 | Date reviewed | Source | What it establishes | Notes / conflicts |
 |---|---|---|---|
-| 2026-08-21 | SRC0001 (TBI Active Alerts) | Reconfirms active listing under Tennessee Endangered Child Alert; missing Sept 22, 2015; age 15; Winchester, TN | Active status verified |
-| 2026-08-21 | SRC0002 (TBI PDF Flyer) | Reconfirms Endangered Child Alert / Endangered Runaway; issued 09/25/2015; NCIC #M132841724; companion details and warrant #W764426380 | Flyer dated 09/25/2015; PDF updated 2026-04-30 |
-| 2026-08-21 | SRC0003 (NamUs MP38534) | Full name Eva Alejandra Lopez; date of last contact 2015-09-22; age missing 15, current age 25; potential travel to Mexico; Winchester PD Case #2015-52474; NCMEC #1255161 | Created June 9, 2017; modified July 9, 2025; Detective Sgt Ronnie Durm |
+| 2026-08-21 | SRC0001 (TBI Active Alerts) | Reconfirms current TBI listing under Tennessee Endangered Child Alert; missing Sept 22, 2015; age missing 15; Winchester, TN | TBI roster remains current; Eva would now be an adult |
+| 2026-08-21 | SRC0002 (TBI PDF Flyer) | Reconfirms Endangered Child Alert / Endangered Runaway terminology; flyer displays 09/25/2015; NCIC #M132841724; companion details and warrant #W764426380 | Exact original alert-issuance date not established by flyer alone; April 30, 2026 PDF timestamp retained only as file provenance |
+| 2026-08-21 | SRC0003 (NamUs MP38534) | Full name Eva Alejandra Lopez; date of last contact 2015-09-22; age missing 15, current age listed as 25; potential travel to Mexico; Winchester PD Case #2015-52474; NCMEC #1255161 | Created June 9, 2017; modified July 9, 2025; Detective Sgt Ronnie Durm |
 
 ## Promotion checkpoint
 
@@ -158,10 +159,9 @@
 - [x] Historical-juvenile scope gate preliminarily satisfied (age 15 at disappearance in 2015; now adult)
 - [x] Current unresolved status re-verified for full pass (August 21, 2026)
 - [x] Primary-source set captured (TBI Active Alerts, TBI Official Flyer, NamUs MP38534)
-- [x] Minimal sourced chronology built (distinguishing residence sighting, alert issuance, database entries, and update checkpoints)
+- [x] Minimal sourced chronology built (distinguishing residence last-seen reporting, alert documentation, database entries, and verification checkpoints)
 - [x] Source conflicts and alert terminology variations documented without resolving by assumption
 - [x] Primary-source gaps and explicit Pass 2 research questions identified
 - [ ] Reputable secondary source review (Pass 2)
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
-
