@@ -99,7 +99,7 @@ While a hold is active:
 - do not publish the escalation record;
 - run `python3 scripts/check_escalation_holds.py` before public regeneration or publication work.
 
-`scripts/build-candidate-pages.py` also runs the escalation-hold check before writing public output. If an active hold exists, the generator exits without updating public files.
+Use `python3 scripts/build-public.py` as the canonical generated-public-output command. It runs the escalation-hold check before invoking the existing candidate-page generator, so an active hold stops generated public output before files are written.
 
 ## Storage
 
