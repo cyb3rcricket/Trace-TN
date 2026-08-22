@@ -4,7 +4,7 @@
 
 Trace-TN is an evidence-first research project for organizing and comparing publicly available information about missing people with a Tennessee nexus.
 
-The project records what sources say, preserves conflicting information, and highlights gaps or discrepancies for human review. It does not determine guilt, identify suspects, or replace law-enforcement investigations.
+The project records what sources say, preserves conflicting information, and highlights gaps or discrepancies for human review. It may also surface concrete source-backed connections that deserve special verification. It does not determine guilt, identify suspects, or replace law-enforcement investigations.
 
 ## v0.1 Scope
 
@@ -34,6 +34,26 @@ An in-scope adult case may make limited reference to a minor when that reference
 8. A gap in Trace-TN's accessible public evidence is not evidence of a gap in the underlying investigation.
 9. A court order, civil declaration, or other legal status does not automatically change a law-enforcement missing-person record to located or deceased. Legal/civil status and law-enforcement status must remain separate unless an authoritative source establishes otherwise.
 10. Court records may establish that a filing, order, judgment, or legal proceeding exists. Allegations contained in complaints, petitions, motions, affidavits, or other filings remain attributed allegations unless independently established by stronger evidence.
+
+## Potentially Material Connections and Escalation
+
+Trace-TN may notice a concrete connection while organizing public evidence. A potentially useful connection is still only a research observation until independently reviewed.
+
+When an observation meets the trigger criteria in `ESCALATION.md`, normal expansion and publication stop. A `review_required` escalation record must be created under `research/escalations/`, and the material defaults to a public-disclosure hold.
+
+During escalation review:
+
+- do not broaden research into suspects, relatives, associates, property records, private social accounts, or theory building;
+- restate the observation neutrally and identify the exact supporting sources;
+- separate source-backed facts from Trace-TN inference;
+- seek independent verification when reasonably available;
+- preserve uncertainty and source conflicts;
+- require human review before referral, clearance, or publication resumes;
+- use only an appropriate official investigating agency or tip channel if referral is warranted.
+
+An escalation does not mean investigators missed the information, that the observation is correct, or that a person is responsible for anything. It is a controlled verification and routing process.
+
+`review_required`, `referral_recommended`, and `referred` default to `Public disclosure hold: yes`. Public regeneration should not proceed while such a hold is active. The repository's publication-safety check is `python3 scripts/check_escalation_holds.py`; generated public queue output should use `python3 scripts/build-public.py`.
 
 ## Minimum Source Capture
 
