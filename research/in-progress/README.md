@@ -1,0 +1,24 @@
+# In-progress research
+
+This directory is Trace-TN's private working layer for candidates that have passed promotion preflight but have **not** yet become completed CASE records.
+
+Files here are intentionally keyed to `CAND` IDs. A candidate keeps its candidate identity while research is incomplete; a formal `CASE####` ID is assigned only when the project deliberately promotes the research into the case workflow.
+
+## Current working set
+
+- CAND0015 — Kevin Darryl Greene
+- CAND0065 — Linda Carol Taylor
+- CAND0107 — Tabitha Danielle Tuders
+- CAND0007 — Eva Alejandra Lopez
+
+## Rules for this directory
+
+- Working notes are provisional and may contain unresolved source conflicts.
+- Every factual claim should be tied to a source before it moves into a completed CASE file.
+- Preserve conflicting source claims instead of silently choosing one.
+- Do not add suspects, theories, accusations, private-person investigation, or unnecessary sensitive details.
+- Keep official/primary-source verification separate from secondary reporting.
+- Do not treat a working file as publication-ready.
+- When a candidate is formally promoted, create the next `CASE####` file from `CASE-TEMPLATE.md`, record the originating candidate ID, and preserve the candidate row for provenance.
+
+This directory is excluded from the public GitHub Pages build.
