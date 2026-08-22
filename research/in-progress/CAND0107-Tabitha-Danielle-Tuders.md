@@ -5,6 +5,7 @@
 - Working status: Primary Source Pass 1 complete (primary-source foundation and timeline skeleton established; secondary source review pending)
 - Research workspace opened: 2026-08-21
 - Last verified: August 21, 2026
+- Pass 1 audit corrections applied: 2026-08-21
 
 ## Registry snapshot
 
@@ -21,7 +22,7 @@
   - NCMEC: `961685` (NCMC961685)
   - NCIC: `M273183752`
   - MNPD Case Number: `03-179023`
-- Current documented law-enforcement status: Active Missing Person / Kidnappings and Missing Persons (reconfirmed August 21, 2026 via MNPD, FBI, NCMEC, and NamUs)
+- Current public missing status: MNPD currently lists Tabitha as missing and asks for public assistance; NCMEC currently labels her poster `MISSING`. The FBI currently publishes a `Kidnappings/Missing Persons` profile, and NamUs currently maintains a public `MP2026` case page.
 
 ## Physical and descriptive profile
 
@@ -38,7 +39,6 @@
   - Birthmark: Brown oval birthmark, approx. 1 1/2 inches in diameter, on right side of abdomen / stomach
   - Scars/Marks: Scar on her finger
   - Piercings: Both ears pierced
-- School connection: 13-year-old student at Bailey Middle School (Nashville, TN)
 - Age-progressed imagery:
   - NCMEC: Photo age-progressed to 34 years
   - NamUs: Photos age-progressed to 17 years and 19 years
@@ -55,7 +55,7 @@
 - URL: https://www.nashville.gov/departments/police/get-involved/missing-persons/tabitha-tuders
 
 **Relevant factual notes**
-- MNPD maintains an active listing for Tabitha Tuders under `Cold Case / Missing Persons (Police)`.
+- MNPD currently lists Tabitha Tuders under `Cold Case / Missing Persons (Police)` and asks for public assistance.
 - Displays `Missing since April 29, 2003` (and `4/29/2003`).
 - Displays `DOB: 2/15/1990`.
 - Displays `Age: 13`.
@@ -70,12 +70,12 @@
 - Publisher: Federal Bureau of Investigation (FBI)
 - Document / Page title: `TABITHA DANIELLE TUDERS — FBI`
 - Source type: Official federal law-enforcement missing-person record (Official / Primary)
-- Published / Updated: Active public FBI Wanted profile
+- Published / Updated: Current public FBI `Kidnappings/Missing Persons` profile; publication/update date not displayed
 - Retrieved: August 21, 2026
 - URL: https://www.fbi.gov/wanted/kidnap/tabitha-danielle-tuders
 
 **Relevant factual notes**
-- FBI maintains an active profile under `Kidnappings/Missing Persons`.
+- FBI currently publishes a profile for Tabitha under `Kidnappings/Missing Persons`.
 - Full Name: `TABITHA DANIELLE TUDERS`.
 - Displays `Date(s) of Birth Used: February 15, 1990`.
 - Displays `Place of Birth: Nashville, Tennessee`.
@@ -92,15 +92,15 @@
 - Publisher: National Center for Missing & Exploited Children (NCMEC)
 - Document / Page title: `Have you seen this child? Tabitha Danielle Tuders`
 - Source type: Official national missing child repository record (Official / Primary)
-- Published / Updated: Active public record (Case #`961685` / `NCMC961685`)
+- Published / Updated: Current public record (Case #`961685` / `NCMC961685`); publication/update date not displayed
 - Retrieved: August 21, 2026
 - URL: https://www.missingkids.org/poster/NCMC/961685/1
 
 **Relevant factual notes**
-- NCMEC maintains an active missing child poster for Tabitha Danielle Tuders.
+- NCMEC currently displays Tabitha Danielle Tuders under the status heading `MISSING`.
 - Identifies NCIC number as `M273183752`.
 - Displays `Missing Since: April 29, 2003`, `Location: Nashville, TN`.
-- Displays `Age Now: 36 Years Old` (based on Feb 15, 1990 DOB).
+- Displays `Age Now: 36 Years Old` (consistent with the official February 15, 1990 DOB published by MNPD and FBI).
 - Displays official age-progressed imagery: *"Tabitha's photo is shown age-progressed to 34 years."*
 - Circumstances text:
   > *"She was last seen at approximately 7 a.m. on April 29, 2003 at her home. Tabitha has a birthmark on her stomach, a scar on her finger, and her ears are pierced."*
@@ -111,43 +111,45 @@
 - Publisher: National Missing and Unidentified Persons System (NamUs), National Institute of Justice, U.S. Department of Justice
 - Document / Page title: `Missing Person / NamUs #MP2026`
 - Source type: Federal official missing-person repository (Official / Primary)
-- Published / Created: May 18, 2009 (`2009-05-18T10:43:42.000`); Modified: July 9, 2026 (`2026-07-09T19:09:40.000`)
+- Current public page: displays `Date Created: June 4, 2026`
+- OJP/API-derived metadata: includes `2009-05-18T10:43:42.000` and a modified timestamp of `2026-07-09T19:09:40.000`
+- Metadata treatment: the meaning of the public-page June 4, 2026 date versus the older OJP/API-derived 2009 timestamp is unresolved; Trace-TN does not treat May 18, 2009 as the public NamUs page creation date
 - Retrieved: August 21, 2026
 - URL: https://namus.nij.ojp.gov/missing-person-namus-mp2026
 - API Endpoint: https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?$where=lastname%20like%20%27%25Tuders%25%27
 
 **Relevant factual notes**
-- Record status: Published (Active missing person record).
+- NamUs currently maintains a published public case page for `MP2026`.
 - Full legal name: `Tabitha Danielle Tuders` (Nickname: `Boo`).
 - Identifiers: NamUs #`MP2026`, NCMEC Case #`961685`, MNPD Case #`03-179023`.
-- Date of last contact recorded as `2003-04-29T07:00:00.000` (April 29, 2003, approx. 7:00 a.m.).
+- Date of last contact recorded in the OJP/API-derived data as `2003-04-29T07:00:00.000` (April 29, 2003, approx. 7:00 a.m.).
 - Location: Nashville, Davidson County, Tennessee.
-- Demographics: Female, White / Caucasian, age missing 13, current age 36.
-- Physical: Height `61 inches` (`5'1"`), Weight `100 lbs`, Hair `Sandy` / `Sandy blonde`, Eyes `Blue`.
+- Demographics in the OJP/API-derived data: Female, White / Caucasian, age missing 13, current age 36.
+- Physical data: Height `61 inches` (`5'1"`), Weight `100 lbs`, Hair `Sandy` / `Sandy blonde`, Eyes `Blue`.
 - Distinctive features:
   - Birthmark: `Birthmark right side of abdomen, brown oval, about 1 1/2" diameter.`
   - Scar: `Scar on her finger`
   - Piercings: `Ears`
-- Images: Includes original photograph (age 13), age-progression to 17 years (uploaded May 18, 2009), and age-progression to 19 years (uploaded Aug 18, 2010).
-- Circumstances of disappearance text:
+- Images in the OJP/API-derived data include an original photograph and age-progression entries to 17 years and 19 years; associated historical metadata includes May 18, 2009 and August 18, 2010 dates.
+- Circumstances of disappearance text in the OJP/API-derived data:
   > *"Tabitha was last seen at approximately 7 a.m. on April 29, 2003 at her home. Tabitha has a birthmark on her stomach, a scar on her finger, and her ears are pierced."*
-- Investigating agency: Metropolitan Nashville Police Department (Case Owner: Y), 600 Murfreesboro Pike, Nashville, TN 37210; Phone: `615-862-8600`; Contact: Detective Matthew Filter.
-- Case Contributor: NCMEC Case Manager Brenda L. Galarza.
+- Investigating agency data identifies Metropolitan Nashville Police Department (Case Owner: Y), 600 Murfreesboro Pike, Nashville, TN 37210; Phone: `615-862-8600`; Contact: Detective Matthew Filter.
+- Case Contributor data identifies NCMEC Case Manager Brenda L. Galarza.
 
 ## Minimal sourced chronology
 
 | Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
 |---|---|---|---|---|
 | **February 15, 1990** | Tabitha Danielle Tuders born in Nashville, TN | Birth | SRC0001, SRC0002, SRC0003, SRC0004 | Confirmed by DOB across all primary records. |
-| **April 29, 2003, approx. 7:00 a.m.** | Last confirmed sighting of Tabitha at her residence in Nashville, TN | Last confirmed in-person sighting | SRC0001, SRC0002, SRC0003, SRC0004 | NCMEC and NamUs record approximately 7 a.m.; FBI notes early morning at her residence. |
+| **April 29, 2003, approx. 7:00 a.m.** | Last confirmed sighting of Tabitha at her residence in Nashville, TN | Last confirmed in-person sighting | SRC0001, SRC0002, SRC0003, SRC0004 | NCMEC and NamUs-derived data record approximately 7 a.m.; FBI notes early morning at her residence. |
 | **April 29, 2003 (Morning)** | Tabitha leaves residence on her way to board the school bus | Departure from residence | SRC0002 | FBI states she left the house on her way to board the school bus. |
 | **April 29, 2003 (Morning)** | Tabitha fails to board school bus and does not arrive at Bailey Middle School | Missed event / disappearance realized | SRC0001, SRC0002 | FBI states she never got on the bus and did not arrive at school; MNPD notes her enrollment at Bailey Middle School. |
-| **April 29, 2003** | Disappearance formally reported to Metropolitan Nashville Police Department | Missing person report | SRC0001, SRC0004 | Assigned MNPD Case #`03-179023` and NCIC #`M273183752`. |
-| **May 18, 2009** | NamUs record created and initial age-progression uploaded | Federal database entry | SRC0004 | Case entered into NamUs as MP2026; NCMEC case contributor assigned. |
-| **August 18, 2010** | Age-progression to 19 years uploaded to NamUs | Federal database update | SRC0004 | Age-progression completed 09/03/2009 uploaded. |
+| **April 29, 2003** | Current official records identify this as Tabitha's disappearance / missing-since date | Case-date milestone | SRC0001, SRC0002, SRC0003, SRC0004 | The current Pass 1 sources establish the disappearance date but do not establish the exact formal report time or when MNPD/NCIC identifiers were assigned. |
+| **May 18, 2009 / June 4, 2026** | NamUs creation-date metadata differs between OJP/API-derived data and the current public page | Federal database metadata | SRC0004 | OJP/API-derived metadata includes a May 18, 2009 timestamp; the current NamUs public page displays `Date Created: June 4, 2026`. Meaning of the difference is unresolved. |
+| **August 18, 2010** | OJP/API-derived NamUs data associates an age-progression entry with this date | Federal database/image metadata | SRC0004 | Historical age-progression metadata preserved without treating it as the public page creation date. |
 | **October 17, 2025** | MNPD cold case / missing persons webpage updated | Local agency verification | SRC0001 | Page update timestamp recorded on official Nashville.gov portal. |
-| **July 9, 2026** | NamUs record MP2026 modified | Federal database update | SRC0004 | Metadata update recorded in NamUs repository. |
-| **August 21, 2026** | Active missing-person status reconfirmed | Verification checkpoint | SRC0001, SRC0002, SRC0003, SRC0004 | Tabitha remains actively listed as missing across MNPD, FBI, NCMEC, and NamUs. |
+| **July 9, 2026** | OJP/API-derived NamUs data records a modified timestamp for MP2026 | Federal database metadata | SRC0004 | Preserved as API-derived metadata; not treated as proof of a substantive case update. |
+| **August 21, 2026** | Current public missing status rechecked | Verification checkpoint | SRC0001, SRC0002, SRC0003, SRC0004 | MNPD currently lists Tabitha as missing and asks for public assistance; NCMEC labels her `MISSING`. FBI and NamUs continue to publish public missing-person records. |
 
 ## Date semantics and source conflict analysis
 
@@ -155,21 +157,21 @@
 
 - **MNPD account:** Lists height as `4'9"` (57 inches). (SRC0001)
 - **FBI account:** Lists height as `5'1"` (61 inches) at the time of her disappearance. (SRC0002)
-- **NamUs account:** Lists height as `61 inches` (`5'1"`). (SRC0004)
+- **NamUs account:** Lists height as `61 inches` (`5'1"`) in the OJP/API-derived record. (SRC0004)
 - **Trace-TN disposition:** Preserved as an unresolved discrepancy between official local and federal records. Trace-TN does not select one measurement over the other.
 
 ### CON0002 — Disappearance age vs. secondary-source variations
 
-- **Primary source baseline:** All primary records (MNPD, FBI, NCMEC, NamUs) and the verified DOB (February 15, 1990) establish that Tabitha was 13 years old at the time of her disappearance on April 29, 2003. (SRC0001, SRC0002, SRC0003, SRC0004)
-- **Secondary reporting variation:** Preflight identified that some secondary media accounts have described her as 12 years old.
-- **Trace-TN disposition:** Primary record is unanimous on age 13 (and DOB 2/15/1990). Secondary age 12 mentions are classified as secondary reporting errors or date-reference discrepancies to be cataloged in Pass 2.
+- **Primary source baseline:** MNPD and FBI directly support DOB February 15, 1990 and age 13 at disappearance; NCMEC and NamUs-derived data are consistent with age 13. (SRC0001, SRC0002, SRC0003, SRC0004)
+- **Secondary reporting variation:** Preflight identified that some secondary media accounts reportedly describe her as 12 years old.
+- **Trace-TN disposition:** Current primary official records support age 13. The origin and meaning of the reported age-12 variation has not yet been examined and remains a Pass 2 question; it is not classified as an error at Pass 1.
 
 ### CON0003 — Morning departure wording and bus stop context
 
 - **FBI record:** Specifically states: *"She left the house on her way to board the school bus, but never got on the bus and did not arrive at school."* (SRC0002)
 - **MNPD record:** States: *"disappearance of 13-year-old Tabitha Tuders, a student at Bailey Middle School."* (SRC0001)
-- **NCMEC & NamUs records:** State: *"She was last seen at approximately 7 a.m. on April 29, 2003 at her home."* (SRC0003, SRC0004)
-- **Trace-TN disposition:** The specific detail that she left her home to board the school bus and never boarded is uniquely documented in the primary record by the FBI profile. MNPD establishes her enrollment at Bailey Middle School. NCMEC and NamUs establish the approx. 7:00 a.m. time at her home.
+- **NCMEC & NamUs-derived records:** State that she was last seen at approximately 7 a.m. on April 29, 2003 at her home. (SRC0003, SRC0004)
+- **Trace-TN disposition:** The specific detail that she left her home to board the school bus and never boarded is uniquely documented in the current primary record by the FBI profile. MNPD establishes her enrollment at Bailey Middle School. NCMEC and NamUs-derived data establish the approx. 7:00 a.m. home sighting.
 
 ## Administrative and reward notes
 
@@ -187,23 +189,23 @@
 1. **Specific street address of residence / bus stop:** Primary official profiles state "at her residence in Nashville" or "at her home", but do not specify the street name in their public narrative (secondary reporting identifies Lillian Street in East Nashville; to be evaluated in Pass 2).
 2. **Subsequent reported sightings:** Primary profiles do not include details of reported neighborhood or out-of-county sightings; whether law enforcement assessed later sightings as credible, unconfirmed, or investigative leads remains a target for secondary/archival Pass 2.
 3. **No case-specific TBI record located:** No case-specific TBI record was located during Pass 1 on `tn.gov/tbi`.
-4. **Initial report timestamp:** The exact clock time on April 29, 2003 when the formal missing-person report was received by MNPD is not recorded in the public primary profiles.
+4. **Formal report timing:** The current Pass 1 sources do not establish the exact clock time of the initial MNPD report, and this pass does not treat the April 29 disappearance date as proof of the precise report time or identifier-assignment time.
 
 ## Explicit Pass 2 research questions
 
 1. **Street-level disappearance location:** Can contemporaneous or reputable secondary news reporting verify the specific residential block / street (e.g., Lillian Street) and the specific bus stop location Tabitha was headed toward on April 29, 2003?
 2. **Investigation of reported sightings:** What do reputable contemporaneous and archival news reports record regarding initial searches, reported neighborhood sightings, or subsequent leads (e.g., gas station sightings, out-of-county searches), and how did MNPD / FBI characterize their investigative validity?
 3. **Total combined reward fund:** How did the reward evolve over time (e.g., community funds, Crime Stoppers, TBI contributions) alongside the FBI's $50,000 reward?
-4. **Secondary age-12 discrepancy origins:** Which specific secondary articles published the age 12 claim and what explains the error given the unanimous primary DOB of February 15, 1990?
+4. **Secondary age-12 discrepancy origins:** Which specific secondary articles published the age 12 claim, and what explains the variation given the primary official support for age 13?
 
 ## Research log
 
 | Date reviewed | Source | What it establishes | Notes / conflicts |
 |---|---|---|---|
-| 2026-08-21 | SRC0001 (MNPD Missing Person Page) | Reconfirms active missing listing; DOB 2/15/1990; age missing 13; height 4'9", weight 100 lbs; Bailey Middle School; reward offered; contacts | Height 4'9" differs from FBI/NamUs (5'1"); last updated Oct 17, 2025 |
-| 2026-08-21 | SRC0002 (FBI Wanted Profile) | Reconfirms active Kidnappings/Missing Persons profile; DOB 2/15/1990; place of birth Nashville; height 5'1", weight 100 lbs; bus stop departure narrative; $50,000 reward | Primary source for bus departure detail and $50k reward |
-| 2026-08-21 | SRC0003 (NCMEC Poster #961685) | Reconfirms active missing child poster; NCIC #M273183752; last seen approx 7 a.m. at home; age-progression to 34 years; current age 36 | Reconfirms 7 a.m. home sighting and age-progression |
-| 2026-08-21 | SRC0004 (NamUs MP2026) | Full name Tabitha Danielle Tuders; Nickname "Boo"; MNPD Case #03-179023; NCMEC #961685; date of last contact 2003-04-29T07:00; height 61 in; age progressions to 17 & 19 | Created May 18, 2009; modified July 9, 2026; Detective Matthew Filter |
+| 2026-08-21 | SRC0001 (MNPD Missing Person Page) | Reconfirms current MNPD missing listing; DOB 2/15/1990; age missing 13; height 4'9", weight 100 lbs; Bailey Middle School; reward offered; contacts | Height 4'9" differs from FBI/NamUs-derived data (5'1"); last updated Oct 17, 2025 |
+| 2026-08-21 | SRC0002 (FBI Wanted Profile) | Current FBI Kidnappings/Missing Persons profile; DOB 2/15/1990; place of birth Nashville; height 5'1", weight 100 lbs; bus stop departure narrative; $50,000 reward | Primary source for bus departure detail and $50k reward |
+| 2026-08-21 | SRC0003 (NCMEC Poster #961685) | Current poster labeled `MISSING`; NCIC #M273183752; last seen approx 7 a.m. at home; age-progression to 34 years; age now 36 | Reconfirms 7 a.m. home sighting and current public missing status |
+| 2026-08-21 | SRC0004 (NamUs MP2026) | Public MP2026 page plus OJP/API-derived identifiers, last-contact data, height 61 in, and historical age-progression metadata | Current page displays Date Created June 4, 2026; OJP/API-derived metadata includes May 18, 2009 and July 9, 2026 timestamps; meaning of the date difference unresolved |
 
 ## Promotion checkpoint
 
@@ -211,10 +213,9 @@
 - [x] Historical-juvenile scope gate preliminarily satisfied
 - [x] Current unresolved status re-verified for full pass (August 21, 2026)
 - [x] Primary-source set captured (MNPD, FBI, NCMEC, NamUs)
-- [x] Minimal sourced chronology built (distinguishing birth, morning home sighting, departure, missed school/bus, and database entries)
+- [x] Minimal sourced chronology built (distinguishing birth, morning home sighting, departure, missed school/bus, and database metadata)
 - [x] Source conflicts and physical measurement discrepancies documented without resolving by assumption
 - [x] Primary-source gaps and explicit Pass 2 research questions identified
 - [ ] Reputable secondary source review (Pass 2)
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
-
