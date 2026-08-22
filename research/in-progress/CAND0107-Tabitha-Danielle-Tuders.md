@@ -2,13 +2,15 @@
 
 - Candidate ID: `CAND0107`
 - Preflight disposition: `promotion_ready`
-- Working status: Primary Source Pass 1, targeted archival Pass 2, and external deep-research red-team review complete; awaiting human review
+- Working status: Human review passed; ready for formal CASE assignment
 - Research workspace opened: 2026-08-21
 - Pass 1 completed: 2026-08-21
 - Pass 1 audit corrections applied: 2026-08-21
 - Pass 2 completed: 2026-08-21
 - Pass 2 audit corrections applied: 2026-08-21
 - External red-team findings incorporated: 2026-08-22
+- Human review completed: 2026-08-22
+- Human review outcome: passed
 - Last verified: August 22, 2026
 
 ## Registry snapshot
@@ -514,7 +516,7 @@ Read `ESCALATION.md` before changing this status.
 - **Potentially new information:** none identified
 - **Supporting sources:** external red-team additions SRC0011–SRC0017 improve the public record but describe information, leads, searches, and reward actions already publicly handled by law enforcement or official institutions
 - **Independent verification:** completed for the incorporated red-team findings
-- **Human escalation review:** no escalation trigger identified; normal human case review may proceed
+- **Human escalation review:** completed as part of human case review; no escalation trigger identified
 - **Public disclosure hold:** no
 - **Agency referral considered:** no; findings do not meet the `ESCALATION.md` significance threshold
 - **Agency referral completed:** no
@@ -532,8 +534,8 @@ Read `ESCALATION.md` before changing this status.
 - [x] Pass 2 audit corrections applied
 - [x] External deep-research red-team findings independently reviewed and incorporated
 - [x] Escalation threshold reviewed; no trigger identified
-- [ ] Human review complete
-- [ ] Ready for formal CASE assignment
+- [x] Human review complete — passed 2026-08-22
+- [x] Ready for formal CASE assignment
 
 ## Pass 2 + external review conclusion
 
@@ -549,9 +551,5 @@ Read `ESCALATION.md` before changing this status.
    - **Yes.** The record now includes an existing $10,000 local reward in 2003 and a Council request for an additional $10,000, the FBI's $25,000 reward beginning in 2010 and increase to $50,000 in 2016, a WTVF-reported combined FBI/Nashville Crime Stoppers figure of $51,000 in 2019, and the current FBI reward of up to $50,000. These programs and figures remain separately attributed.
 6. **Did the external red-team pass identify an escalation-worthy connection?**
    - **No.** The useful additions are better sources, corrected lead dispositions, and clearer conflict documentation involving matters already publicly discussed by law enforcement or official institutions. No `ESCALATION.md` trigger was identified.
-7. **What questions remain for human review?**
-   - Preserve the official 4'9"/100-lb vs. 5'1"/100-lb vs. 5'1"/105-lb measurement differences without selecting one as correct.
-   - Decide how much street-level chronology belongs in the final public CASE file under the historical-juvenile privacy restraint; an exact former residence address is unnecessary and should remain omitted.
-   - Preserve home/residence vs. S. 14th & Lillian vs. Boscobel-route formulations with source attribution rather than manufacturing a single precise last sighting.
-   - Preserve the historical eyewitness-reliability and vehicle-description uncertainty even though the current Nashville Cold Case summary uses a concise red-car narrative.
-   - Keep current missing status separate from historical investigator assessments, reported sightings, and theories.
+7. **Human review disposition:**
+   - **Passed on August 22, 2026.** The record is approved for formal CASE assignment. The final public case should preserve the measurement discrepancies, keep the home / S. 14th & Lillian / Boscobel-route formulations separately attributed, retain eyewitness and vehicle-description uncertainty, omit the exact former residence address and unnecessary private-person/property detail, and keep current missing status separate from historical investigator assessments and theories.
