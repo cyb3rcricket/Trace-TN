@@ -78,6 +78,22 @@ Record places where the accessible public record does not establish an answer. D
 - **Why it may matter:**
 - **Status:** requires review
 
+## Escalation review
+
+Read `ESCALATION.md` before changing an escalation status. `review_required` pauses normal publication and requires an internal `research/escalations/ESC####-*.md` record.
+
+- **Escalation status:** none
+- **Escalation record:** none
+- **Trigger category:** none
+- **Potentially new information:** none identified
+- **Supporting sources:** none
+- **Independent verification:** not required
+- **Human escalation review:** not required
+- **Public disclosure hold:** no
+- **Agency referral considered:** no
+- **Agency referral completed:** no
+- **Outcome / notes:** no escalation trigger identified during current research pass
+
 ## Open questions
 
 - 
@@ -95,3 +111,4 @@ Before finalizing the case notes, check:
 - Is any investigative belief being confused with formal law-enforcement status?
 - Is any civil or legal status being confused with law-enforcement case status?
 - Are allegations in court filings clearly preserved as allegations rather than facts?
+- Did any source-backed connection trigger `ESCALATION.md`, and if so, is the disclosure hold resolved before publication?
