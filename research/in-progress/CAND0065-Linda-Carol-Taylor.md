@@ -5,6 +5,7 @@
 - Working status: Primary-source Pass 1 complete; awaiting next research pass / human review
 - Research workspace opened: 2026-08-21
 - Pass 1 completed: 2026-08-21
+- Pass 1 audit corrections applied: 2026-08-21
 
 ## Registry snapshot
 
@@ -24,49 +25,73 @@ Goals:
 3. Verify core identity/date/location fields.
 4. Separate last-contact, disappearance, and reported-missing date semantics.
 5. Build a minimal sourced chronology.
-6. Preserve official-source conflicts without resolving them.
+6. Preserve official-source differences and conflicts without resolving them by assumption.
 
 ## Primary sources captured
 
-### Metropolitan Nashville Police Department — current individual missing-person page
+### SRC0001 — Metropolitan Nashville Police Department individual missing-person page
 
-URL: https://www.nashville.gov/departments/police/get-involved/missing-persons/linda-taylor
+- Publisher: Metropolitan Nashville Police Department / Nashville.gov
+- Title: `Missing Person Linda Carol Taylor`
+- Source type: Official local law-enforcement missing-person page
+- Publication date: not displayed
+- Last updated: November 7, 2025 at 3:48 PM
+- Retrieved: August 21, 2026
+- URL: https://www.nashville.gov/departments/police/get-involved/missing-persons/linda-taylor
 
-Current MNPD page states:
+Relevant factual notes:
 
-- Linda Taylor is missing since April 23, 1983.
+- Linda Taylor is listed as missing since April 23, 1983.
 - Date of birth: November 6, 1948.
 - Physical description: 5'3", 120 lbs., brown hair, blue eyes.
 - NCIC: `M191557764`.
 - Residence: 135 Brinkhaven Avenue, Apartment C-38, Nashville.
 - The page says she "disappeared from her residence" on April 23, 1983 and never showed up for work.
-- Page remains under MNPD's Cold Case / Missing Persons section and was last updated November 7, 2025.
 
-### Metropolitan Nashville Police Department — outstanding missing-persons roster
+### SRC0002 — Metropolitan Nashville Police Department outstanding missing-persons roster
 
-URL: https://www.nashville.gov/departments/police/get-involved/missing-persons
+- Publisher: Metropolitan Nashville Police Department / Nashville.gov
+- Title: `Outstanding Nashville Missing Persons Cases`
+- Source type: Official local law-enforcement missing-person roster
+- Publication date: not displayed
+- Last updated: October 24, 2025 at 11:05 AM
+- Retrieved: August 21, 2026
+- URL: https://www.nashville.gov/departments/police/get-involved/missing-persons
 
-The current MNPD outstanding-persons roster still lists Linda Taylor as missing since April 23, 1983. This independently supports current unresolved / missing status within MNPD's public system.
+Relevant factual notes:
 
-### Nashville Cold Case / MNPD Cold Case Homicide Unit — individual record
+- The current MNPD roster includes Linda Taylor among outstanding Nashville missing-person cases.
+- It lists her as missing since April 23, 1983.
+- This is the strongest direct support in this pass for describing Linda as currently publicly listed as missing by MNPD.
 
-URL: https://nashvillecoldcase.gov/linda-carol-taylor/
+### SRC0003 — Nashville Cold Case / MNPD Cold Case Homicide Unit individual record
 
-The MNPD Cold Case site states:
+- Publisher: Nashville Cold Case / Metropolitan Nashville Police Department Cold Case Homicide Unit
+- Title: `Linda Carol Taylor`
+- Source type: Official local law-enforcement cold-case / missing-person record
+- Publication date: not displayed
+- Retrieved: August 21, 2026
+- URL: https://nashvillecoldcase.gov/linda-carol-taylor/
+
+Relevant factual notes:
 
 - Case #: `1983-070470`.
 - Date of last contact: Saturday, April 23, 1983.
 - Last known location: 2120 Belmont Blvd., Nashville.
 - Missing age: 34.
 - Summary says Linda was out with friends and went to an apartment at 2120 Belmont Blvd.; it then says the friends left her at the apartment on April 24, 1983 and she was never seen again.
+- The site's About material identifies the project as the MNPD Cold Case Homicide Unit's public site and states that the unit includes Missing Persons Investigators.
 
-The site's About page identifies it as the MNPD Cold Case Homicide Unit's public site and states that the unit includes Missing Persons Investigators.
+### SRC0004 — FBI ViCAP missing-person page
 
-### FBI ViCAP — current missing-person page
+- Publisher: Federal Bureau of Investigation / ViCAP
+- Title: `LINDA CAROL TAYLOR - NASHVILLE, TENNESSEE`
+- Source type: Official federal missing-person / ViCAP record
+- Publication date: not clearly displayed on the current page
+- Retrieved: August 21, 2026
+- URL: https://www.fbi.gov/wanted/vicap/missing-persons/linda-carol-taylor---nashville-tennessee
 
-URL: https://www.fbi.gov/wanted/vicap/missing-persons/linda-carol-taylor---nashville-tennessee
-
-The FBI ViCAP page states:
+Relevant factual notes:
 
 - Date displayed: April 24, 1983.
 - Missing age: 34.
@@ -76,11 +101,17 @@ The FBI ViCAP page states:
 - Linda has not been seen or heard from since.
 - FBI states that foul play is suspected.
 
-### FBI ViCAP alert poster
+### SRC0005 — FBI ViCAP alert poster
 
-URL: https://www.fbi.gov/wanted/vicap/missing-persons/linda-carol-taylor---nashville-tennessee/taylor-1-1-19.pdf
+- Publisher: Federal Bureau of Investigation / ViCAP
+- Title: `ViCAP ALERT — MISSING PERSON — Nashville, Tennessee (TN): Linda Carol Taylor`
+- Source type: Official federal ViCAP alert poster
+- Released: January 23, 2018
+- ViCAP alert number: `2019-01-01`
+- Retrieved: August 21, 2026
+- URL: https://www.fbi.gov/wanted/vicap/missing-persons/linda-carol-taylor---nashville-tennessee/taylor-1-1-19.pdf
 
-The FBI poster adds / confirms:
+Relevant factual notes:
 
 - "Missing Since" April 24, 1983.
 - Age 34 at disappearance.
@@ -88,11 +119,20 @@ The FBI poster adds / confirms:
 - Agency case #: `1983-070478`.
 - Same apartment-C / 2120 Belmont narrative as the FBI web page.
 
-### NamUs
+### SRC0006 — NamUs MP16
 
-URL: https://namus.nij.ojp.gov/case/MP16
+- Publisher: National Missing and Unidentified Persons System (NamUs), National Institute of Justice / U.S. Department of Justice
+- Title: `Missing Person / NamUs #MP16`
+- Source type: Official federal missing-person repository record
+- Date created: April 12, 2021
+- Retrieved: August 21, 2026
+- URL: https://namus.nij.ojp.gov/case/MP16
 
-A current NamUs government page exists for Missing Person `MP16`. The publicly rendered page available during this pass confirms the case identifier and active NamUs case page, but its detailed case fields were not exposed in the retrieved page content. No missing details were inferred from the blank dynamic fields.
+Relevant factual notes:
+
+- A current NamUs government page exists for Missing Person `MP16`.
+- The publicly rendered page available during this pass confirms the case identifier and page provenance, but its detailed case fields were not exposed in the retrieved content.
+- No missing details were inferred from blank or dynamically unavailable fields.
 
 ## Verified core facts from Pass 1
 
@@ -100,8 +140,8 @@ A current NamUs government page exists for Missing Person `MP16`. The publicly r
 - DOB: November 6, 1948 (MNPD).
 - Age at disappearance: **34**, supported by FBI ViCAP and the MNPD Cold Case record.
 - Tennessee nexus: Nashville / Davidson County.
-- Investigating/public-record agency: Metropolitan Nashville Police Department; FBI ViCAP also maintains a current missing-person record.
-- Current public status: still listed as missing by MNPD; FBI ViCAP and NamUs records remain active.
+- Investigating/public-record agency: Metropolitan Nashville Police Department; FBI ViCAP also maintains a public missing-person record.
+- Current public status: MNPD currently includes Linda among its outstanding missing-person cases. FBI ViCAP and NamUs continue to maintain publicly available missing-person records for her; page availability alone is not treated as proof of a separate formal "active" status in those systems.
 - NamUs identifier: `MP16` (FBI poster; current NamUs page exists).
 - NCIC identifier: `M191557764` (current MNPD page).
 
@@ -113,17 +153,19 @@ The registry value `age_at_disappearance=24` is incorrect. Primary-source record
 
 | Date | Event | Source / treatment |
 |---|---|---|
-| 1983-04-23 | MNPD's current individual page lists Linda as missing since this date. | MNPD current missing-person page. |
-| 1983-04-23 | MNPD Cold Case lists this as the date of last contact and gives 2120 Belmont Blvd. as the last known location. | Nashville Cold Case / MNPD Cold Case record. |
-| 1983-04-23 | Current MNPD page separately says Linda disappeared from her residence at 135 Brinkhaven Avenue, Apartment C-38, and later failed to report to work. | MNPD current missing-person page. This location/account conflicts with other official records and is not reconciled here. |
-| 1983-04-24 | MNPD Cold Case summary says Linda's friends left her at the 2120 Belmont apartment on this date. | MNPD Cold Case record. This sits in tension with its own April 23 "date of last contact" field. |
-| 1983-04-24 | FBI says Linda was reported missing by friends. FBI says those friends had left her at apartment C, 2120 Belmont Blvd.; when they returned, the occupant said she had left. | FBI ViCAP web page. |
-| 1983-04-24 | FBI ViCAP poster labels this "Missing Since." | FBI ViCAP poster. Preserve separately from MNPD's April 23 missing/last-contact date. |
-| 2025-10-24 | MNPD outstanding missing-persons roster remained publicly current and included Linda as missing since April 23, 1983. | MNPD roster page update date. |
-| 2025-11-07 | MNPD's individual Linda Taylor missing-person page was updated and continued to list her as missing. | MNPD individual page update date. |
-| 2026-08-21 | Pass 1 recheck found MNPD, FBI ViCAP, and NamUs public records still available; MNPD continues to list Linda among outstanding missing persons. | Trace-TN primary-source recheck. |
+| 1983-04-23 | MNPD's current individual page lists Linda as missing since this date. | SRC0001. |
+| 1983-04-23 | MNPD Cold Case lists this as the date of last contact and gives 2120 Belmont Blvd. as the last known location. | SRC0003. |
+| 1983-04-23 | Current MNPD page separately says Linda disappeared from her residence at 135 Brinkhaven Avenue, Apartment C-38, and later failed to report to work. | SRC0001. This account materially differs from the Belmont chronology and is not reconciled here. |
+| 1983-04-24 | MNPD Cold Case summary says Linda's friends left her at the 2120 Belmont apartment on this date. | SRC0003. This sits in tension with its own April 23 "date of last contact" field. |
+| 1983-04-24 | FBI says Linda was reported missing by friends. FBI says those friends had left her at apartment C, 2120 Belmont Blvd.; when they returned, the occupant said she had left. | SRC0004. |
+| 1983-04-24 | FBI ViCAP poster labels this "Missing Since." | SRC0005. Preserve separately from MNPD's April 23 missing/last-contact date. |
+| 2018-01-23 | FBI ViCAP alert poster was released. | SRC0005. This is poster provenance, not a case-status change. |
+| 2021-04-12 | Current NamUs MP16 page records this as its creation date. | SRC0006. This is database provenance, not a disappearance event. |
+| 2025-10-24 | MNPD outstanding missing-persons roster was updated and included Linda as missing since April 23, 1983. | SRC0002. |
+| 2025-11-07 | MNPD's individual Linda Taylor missing-person page was updated and continued to list her as missing. | SRC0001. |
+| 2026-08-21 | Pass 1 recheck found the MNPD, FBI ViCAP, and NamUs public records available; MNPD continued to list Linda among outstanding missing persons. | SRC0001, SRC0002, SRC0004, SRC0006. |
 
-## Official-source conflicts / unresolved semantics
+## Official-source differences / unresolved semantics
 
 ### 1. April 23 vs. April 24
 
@@ -139,13 +181,13 @@ A plausible midnight / reporting-date explanation exists, but Pass 1 does **not*
 
 ### 2. 135 Brinkhaven Avenue vs. 2120 Belmont Boulevard
 
-The official accounts materially differ:
+The official accounts materially differ, but the relationship between the two locations is not established well enough to label them a direct contradiction.
 
 - Current MNPD individual page says Linda lived at 135 Brinkhaven Avenue, Apartment C-38, and "disappeared from her residence" on April 23.
 - MNPD Cold Case identifies 2120 Belmont Blvd. as the last known location.
-- FBI says friends left Linda at apartment C, 2120 Belmont Blvd., and later returned to find her gone.
+- FBI says friends left Linda at apartment C, 2120 Belmont Blvd., and later returned to be told she had left.
 
-These statements should remain separate until a stronger record explains their relationship. The FBI and MNPD Cold Case accounts support 2120 Belmont as a last-known-location event; the current MNPD page appears to use different wording and a different address.
+These statements should remain separate until a stronger record explains their relationship. MNPD Cold Case explicitly identifies 2120 Belmont as the last known location; FBI ViCAP independently documents Belmont as a key location in the reported disappearance chronology. The current MNPD individual page uses different wording and a different address.
 
 ### 3. Agency case number discrepancy
 
@@ -166,34 +208,34 @@ This is a confirmed Trace-TN intake error rather than an unresolved source confl
 ## Open questions for Pass 2
 
 - Can a fuller MNPD case summary, archived police release, or other primary record establish the exact April 23–24 sequence?
-- Why does the current MNPD individual page characterize the disappearance as occurring from 135 Brinkhaven Avenue while the MNPD Cold Case and FBI records identify 2120 Belmont Boulevard as the last-known-location event?
+- Can a stronger source explain the relationship between the Brinkhaven residence account and the 2120 Belmont last-known-location / disappearance chronology?
 - Which agency case number is authoritative: `1983-070470` or `1983-070478`?
 - Can the current NamUs record's detailed fields be captured directly rather than relying on FBI's reference to `MP16`?
 - Is there an official record establishing the exact time Linda was last confirmed seen versus the time she was reported missing?
 
 ## Research log
 
-| Date reviewed | Source | What it establishes | Notes / conflicts |
+| Date reviewed | Source | What it establishes | Notes / differences |
 |---|---|---|---|
-| 2026-08-21 | MNPD individual missing-person page | Current missing status; April 23 date; DOB; NCIC; Brinkhaven residence/account | Conflicts with Belmont last-known-location accounts. |
-| 2026-08-21 | MNPD outstanding missing-persons roster | Linda remains publicly listed as an outstanding missing person | Lists April 23, 1983. |
-| 2026-08-21 | Nashville Cold Case / MNPD Cold Case | Age 34; case number; April 23 last contact; 2120 Belmont last known location | Summary says friends left her there April 24. |
-| 2026-08-21 | FBI ViCAP web page | Age 34; April 24 reported-missing event; apartment-C narrative; current federal record | FBI date semantics differ from MNPD. |
-| 2026-08-21 | FBI ViCAP poster | NamUs MP16; agency case number; April 24 "Missing Since" | Case number differs from MNPD Cold Case by one digit. |
-| 2026-08-21 | NamUs MP16 | Current government case page / identifier | Detailed dynamic fields were unavailable in retrieved page; no facts inferred from blanks. |
+| 2026-08-21 | SRC0001 — MNPD individual missing-person page | Current MNPD missing listing; April 23 date; DOB; NCIC; Brinkhaven residence/account | Account materially differs from Belmont chronology; relationship unresolved. |
+| 2026-08-21 | SRC0002 — MNPD outstanding missing-persons roster | Linda remains publicly listed by MNPD among outstanding missing persons | Lists April 23, 1983. |
+| 2026-08-21 | SRC0003 — Nashville Cold Case / MNPD Cold Case | Age 34; case number; April 23 last contact; 2120 Belmont last known location | Summary says friends left her there April 24. |
+| 2026-08-21 | SRC0004 — FBI ViCAP web page | Age 34; April 24 reported-missing event; apartment-C narrative; federal public record | FBI date semantics differ from MNPD. |
+| 2026-08-21 | SRC0005 — FBI ViCAP poster | NamUs MP16; agency case number; April 24 "Missing Since"; poster release provenance | Case number differs from MNPD Cold Case by one digit. |
+| 2026-08-21 | SRC0006 — NamUs MP16 | Current government case page / identifier; page creation date April 12, 2021 | Detailed dynamic fields were unavailable in retrieved page; no facts inferred from blanks. |
 
 ## Promotion checkpoint
 
 - [x] Promotion preflight passed with registry correction required
 - [x] Registry age/date issue verified from primary sources
-- [x] Current unresolved status re-verified for full pass
-- [x] Primary-source set captured
+- [x] Current unresolved status re-verified through MNPD's outstanding missing-person roster
+- [x] Primary-source set captured with protocol-required source metadata where available
 - [x] Chronology skeleton built
-- [x] Source conflicts documented
+- [x] Source differences / conflicts documented with restrained wording
 - [ ] Secondary / archival follow-up pass complete
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
 
 ## Pass 1 conclusion
 
-Linda Carol Taylor remains a strong Trace-TN research candidate. Primary sources firmly support current missing status and correct the intake age from 24 to 34. More importantly, the official record itself contains several unresolved differences — April 23 versus April 24 date semantics, Brinkhaven Avenue versus 2120 Belmont Boulevard as the disappearance / last-known-location account, and a one-digit agency case-number discrepancy. These are appropriate targets for a restrained Pass 2 focused on additional official and high-quality archival sources.
+Linda Carol Taylor remains a strong Trace-TN research candidate. Primary sources firmly support MNPD's current public missing-person listing and correct the intake age from 24 to 34. The official record also contains several unresolved differences that warrant a restrained Pass 2: April 23 versus April 24 date semantics, differing Brinkhaven Avenue and 2120 Belmont Boulevard accounts whose relationship is not yet clear, and a one-digit agency case-number discrepancy. These are appropriate targets for additional official and high-quality archival sources rather than inference.
