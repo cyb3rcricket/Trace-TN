@@ -27,8 +27,11 @@ Trace-TN now maintains a structured intake and triage layer separately from comp
 
 - [`data/candidates.csv`](data/candidates.csv) — source-of-truth candidate registry, including intake provenance, status uncertainty, and internal research-priority triage.
 - [`RESEARCH-QUEUE.md`](RESEARCH-QUEUE.md) — generated human-readable GitHub dashboard of the full candidate registry.
+- [`research/in-progress/`](research/in-progress/) — private working research files for candidates that passed promotion preflight but are not yet completed CASE records.
 - [`scripts/build-candidate-pages.py`](scripts/build-candidate-pages.py) — dependency-free generator for the internal dashboard and public research queue.
 - [`docs/research-queue.html`](docs/research-queue.html) — public placeholder index for candidates currently classified `strong` or `good` and not already represented by a completed Trace-TN CASE file.
+
+The current in-progress working set is Kevin Darryl Greene (`CAND0015`), Linda Carol Taylor (`CAND0065`), Tabitha Danielle Tuders (`CAND0107`), and Eva Alejandra Lopez (`CAND0007`). These files remain keyed to candidate IDs while the research is incomplete.
 
 The internal research-priority score measures researchability, source quality, verification potential, project fit, and Trace-TN's ability to add useful organization. It is **not** a ranking of the importance of missing people and is not displayed on the public site.
 
