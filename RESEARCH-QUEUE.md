@@ -8,18 +8,17 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 
 ## Summary
 
-- Strong: **7**
+- Strong: **6**
 - Good: **45**
 - Verify first: **32**
-- Low priority / gated: **38**
+- Low priority / gated: **39**
 
-## Strong — 7
+## Strong — 6
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
 | CAND0015 | Kevin Darryl Greene | 12 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0065 | Linda Carol Taylor | 12 | verified_unresolved | — | Strong unresolved-status support, multiple credible sources, and enough dated material provide a solid basis for a careful, verifiable Trace-TN research pass. |
-| CAND0107 | Tabitha Danielle Tuders | 12 | verified_unresolved | — | Strong unresolved-status support, multiple credible sources, and enough dated material provide a solid basis for a careful, verifiable Trace-TN research pass. |
 | CAND0008 | Chloie Leverett | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0007 | Eva Alejandra Lopez | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0009 | Gage Daniel | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
@@ -112,7 +111,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0102 | Brooke Walker | 5 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0108 | Alexus Danielle Childress | 5 | needs_status_check | — | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
 
-## Low priority / gated — 38
+## Low priority / gated — 39
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -151,6 +150,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0104 | Ethan Bates | 0 | resolved_or_located | — | Registry contains located/resolved evidence, so a new active missing-person research pass is not currently appropriate. |
 | CAND0105 | Mercedes Powers | 0 | resolved_or_located | — | Registry contains located/resolved evidence, so a new active missing-person research pass is not currently appropriate. |
 | CAND0106 | Mark “Shoestring” Nichols | 0 | resolved_or_located | — | Registry contains located/resolved evidence, so a new active missing-person research pass is not currently appropriate. |
+| CAND0107 | Tabitha Danielle Tuders | 0 | verified_unresolved | CASE0005 | Already represented by CASE0005; excluded as a new Trace-TN research target. |
 | CAND0114 | Jennifer Wix | 0 | verified_unresolved | CASE0002 | Already represented by CASE0002; excluded as a new Trace-TN research target. |
 | CAND0115 | Adrianna Wix | 0 | verified_unresolved | CASE0002 | Already represented by CASE0002; excluded as a new Trace-TN research target. |
 | CAND0116 | Diamond Lashelle Renee Ellison | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
