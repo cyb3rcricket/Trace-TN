@@ -7,13 +7,14 @@
 - Pass 1 completed: 2026-08-21
 - Pass 1 audit corrections applied: 2026-08-21
 - Pass 2 completed: 2026-08-21
+- Pass 2 audit corrections applied: 2026-08-21
 - Last verified: August 21, 2026
 
 ## Registry snapshot
 
 - Full name: Tabitha Danielle Tuders (Nickname: "Boo")
-- Date of birth: February 15, 1990 (officially published by MNPD, FBI)
-- Missing date: 2003-04-29 (April 29, 2003, approx. 7:00 a.m.)
+- Date of birth: February 15, 1990 (officially published by MNPD and FBI)
+- Missing date: 2003-04-29 (April 29, 2003)
 - Age at disappearance: 13
 - Location: Nashville / East Nashville, Davidson County, Tennessee
 - Investigating agencies:
@@ -21,7 +22,7 @@
   - Federal Bureau of Investigation (FBI) — Nashville Field Office
 - Official identifiers:
   - NamUs: `MP2026` (Case ID: `2026`)
-  - NCMEC: `961685` (NCMC961685)
+  - NCMEC: `961685` (`NCMC961685`)
   - NCIC: `M273183752`
   - MNPD Case Number: `03-179023`
 - Current public missing status: MNPD currently lists Tabitha as missing and asks for public assistance; NCMEC currently labels her poster `MISSING`. The FBI currently publishes a `Kidnappings/Missing Persons` profile, and NamUs currently maintains a public `MP2026` case page.
@@ -39,11 +40,11 @@
 - Eyes: Blue
 - Distinctive physical features:
   - Birthmark: Brown oval birthmark, approx. 1 1/2 inches in diameter, on right side of abdomen / stomach
-  - Scars/Marks: Scar on her finger
-  - Piercings: Both ears pierced
+  - Scar on finger
+  - Both ears pierced
 - Age-progressed imagery:
-  - NCMEC: Photo age-progressed to 34 years
-  - NamUs: Photos age-progressed to 17 years and 19 years
+  - NCMEC: photo age-progressed to 34 years
+  - NamUs/OJP-derived data: age-progression entries to 17 and 19 years
 
 ## Primary source log
 
@@ -58,14 +59,12 @@
 
 **Relevant factual notes**
 - MNPD currently lists Tabitha Tuders under `Cold Case / Missing Persons (Police)` and asks for public assistance.
-- Displays `Missing since April 29, 2003` (and `4/29/2003`).
-- Displays `DOB: 2/15/1990`.
-- Displays `Age: 13`.
-- Displays `Height: 4'9"`, `Weight: 100 lbs.`, `Gender: Female`, `Hair: Sandy`, `Eyes: Blue`.
-- Identifies distinctive physical features: *"Birthmark on her stomach, scar on her finger, and her ears are pierced."*
-- Narrative states: *"The Metropolitan Nashville Police Department is asking for your assistance in the April 29th disappearance of 13-year-old Tabitha Tuders, a student at Bailey Middle School."*
-- States: *"Reward offered."*
-- Lists contact numbers: Youth Services Division at `(615) 862-7417`, Crime Stoppers at `74-CRIME` (`615-742-7463`), and direct police line at `(615) 862-8600`.
+- Displays `Missing since April 29, 2003`.
+- Displays `DOB: 2/15/1990` and `Age: 13`.
+- Displays `Height: 4'9"`, `Weight: 100 lbs.`, `Hair: Sandy`, `Eyes: Blue`.
+- Identifies a birthmark on her stomach, a scar on her finger, and pierced ears.
+- Identifies her as a student at Bailey Middle School.
+- States `Reward offered`.
 
 ### SRC0002 — FBI Kidnappings and Missing Persons: Tabitha Danielle Tuders
 
@@ -77,36 +76,28 @@
 - URL: https://www.fbi.gov/wanted/kidnap/tabitha-danielle-tuders
 
 **Relevant factual notes**
-- FBI currently publishes a profile for Tabitha under `Kidnappings/Missing Persons`.
-- Full Name: `TABITHA DANIELLE TUDERS`.
-- Displays `Date(s) of Birth Used: February 15, 1990`.
-- Displays `Place of Birth: Nashville, Tennessee`.
-- Displays `Date of Disappearance: April 29, 2003`, `Location: Nashville, Tennessee`.
-- Field Office: `Nashville`.
-- Lists physical description: Height `5'1" (at the time of her disappearance)`, Weight `100 pounds (at the time of her disapperance)`, Hair `Sandy Blonde`, Eyes `Blue`, Sex `Female`, Race `White`.
-- Remarks: *"Tuders has a birthmark on her stomach and a scar on her finger. Both of her ears are pierced."*
-- Reward: *"The FBI is offering a reward of up to $50,000 for information leading to the recovery of Tabitha Tuders and the prosecution of the person(s) responsible for her disappearance."*
-- Narrative details:
-  > *"Tabitha Tuders was last seen early on the morning of April 29, 2003, at her residence in Nashville, Tennessee. She left the house on her way to board the school bus, but never got on the bus and did not arrive at school. She has not been seen nor heard from since this time."*
+- Full name: `TABITHA DANIELLE TUDERS`.
+- DOB: February 15, 1990; place of birth: Nashville, Tennessee.
+- Date of disappearance: April 29, 2003; location: Nashville, Tennessee.
+- Height `5'1"`, weight `100 pounds`, sandy blonde hair, blue eyes.
+- States that Tabitha was last seen early on the morning of April 29, 2003 at her residence, left the house on her way to board the school bus, never boarded the bus, and did not arrive at school.
+- Current reward: up to $50,000 for information leading to her recovery and prosecution of the person(s) responsible for her disappearance.
 
 ### SRC0003 — NCMEC Missing Child Poster #961685
 
 - Publisher: National Center for Missing & Exploited Children (NCMEC)
 - Document / Page title: `Have you seen this child? Tabitha Danielle Tuders`
-- Source type: Official national missing child repository record (Official / Primary)
-- Published / Updated: Current public record (Case #`961685` / `NCMC961685`); publication/update date not displayed
+- Source type: Official national missing-child repository record (Official / Primary)
+- Published / Updated: Current public record; publication/update date not displayed
 - Retrieved: August 21, 2026
 - URL: https://www.missingkids.org/poster/NCMC/961685/1
 
 **Relevant factual notes**
-- NCMEC currently displays Tabitha Danielle Tuders under the status heading `MISSING`.
-- Identifies NCIC number as `M273183752`.
-- Displays `Missing Since: April 29, 2003`, `Location: Nashville, TN`.
-- Displays `Age Now: 36 Years Old` (consistent with the official February 15, 1990 DOB published by MNPD and FBI).
-- Displays official age-progressed imagery: *"Tabitha's photo is shown age-progressed to 34 years."*
-- Circumstances text:
-  > *"She was last seen at approximately 7 a.m. on April 29, 2003 at her home. Tabitha has a birthmark on her stomach, a scar on her finger, and her ears are pierced."*
-- Investigating agency listed: `Nashville Metro Police Department (TN) (615) 862-8600`.
+- Current status heading: `MISSING`.
+- NCIC number: `M273183752`.
+- Missing since: April 29, 2003; location: Nashville, TN.
+- Current page shows an age-progressed image to 34 years.
+- States she was last seen at approximately 7 a.m. on April 29, 2003 at her home.
 
 ### SRC0004 — NamUs Missing Person Case #MP2026
 
@@ -114,201 +105,248 @@
 - Document / Page title: `Missing Person / NamUs #MP2026`
 - Source type: Federal official missing-person repository (Official / Primary)
 - Current public page: displays `Date Created: June 4, 2026`
-- OJP/API-derived metadata: includes `2009-05-18T10:43:42.000` and a modified timestamp of `2026-07-09T19:09:40.000`
-- Metadata treatment: the meaning of the public-page June 4, 2026 date versus the older OJP/API-derived 2009 timestamp is unresolved; Trace-TN does not treat May 18, 2009 as the public NamUs page creation date
+- OJP/API-derived metadata: includes `2009-05-18T10:43:42.000` and modified timestamp `2026-07-09T19:09:40.000`
+- Metadata treatment: meaning of the June 4, 2026 public-page date versus the older OJP/API-derived timestamp remains unresolved
 - Retrieved: August 21, 2026
 - URL: https://namus.nij.ojp.gov/missing-person-namus-mp2026
 - API Endpoint: https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?$where=lastname%20like%20%27%25Tuders%25%27
 
 **Relevant factual notes**
-- NamUs currently maintains a published public case page for `MP2026`.
-- Full legal name: `Tabitha Danielle Tuders` (Nickname: `Boo`).
-- Identifiers: NamUs #`MP2026`, NCMEC Case #`961685`, MNPD Case #`03-179023`.
-- Date of last contact recorded in the OJP/API-derived data as `2003-04-29T07:00:00.000` (April 29, 2003, approx. 7:00 a.m.).
-- Location: Nashville, Davidson County, Tennessee.
-- Demographics in the OJP/API-derived data: Female, White / Caucasian, age missing 13, current age 36.
-- Physical data: Height `61 inches` (`5'1"`), Weight `100 lbs`, Hair `Sandy` / `Sandy blonde`, Eyes `Blue`.
-- Distinctive features:
-  - Birthmark: `Birthmark right side of abdomen, brown oval, about 1 1/2" diameter.`
-  - Scar: `Scar on her finger`
-  - Piercings: `Ears`
-- Images in the OJP/API-derived data include an original photograph and age-progression entries to 17 years and 19 years; associated historical metadata includes May 18, 2009 and August 18, 2010 dates.
-- Circumstances of disappearance text in the OJP/API-derived data:
-  > *"Tabitha was last seen at approximately 7 a.m. on April 29, 2003 at her home. Tabitha has a birthmark on her stomach, a scar on her finger, and her ears are pierced."*
-- Investigating agency data identifies Metropolitan Nashville Police Department (Case Owner: Y), 600 Murfreesboro Pike, Nashville, TN 37210; Phone: `615-862-8600`; Contact: Detective Matthew Filter.
-- Case Contributor data identifies NCMEC Case Manager Brenda L. Galarza.
+- NamUs currently maintains a published public page for `MP2026`.
+- Full name: `Tabitha Danielle Tuders`; nickname: `Boo`.
+- Identifiers include NCMEC `961685` and MNPD Case `03-179023`.
+- OJP/API-derived date of last contact: April 29, 2003 at approximately 7:00 a.m.
+- OJP/API-derived physical data lists height 61 inches (5'1") and weight 100 lbs.
+- The circumstances field says she was last seen at approximately 7 a.m. at her home.
 
-## Minimal sourced chronology
+## Minimal sourced chronology — Pass 1 baseline
 
-| Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
-|---|---|---|---|---|
-| **February 15, 1990** | Tabitha Danielle Tuders born in Nashville, TN | Birth | SRC0001, SRC0002, SRC0003, SRC0004 | Confirmed by DOB across all primary records. |
-| **April 29, 2003, approx. 7:00 a.m.** | Last confirmed sighting of Tabitha at her residence in Nashville, TN | Last confirmed in-person sighting | SRC0001, SRC0002, SRC0003, SRC0004 | NCMEC and NamUs-derived data record approximately 7 a.m.; FBI notes early morning at her residence. |
-| **April 29, 2003 (Morning)** | Tabitha leaves residence on her way to board the school bus | Departure from residence | SRC0002 | FBI states she left the house on her way to board the school bus. |
-| **April 29, 2003 (Morning)** | Tabitha fails to board school bus and does not arrive at Bailey Middle School | Missed event / disappearance realized | SRC0001, SRC0002 | FBI states she never got on the bus and did not arrive at school; MNPD notes her enrollment at Bailey Middle School. |
-| **April 29, 2003** | Current official records identify this as Tabitha's disappearance / missing-since date | Case-date milestone | SRC0001, SRC0002, SRC0003, SRC0004 | The current Pass 1 sources establish the disappearance date but do not establish the exact formal report time or when MNPD/NCIC identifiers were assigned. |
-| **May 18, 2009 / June 4, 2026** | NamUs creation-date metadata differs between OJP/API-derived data and the current public page | Federal database metadata | SRC0004 | OJP/API-derived metadata includes a May 18, 2009 timestamp; the current NamUs public page displays `Date Created: June 4, 2026`. Meaning of the difference is unresolved. |
-| **August 18, 2010** | OJP/API-derived NamUs data associates an age-progression entry with this date | Federal database/image metadata | SRC0004 | Historical age-progression metadata preserved without treating it as the public page creation date. |
-| **October 17, 2025** | MNPD cold case / missing persons webpage updated | Local agency verification | SRC0001 | Page update timestamp recorded on official Nashville.gov portal. |
-| **July 9, 2026** | OJP/API-derived NamUs data records a modified timestamp for MP2026 | Federal database metadata | SRC0004 | Preserved as API-derived metadata; not treated as proof of a substantive case update. |
-| **August 21, 2026** | Current public missing status rechecked | Verification checkpoint | SRC0001, SRC0002, SRC0003, SRC0004 | MNPD currently lists Tabitha as missing and asks for public assistance; NCMEC labels her `MISSING`. FBI and NamUs continue to publish public missing-person records. |
+| Date / Time | Event / Milestone | Source / treatment |
+|---|---|---|
+| **February 15, 1990** | Tabitha born in Nashville | SRC0001, SRC0002. |
+| **April 29, 2003, approx. 7:00 a.m.** | Official records place Tabitha at her home / residence | SRC0002, SRC0003, SRC0004. NCMEC and NamUs-derived data give approximately 7 a.m.; FBI says early morning. |
+| **April 29, 2003 (morning)** | Tabitha leaves home intending to board the school bus | SRC0002. |
+| **April 29, 2003 (morning)** | Tabitha does not board the bus and does not arrive at school | SRC0002; MNPD identifies her as a Bailey Middle School student. |
+| **April 29, 2003** | Current official records use this as the disappearance / missing-since date | SRC0001, SRC0002, SRC0003, SRC0004. Exact formal report time is not established by the current primary profiles. |
+| **May 18, 2009 / June 4, 2026** | NamUs creation-date metadata differs between OJP/API-derived data and the current public page | SRC0004. Meaning remains unresolved. |
+| **October 17, 2025** | MNPD page updated and continued to list Tabitha as missing | SRC0001. |
+| **August 21, 2026** | Current public missing status rechecked | SRC0001–SRC0004. |
 
 ## Date semantics and source conflict analysis
 
-### CON0001 — Height measurement discrepancy across official sources
+### CON0001 — Height measurement discrepancy
 
-- **MNPD account:** Lists height as `4'9"` (57 inches). (SRC0001)
-- **FBI account:** Lists height as `5'1"` (61 inches) at the time of her disappearance. (SRC0002)
-- **NamUs account:** Lists height as `61 inches` (`5'1"`) in the OJP/API-derived record. (SRC0004)
-- **Trace-TN disposition:** Preserved as an unresolved discrepancy between official local and federal records. Trace-TN does not select one measurement over the other.
+- MNPD: `4'9"`.
+- FBI: `5'1"`.
+- NamUs/OJP-derived data: `61 inches` (`5'1"`).
+- Trace-TN disposition: unresolved official-source discrepancy; no measurement is selected over the other.
 
-### CON0002 — Disappearance age vs. secondary-source variations
+### CON0002 — Age at disappearance
 
-- **Primary source baseline:** MNPD and FBI directly support DOB February 15, 1990 and age 13 at disappearance; NCMEC and NamUs-derived data are consistent with age 13. (SRC0001, SRC0002, SRC0003, SRC0004)
-- **Secondary reporting variation:** Preflight identified that some secondary media accounts reportedly describe her as 12 years old.
-- **Trace-TN disposition:** Current primary official records support age 13. The origin and meaning of the reported age-12 variation has not yet been examined and remains a Pass 2 question; it is not classified as an error at Pass 1.
+- MNPD and FBI directly establish DOB February 15, 1990 and age 13 at disappearance.
+- NCMEC and NamUs/OJP-derived data are consistent with age 13.
+- A preflight note indicated that some secondary material may have described Tabitha as 12, but Pass 1 did not establish the origin of that variation.
 
-### CON0003 — Morning departure wording and bus stop context
+### CON0003 — Morning departure wording
 
-- **FBI record:** Specifically states: *"She left the house on her way to board the school bus, but never got on the bus and did not arrive at school."* (SRC0002)
-- **MNPD record:** States: *"disappearance of 13-year-old Tabitha Tuders, a student at Bailey Middle School."* (SRC0001)
-- **NCMEC & NamUs-derived records:** State that she was last seen at approximately 7 a.m. on April 29, 2003 at her home. (SRC0003, SRC0004)
-- **Trace-TN disposition:** The specific detail that she left her home to board the school bus and never boarded is uniquely documented in the current primary record by the FBI profile. MNPD establishes her enrollment at Bailey Middle School. NCMEC and NamUs-derived data establish the approx. 7:00 a.m. home sighting.
+- FBI states that Tabitha left home intending to board the school bus, never boarded, and did not arrive at school.
+- NCMEC and NamUs/OJP-derived records place the last-seen/home event at approximately 7:00 a.m.
+- More detailed street-level and eyewitness chronology comes from secondary reporting and is treated separately in Pass 2.
 
 ## Administrative and reward notes
 
-- **Investigating agency contact:**
-  - MNPD Youth Services Division: `(615) 862-7417`
-  - MNPD Crime Stoppers: `(615) 742-7463` (`74-CRIME`)
-  - MNPD Police Non-Emergency / Direct: `(615) 862-8600`
-  - FBI Nashville Field Office: Contact via local FBI office or tip line
-- **Reward details:**
-  - MNPD: Notes *"Reward offered"*. (SRC0001)
-  - FBI: States *"The FBI is offering a reward of up to $50,000 for information leading to the recovery of Tabitha Tuders and the prosecution of the person(s) responsible for her disappearance."* (SRC0002)
+- MNPD current page: `Reward offered`.
+- FBI current profile: reward of up to $50,000.
+- Historical reward development is documented in Pass 2.
 
-## Primary-source coverage gaps
+## Primary-source coverage gaps entering Pass 2
 
-1. **Specific street address of residence / bus stop:** Primary official profiles state "at her residence in Nashville" or "at her home", but do not specify the street name in their public narrative (secondary reporting identifies Lillian Street in East Nashville; to be evaluated in Pass 2).
-2. **Subsequent reported sightings:** Primary profiles do not include details of reported neighborhood or out-of-county sightings; whether law enforcement assessed later sightings as credible, unconfirmed, or investigative leads remains a target for secondary/archival Pass 2.
-3. **No case-specific TBI record located:** No case-specific TBI record was located during Pass 1 on `tn.gov/tbi`.
-4. **Formal report timing:** The current Pass 1 sources do not establish the exact clock time of the initial MNPD report, and this pass does not treat the April 29 disappearance date as proof of the precise report time or identifier-assignment time.
+1. Exact street / bus-stop chronology beyond the official home-to-school-bus summary.
+2. Reliability and treatment of reported neighborhood and later sightings.
+3. Exact formal report time on April 29, 2003.
+4. Historical reward development.
+5. Meaning of the reported age-12 secondary variation.
 
 ## Pass 2 — targeted archival / secondary-source research
 
 ### Pass 2 sources captured
 
-#### SRC0005 — WZTV / FOX 17 News: Tabitha Tuders 21-Year Missing Anniversary
+#### SRC0005 — WZTV / FOX 17 News: 21-year anniversary
 
 - Publisher: WZTV / FOX 17 News (Nashville, TN)
 - Title: `21 years ago, Tabitha Tuders went missing from her east Nashville neighborhood`
-- Published: April 29, 2024 (Updated April 29, 2024 at 1:51 PM CDT)
-- Source type: Local television broadcast news reporting (Secondary / Contemporaneous Retrospective)
+- Published / Updated: April 29, 2024
+- Source type: Established local television reporting (Secondary / retrospective)
 - Retrieved: August 21, 2026
 - URL: https://fox17.com/news/local/21-years-ago-tabitha-tuders-went-missing-from-her-east-nashville-neighborhood-missing-person-tbi-fbi-reward-hickman-county-metro-police
 
 **Relevant factual notes**
-- Reports that 13-year-old Tabitha Tuders vanished 21 years earlier on April 29, 2003, after getting ready for school and walking over to the bus stop one block away from her East Nashville home.
-- Quotes mother Debra Tuders regarding her morning departure and instruction not to sit on the corner alone.
-- Corroborates that the FBI continues to offer a reward of up to $50,000 for information leading to recovery and prosecution.
-- Documents related Cold Case investigative actions, referencing MNPD searches for evidence in Hickman County, TN.
+- Identifies Tabitha as 13 when she disappeared.
+- Reports that she was walking toward a bus stop one block from her East Nashville home.
+- Quotes her mother regarding the normal morning routine and bus-stop context.
+- Repeats the current FBI reward of up to $50,000.
+- References later MNPD cold-case searches in Hickman County.
 
-#### SRC0006 — WPLN News / Nashville Public Radio: 2020 Hickman County Search
+#### SRC0006 — WPLN News: 2020 Hickman County search
 
 - Publisher: WPLN News / Nashville Public Radio
 - Title: `Nashville Police Searching Abandoned Home In Hickman County For Signs Of Tabitha Tuders`
-- Author: Samantha Max
+- Author: Blake Farmer
 - Published: August 12, 2020
-- Source type: Local public broadcast investigative reporting (Secondary / Contemporaneous)
+- Source type: Established local public-radio reporting (Secondary / contemporaneous)
 - Retrieved: August 21, 2026
 - URL: https://wpln.org/post/nashville-police-searching-abandoned-home-in-hickman-county-for-signs-of-tabitha-tuders/
 
 **Relevant factual notes**
-- Reports on a major multi-day law-enforcement search in August 2020 at a six-acre rural property in Bon Aqua, Hickman County, TN, conducted by Metro Nashville Police Cold Case Homicide Unit detectives and FBI agents.
-- Quotes Sgt. Charles Rutzky (supervisor of the MNPD Cold Case Homicide Unit), who stated that detectives acted on fresh investigative leads regarding property previously owned by a person of interest.
-- Notes that the property had recently been acquired by new, uninvolved owners who cooperated with law enforcement.
-- Confirms that despite soil excavation and detailed searches, no physical evidence of Tabitha Tuders was recovered, and the disappearance remains an active open cold-case investigation.
+- Reports that Metro Police and FBI agents searched a six-acre property in Bon Aqua, Hickman County after fresh information led investigators there.
+- Quotes Sgt. Charles Rutzky of MNPD's Cold Case Homicide Unit saying investigators were still determining how Tabitha may have come to the area and were seeking information.
+- Reports that the search involved MNPD Cold Case-Homicide detectives, Urban Search & Rescue officers, and FBI agents.
+- This WPLN article does **not** establish the final search result and is not used as the source for a "no evidence found" conclusion.
 
-#### SRC0007 — The Charley Project Case Record: Tabitha Danielle Tuders
+#### SRC0007 — The Charley Project: Tabitha Danielle Tuders
 
 - Publisher: The Charley Project
 - Title: `Tabitha Danielle Tuders`
-- Author: Meaghan Good (Executive Director / Editor)
-- Published / Updated: Updated 10 times since October 12, 2004; last updated August 4, 2024; retrieved August 21, 2026
-- Source type: Researched missing-persons archival compilation (Secondary)
-- Underlying sources cited: National Center for Missing and Exploited Children, Nashville Police Department, Laura Recovery Center, NewsChannel 5, Missing Child Alert, WKRN-TV, MSNBC, Polly Klaas Foundation, Operation Lookout, Linton Daily Citizen, Oak Ridger, America's Most Wanted, Ledger-Enquirer, Nashville Scene
+- Author: Meaghan Good
+- Source type: Researched missing-person archival compilation (Secondary)
+- Updated: August 4, 2024; retrieved August 21, 2026
 - URL: https://charleyproject.org/case/tabitha-danielle-tuders
 
 **Relevant factual notes**
-- Documents morning sequence: Father woke Tabitha around 7:00 a.m. at their home in the 1300 block of Lillian Street; she was watching television when he departed for work.
-- Bus stop location: Scheduled to board the school bus at 8:00 a.m. at 14th & Boscobel Streets; witnesses reported seeing her walking toward the bus stop reading papers without appearing hurried.
-- Failure to arrive / report time: Did not board bus; did not arrive at Bailey Middle School (approx. 2 miles away); parents contacted school in the evening upon her failure to return home, discovered her absence, and reported her missing to MNPD shortly before 6:00 p.m. on April 29, 2003.
-- Clothing description: Light blue shirt, Mudd jeans, and Reebok sneakers.
-- Background: Straight-A student, active in church choir, perfect school attendance, left behind all belongings including clothing and money.
-- Neighborhood leads: Police tracking dogs traced scent along a route toward an alley; a neighborhood witness reported seeing a red car (treated by investigators as an unconfirmed lead).
-- Out-of-state leads: Preserves an unconfirmed October 30, 2003 report by a trucker and hotel clerk in Linton, Indiana.
+- Provides a detailed synthesis of the morning chronology, including the Lillian Street area, route toward Boscobel Street, and secondary reporting that Tabitha was reported missing shortly before 6:00 p.m.
+- Includes clothing details and several historical reported sightings / investigative leads.
+- These details remain secondary unless independently supported by stronger reporting.
+
+#### SRC0008 — NewsChannel 5: FBI reward increase
+
+- Publisher: NewsChannel 5 / WTVF Nashville
+- Title: `FBI Doubles Reward In Tuders Disapearance`
+- Source type: Established local television reporting (Secondary; FBI-attributed)
+- Publication context: 13-year anniversary coverage in 2016; retrieved August 21, 2026
+- URL: https://www.newschannel5.com/news/fbi-doubles-reward-in-tuders-disapearance-on-anniversary
+
+**Relevant factual notes**
+- Reports that the FBI increased its reward from $25,000 to $50,000 in 2016.
+- Reports that the first FBI reward offer of $25,000 was made in 2010.
+- Gives historical reporting that Tabitha left her East Nashville home to catch a school bus near 14th and Boscobel and did not board the bus or attend school.
+- Reports that MNPD and FBI had jointly investigated hundreds of leads by that point and described the investigation as active in 2016. This is a historical status statement, not a current 2026 status claim.
+
+#### SRC0009 — WKRN report carried by Mix 92.9: conclusion of 2020 search
+
+- Publisher: WKRN News 2, carried by Mix 92.9
+- Title: `Metro police, FBI conclude search of 'pig pen' on Hickman County property, say no evidence of Tabitha Tuders`
+- Published: August 14, 2020
+- Source type: Local television reporting / local-news mirror (Secondary / contemporaneous)
+- Retrieved: August 21, 2026
+- URL: https://mix929.com/2020/08/14/metro-police-fbi-conclude-search-of-pig-pen-on-hickman-county-property-say-no-evidence-of-tabitha-tuders-2/
+
+**Relevant factual notes**
+- Reports that MNPD and FBI concluded the two-day Hickman County search and confirmed to News 2 that they did not find evidence.
+- Used only for the outcome of the 2020 search; WPLN remains the stronger source for the search's initiation and contemporaneous law-enforcement comments.
+
+#### SRC0010 — Nashville Scene: early-investigation chronology and uncertainty
+
+- Publisher: Nashville Scene
+- Title: `No Reason to Run`
+- Authors: John Spragens and Matt Pulle
+- Published: July 3, 2003
+- Source type: Established local newspaper / magazine reporting (Secondary / contemporaneous)
+- Retrieved: August 21, 2026
+- URL: https://www.nashvillescene.com/news/no-reason-to-run/article_b3124b40-c179-5e3f-84be-fc612a338e2c.html
+
+**Relevant factual notes**
+- Describes multiple reported neighborhood sightings of Tabitha or someone resembling her while walking toward the Boscobel Street bus-stop area shortly before 8:00 a.m.
+- Reports that investigators questioned the reliability of at least one important eyewitness account involving a red vehicle.
+- Documents that some officers initially considered a runaway possibility early in the investigation while family and advocates disputed that interpretation.
+- Does **not** establish that law enforcement formally or promptly "ruled out" runaway status or formally reclassified the case as an abduction.
 
 ### Clarified chronology
 
-Combining primary database fields, local broadcast reporting, and archival synthesis yields a clarified sequence:
+Pass 2 materially improves the public chronology, but detailed times and eyewitness descriptions remain attributed to secondary reporting rather than converted into primary-source facts.
 
-| Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
-|---|---|---|---|---|
-| **February 15, 1990** | Tabitha Danielle Tuders born in Nashville, TN | Birth | SRC0001, SRC0002, SRC0003, SRC0004, SRC0007 | Confirmed DOB across all records. |
-| **April 29, 2003 (~7:00 a.m.)** | Father wakes Tabitha at residence in 1300 block of Lillian St, East Nashville | Morning contact at home | SRC0001, SRC0003, SRC0004, SRC0007 | Father departs for work while Tabitha watches TV and prepares for school. |
-| **April 29, 2003 (~7:45–8:00 a.m.)** | Tabitha leaves residence walking toward bus stop at 14th & Boscobel Streets | Departure from home | SRC0002, SRC0005, SRC0007 | Witnesses observe her walking toward the bus stop reading papers; bus scheduled for ~8:00 a.m. |
-| **April 29, 2003 (~8:00 a.m.)** | Tabitha fails to board school bus; does not arrive at Bailey Middle School | Missed bus / school absence | SRC0001, SRC0002, SRC0007 | Never boards bus; school attendance records mark her absent. |
-| **April 29, 2003 (~5:30–6:00 p.m.)** | Disappearance recognized by parents; formal missing report filed with MNPD | Official police report | SRC0001, SRC0004, SRC0007 | Parents contact school after she misses return bus; reported missing shortly before 6:00 p.m. under MNPD Case #`03-179023`. |
-| **April–May 2003** | MNPD initiates search; tracking dogs trace scent toward nearby alley | Initial law-enforcement search | SRC0007 | Scent dogs follow path toward alley; neighborhood tip regarding red vehicle logged as unconfirmed lead. |
-| **October 30, 2003** | Sighting reported by trucker / clerk in Linton, Indiana | Unconfirmed out-of-state lead | SRC0007 | Reported to authorities; classified as unconfirmed. |
-| **May 18, 2009 / August 18, 2010** | NamUs record created and initial age-progression images published | Federal repository entry | SRC0004 | Federal database record MP2026 initialized. |
-| **August 12, 2020** | MNPD Cold Case and FBI conduct search in Bon Aqua, Hickman County, TN | Multi-agency cold-case search | SRC0005, SRC0006 | Six-acre rural property searched based on historical leads; no physical evidence found; case remains active. |
-| **April 29, 2024 / 2025** | Local broadcast media and MNPD publish 21st / 22nd anniversary appeals | Public appeals | SRC0005, SRC0007 | Ongoing public appeals; FBI reconfirms reward of up to $50,000. |
-| **October 17, 2025** | MNPD Cold Case / Missing Persons webpage updated | Local agency verification | SRC0001 | MNPD reconfirms active listing. |
-| **August 21, 2026** | Trace-TN verification checkpoint | Status reconfirmation | SRC0001, SRC0002, SRC0003, SRC0004 | Current public missing status reconfirmed across local, federal, and national databases. |
+| Date / Time | Event / Milestone | Source(s) | Treatment |
+|---|---|---|---|
+| **April 29, 2003, ~7:00 a.m.** | Official records place Tabitha at home; secondary reporting describes her father waking her before leaving for work | SRC0002–SRC0004, SRC0007 | Official ~7 a.m. home baseline retained; family-routine detail remains secondary. |
+| **April 29, 2003, shortly before 8:00 a.m.** | Secondary reporting places Tabitha leaving the Lillian Street area and walking toward the Boscobel bus-stop route | SRC0005, SRC0007, SRC0008, SRC0010 | FBI independently establishes that she left home intending to board the bus; exact route/timing and eyewitness sequence remain secondary reporting. |
+| **April 29, 2003, ~8:00 a.m.** | Tabitha does not board the bus and does not arrive at school | SRC0002, SRC0007, SRC0008 | Bus/school failure established by FBI; secondary sources add approximate timing. |
+| **April 29, 2003, late afternoon / early evening** | Family realizes she has not returned and contacts school; secondary archival reporting places the MNPD missing report shortly before 6:00 p.m. | SRC0007 | Exact report time is not established by the current primary profiles and remains secondary-source chronology. |
+| **April–May 2003** | Reported neighborhood sightings, canine tracking, and a red-vehicle lead become part of the search | SRC0007, SRC0010 | Retained as historical investigative leads; at least one key eyewitness was reported by Nashville Scene as having credibility concerns raised by police. |
+| **October 30, 2003** | Reported Linton, Indiana sighting | SRC0007 | Unconfirmed secondary-reported lead; not treated as a confirmed sighting. |
+| **2010** | FBI makes a $25,000 reward offer | SRC0008 | Historical FBI-attributed reward reporting. |
+| **2016** | FBI increases reward from $25,000 to $50,000 | SRC0008 | Historical reward milestone. |
+| **August 12–13, 2020** | MNPD Cold Case, Urban Search & Rescue, and FBI personnel search a six-acre property in Bon Aqua, Hickman County | SRC0006 | Search initiated after fresh information; no inference is made about what the search implied regarding any private person. |
+| **August 14, 2020** | Local reporting says the Hickman County search concluded without evidence being found | SRC0009 | Search outcome reported by WKRN / local-news mirror. |
+| **April 29, 2024** | FOX 17 publishes a 21-year anniversary report; FBI reward remains up to $50,000 | SRC0005 | Public-awareness / historical reporting. |
+| **October 17, 2025** | MNPD page updated and continues to list Tabitha as missing | SRC0001 | Current local public-status evidence. |
+| **August 21, 2026** | Trace-TN verification checkpoint | SRC0001–SRC0004 | MNPD and NCMEC currently list Tabitha as missing; FBI and NamUs continue to publish public case records. |
 
 ### What Pass 2 corroborated
 
-1. **Age at disappearance (13):** Corroborated that Tabitha was 13 years old at the time of her disappearance (born February 15, 1990; disappeared April 29, 2003, ten weeks after her 13th birthday).
-2. **Core morning departure:** Corroborated that Tabitha left her Lillian Street residence on foot to walk one block to her scheduled school bus stop at 14th & Boscobel Streets, failed to board, and never arrived at Bailey Middle School.
-3. **Active multi-agency investigation & reward:** Corroborated that the MNPD Cold Case Homicide Unit and the FBI continue to actively investigate the disappearance, with the FBI maintaining a standalone reward of up to $50,000.
-4. **Physical clothing and identifiers:** Corroborated clothing worn on the morning of disappearance (light blue shirt, Mudd jeans, Reebok sneakers), freckled complexion, birthmark on right side of abdomen, and pierced ears.
+1. **Age at disappearance:** Authoritative records consistently support age 13.
+2. **Core morning departure:** FBI establishes that Tabitha left home intending to board the school bus, never boarded, and did not reach school. Local reporting adds the Lillian Street / Boscobel route context.
+3. **2020 search:** WPLN directly documents the multi-agency Hickman County search; later local reporting documents that the search concluded without evidence being found.
+4. **Reward:** The FBI currently offers up to $50,000; NewsChannel 5 historical reporting says the FBI first offered $25,000 in 2010 and increased it to $50,000 in 2016.
 
 ### What Pass 2 clarified
 
-1. **Street-level location & bus stop:**
-   - Residence: 1300 block of Lillian Street in East Nashville.
-   - Bus stop: Intersection of 14th Street and Boscobel Street (one block from her residence).
-2. **Disappearance recognition and report timing:**
-   - Clarified that Tabitha was realized missing when she failed to arrive home on the return school bus in the afternoon. Her parents contacted Bailey Middle School, learned she had been absent all day, and formally reported her missing to MNPD shortly before 6:00 p.m. on April 29, 2003.
-3. **Investigation of neighborhood and out-of-state leads:**
-   - **Neighborhood witness / vehicle report:** A neighborhood report describing a red vehicle and canine scent tracking toward an alley were logged as investigative leads; authorities have consistently treated these as unconfirmed leads rather than established facts.
-   - **2020 Hickman County search:** Clarified that the August 2020 search of an abandoned property in Bon Aqua, Hickman County, by MNPD Cold Case and FBI detectives was an investigative operation based on historical ownership leads; the search yielded no physical evidence.
-   - **Linton, Indiana sighting:** Clarified that the October 2003 sighting reported by a trucker and hotel clerk was investigated and remains unconfirmed.
-4. **Explanation of secondary age-12 reporting:**
-   - Tabitha turned 13 on February 15, 2003, just two and a half months before she vanished on April 29, 2003. Secondary accounts mentioning age 12 represent occasional journalistic miscalculations or references to her school grade cohort rather than an official date discrepancy.
-5. **Reward structure evolution:**
-   - Clarified that the FBI maintains an official federal reward of up to $50,000. Historical community pledges, Crime Stoppers contributions, and private funds were quoted at various times in local reporting, but the enduring official reward offer is the FBI's $50,000.
+1. **Street / bus-stop chronology — materially clarified, with secondary-source attribution:**
+   - Established local and archival reporting places Tabitha's home in the Lillian Street area and her normal school-bus route along 14th Street toward Boscobel Street.
+   - Multiple historical reports describe people seeing Tabitha or someone resembling her walking toward the bus-stop area shortly before 8:00 a.m.
+   - Because these are secondary eyewitness accounts, Trace-TN does not elevate the detailed route or reported sightings into independently verified law-enforcement facts.
+
+2. **Disappearance recognition / report timing — partially clarified:**
+   - Secondary archival reporting says the family realized Tabitha was missing when she failed to return from school, learned she had been absent, and reported her missing to MNPD shortly before 6:00 p.m.
+   - The current primary profiles do not establish that precise clock time, so it remains attributed to secondary reporting.
+
+3. **Reported sightings / investigative leads — clarified as unconfirmed:**
+   - Historical reporting documents several neighborhood sightings and a red-vehicle claim.
+   - Nashville Scene reported that police questioned the reliability of at least one important eyewitness account.
+   - The October 2003 Indiana report remains an unconfirmed lead from secondary archival reporting.
+
+4. **Age-12 variation — not explained:**
+   - Pass 2 did not locate a credible source that actually establishes Tabitha's age at disappearance as 12.
+   - Current authoritative records consistently establish age 13.
+   - Trace-TN therefore does **not** attribute the age-12 variation to journalistic miscalculation, school grade, or any other cause without evidence.
+
+5. **Reward history — clarified:**
+   - Current FBI reward: up to $50,000.
+   - NewsChannel 5 reports that an FBI $25,000 reward began in 2010 and was doubled to $50,000 in 2016.
+   - Private/community reward totals are not combined with the FBI amount unless separately and reliably sourced.
+
+6. **Historical runaway / abduction framing — preserved without Trace-TN inference:**
+   - Nashville Scene reporting from 2003 documents that some officers initially considered a runaway possibility while family and advocates strongly disputed it.
+   - Later public coverage and investigative activity increasingly discussed possible abduction, but the captured sources do not justify a Trace-TN statement that police formally or promptly ruled out runaway status or formally reclassified the case as an abduction.
+   - Trace-TN retains the current official missing-person status and does not independently classify the cause of disappearance.
 
 ### What remains unresolved
 
-1. **Exact physical height (4'9" vs. 5'1"):** MNPD's current profile lists 4'9", whereas FBI and NamUs list 5'1" (61 inches). This official record difference remains unresolved.
-2. **Identity of responsible party / vehicle:** Despite extensive investigative leads, no vehicle or suspect has been forensically connected to her disappearance by law enforcement.
+1. **Exact physical height:** MNPD lists 4'9" while FBI and NamUs/OJP-derived data list 5'1".
+2. **Exact reliability of the detailed morning eyewitness sequence:** historical sources describe several sightings, but at least one key account was questioned by police.
+3. **Exact formal report time:** shortly-before-6:00-p.m. timing is secondary-source reporting, not established by the current primary profiles.
+4. **Age-12 reference origin:** no credible source establishing age 12 was located in this pass.
+5. **NamUs metadata dates:** the public-page and OJP/API-derived creation-date semantics remain unresolved.
+6. **What occurred after the reported morning route:** publicly available evidence captured here does not establish what happened after the reported sightings; Trace-TN does not treat identifying a responsible party as a research objective.
 
-### Secondary-source conflict analysis
+### Secondary-source conflict / framing analysis
 
-- **Runaway vs. Endangered Abduction:** Initial standard administrative handling on April 29, 2003 considered runaway status due to age, but subsequent investigation by MNPD and the FBI promptly ruled out runaway behavior given her straight-A academic record, choir participation, personal belongings left behind, and lack of history, reclassifying the case as an endangered missing child / suspected abduction.
+- Secondary reporting materially expands the morning chronology beyond the current official profiles, but detailed eyewitness statements remain attributed rather than treated as established fact.
+- Historical runaway / abduction framing changed over time and was contested. Trace-TN does not independently adopt either theory.
+- No credible Pass 2 source was found that establishes Tabitha was 12 when she disappeared; authoritative records consistently say 13.
 
 ## Research log
 
 | Date reviewed | Source | What it establishes | Notes / conflicts |
 |---|---|---|---|
-| 2026-08-21 | SRC0001 (MNPD Missing Person Page) | Reconfirms current MNPD missing listing; DOB 2/15/1990; age missing 13; height 4'9", weight 100 lbs; Bailey Middle School; reward offered; contacts | Height 4'9" differs from FBI/NamUs (5'1"); last updated Oct 17, 2025 |
-| 2026-08-21 | SRC0002 (FBI Wanted Profile) | Current FBI Kidnappings/Missing Persons profile; DOB 2/15/1990; place of birth Nashville; height 5'1", weight 100 lbs; bus stop departure narrative; $50,000 reward | Primary source for bus departure detail and $50k reward |
-| 2026-08-21 | SRC0003 (NCMEC Poster #961685) | Current poster labeled `MISSING`; NCIC #M273183752; last seen approx 7 a.m. at home; age-progression to 34 years; age now 36 | Reconfirms 7 a.m. home sighting and current public missing status |
-| 2026-08-21 | SRC0004 (NamUs MP2026) | Public MP2026 page plus OJP/API-derived identifiers, last-contact data, height 61 in, and historical age-progression metadata | Current page displays Date Created June 4, 2026; OJP/API-derived metadata includes May 18, 2009 and July 9, 2026 timestamps |
-| 2026-08-21 | SRC0005 (FOX 17 News Report) | 21-year anniversary report; 13 years old; bus stop one block from home; quotes mother; FBI $50k reward; Hickman County search reference | Corroborates bus departure context and ongoing FBI reward |
-| 2026-08-21 | SRC0006 (WPLN News Report) | August 2020 search of 6-acre rural property in Bon Aqua, Hickman County, by MNPD Cold Case and FBI; quotes Sgt. Charles Rutzky; no evidence found | Documents major documented cold-case search operation |
-| 2026-08-21 | SRC0007 (The Charley Project Record) | Comprehensive archival synthesis; Lillian St residence; 14th & Boscobel bus stop; 6:00 p.m. report time; clothing; canine tracking; unconfirmed leads | Synthesizes morning chronology, school absence, and unconfirmed leads |
+| 2026-08-21 | SRC0001 — MNPD | Current missing listing; DOB; age 13; 4'9"; reward offered | Height differs from FBI/NamUs. |
+| 2026-08-21 | SRC0002 — FBI | Current profile; DOB; age-related data; 5'1"; home-to-bus narrative; current $50k reward | Primary source for core bus-departure narrative. |
+| 2026-08-21 | SRC0003 — NCMEC | Current `MISSING` status; ~7 a.m. home sighting; NCMEC/NCIC identifiers | Current public status support. |
+| 2026-08-21 | SRC0004 — NamUs/OJP | MP2026; ~7 a.m. last-contact data; 5'1"; metadata dates | Public/OJP date semantics unresolved. |
+| 2026-08-21 | SRC0005 — FOX 17 | 2024 anniversary; age 13; one-block bus-stop context; current FBI $50k reward | Local retrospective support. |
+| 2026-08-21 | SRC0006 — WPLN / Blake Farmer | August 2020 Hickman County search and fresh-information basis; quotes MNPD Sgt. Charles Rutzky | Does not establish the final search result. |
+| 2026-08-21 | SRC0007 — Charley Project | Detailed archival chronology, report-time claim, clothing, historical leads | Secondary synthesis; granular claims remain attributed. |
+| 2026-08-21 | SRC0008 — NewsChannel 5 | FBI reward history: $25k in 2010, increased to $50k in 2016; historical investigation-status reporting | Historical status only, not proof of current investigative posture. |
+| 2026-08-21 | SRC0009 — WKRN / Mix 92.9 | Reports conclusion of 2020 Hickman County search without evidence found | Used for search outcome only. |
+| 2026-08-21 | SRC0010 — Nashville Scene (2003) | Early neighborhood chronology; police doubts about an eyewitness; contested runaway framing | Useful contemporaneous context; not used to infer a definitive theory. |
 
 ## Promotion checkpoint
 
@@ -316,26 +354,26 @@ Combining primary database fields, local broadcast reporting, and archival synth
 - [x] Historical-juvenile scope gate preliminarily satisfied
 - [x] Current unresolved status re-verified for full pass (August 21, 2026)
 - [x] Primary-source set captured (MNPD, FBI, NCMEC, NamUs)
-- [x] Minimal sourced chronology built (distinguishing birth, morning home sighting, departure, missed school/bus, and database metadata)
+- [x] Minimal sourced chronology built
 - [x] Source conflicts and physical measurement discrepancies documented without resolving by assumption
-- [x] Primary-source gaps and explicit Pass 2 research questions identified
-- [x] Reputable secondary source review (Pass 2)
+- [x] Targeted secondary / archival Pass 2 complete
+- [x] Pass 2 audit corrections applied
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
 
 ## Pass 2 conclusion
 
 1. **Did Pass 2 materially clarify the April 29 morning timeline?**
-   - **Yes.** Pass 2 established that Tabitha was woken by her father around 7:00 a.m. in their Lillian Street home, watched TV as he left for work, and departed on foot around 7:45–7:50 a.m. for the 8:00 a.m. bus. She was observed walking toward the stop reading papers, failed to board the bus, and did not arrive at Bailey Middle School. Her disappearance was recognized in the late afternoon when she failed to return on the bus, prompting her parents to contact the school and formally report her missing to MNPD shortly before 6:00 p.m.
-2. **Did it establish the street/bus-stop chronology more precisely?**
-   - **Yes.** Her residence was in the 1300 block of Lillian Street in East Nashville, and her bus stop was located at the intersection of 14th Street and Boscobel Street, approximately one block away.
-3. **Were any later sightings or search events corroborated, and how should they be characterized?**
-   - **Yes.** The major August 2020 search of a six-acre property in Bon Aqua, Hickman County, by MNPD Cold Case and FBI detectives was corroborated by contemporaneous reporting (WPLN) quoting Sgt. Charles Rutzky; the search yielded no physical evidence. Sighting reports (neighborhood vehicle sighting, October 2003 Linton, Indiana report) are properly characterized as **unconfirmed investigative leads**.
+   - **Yes, with attribution limits.** The official baseline establishes that Tabitha left home intending to board the school bus, did not board, and did not reach school. Secondary reporting adds a more detailed Lillian Street / Boscobel route and approximate timing, but detailed eyewitness accounts remain attributed rather than treated as independently verified facts.
+2. **Did it establish the street / bus-stop chronology more precisely?**
+   - **Yes.** Established local and archival reporting consistently places the relevant route in the Lillian Street / 14th Street / Boscobel Street area. Exact eyewitness reliability remains partly unresolved.
+3. **Were later sightings or search events corroborated?**
+   - **The 2020 Hickman County search was corroborated.** WPLN documents the search and later local reporting says it concluded without evidence being found. Neighborhood and Indiana sightings remain unconfirmed historical leads.
 4. **Did it explain the age-12 secondary reporting?**
-   - **Yes.** Tabitha turned 13 on February 15, 2003, ten weeks before disappearing on April 29, 2003. Occasional secondary references to age 12 stem from journalistic miscalculations or references to her 7th grade cohort; all primary official records consistently establish age 13.
+   - **No.** Pass 2 did not locate a credible source establishing age 12 or an evidence-supported explanation for that variation. Current authoritative records consistently establish age 13.
 5. **Did it clarify the reward history?**
-   - **Yes.** The FBI continues to offer an official standalone reward of up to $50,000. Historical local community and Crime Stoppers pledges were added at various periods, but the FBI offer remains the primary active reward.
+   - **Yes.** The FBI currently offers up to $50,000; NewsChannel 5 reports that the FBI first offered $25,000 in 2010 and doubled it to $50,000 in 2016.
 6. **What questions remain for human review?**
-   - Retaining the official height measurement discrepancy (4'9" MNPD vs. 5'1" FBI/NamUs) as an unresolved descriptive difference.
-   - Evaluating readiness for formal CASE file promotion upon human reviewer sign-off.
-
+   - Preserve the 4'9" vs. 5'1" official height discrepancy.
+   - Decide how much secondary street-level chronology belongs in a final public CASE file under the historical-juvenile privacy restraint.
+   - Preserve the distinction between confirmed current missing status and historical investigative theories / reported sightings.
