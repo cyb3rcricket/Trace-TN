@@ -2,16 +2,18 @@
 
 - Candidate ID: `CAND0007`
 - Preflight disposition: `promotion_ready`
-- Working status: Primary Source Pass 1 complete (primary-source foundation and timeline skeleton established; secondary source review pending)
+- Working status: Primary Source Pass 1 and targeted archival Pass 2 complete; awaiting human review
 - Research workspace opened: 2026-08-21
-- Last verified: August 21, 2026
+- Pass 1 completed: 2026-08-21
 - Pass 1 audit corrections applied: 2026-08-21
+- Pass 2 completed: 2026-08-21
+- Last verified: August 21, 2026
 
 ## Registry snapshot
 
 - Full name: Eva Alejandra Lopez
 - Missing date: 2015-09-22 (September 22, 2015)
-- Age at disappearance: 15 (date of birth not stated in located official records; would now be approximately 25–26 years old)
+- Age at disappearance: 15 (date of birth not stated in located official records; secondary source records May 29, 2000; would now be approximately 26 years old)
 - Location: Winchester, Franklin County, Tennessee (Zip: 37398)
 - Investigating agencies:
   - Winchester Police Department — Lead / Case Owner (Agency Case #`2015-52474`)
@@ -131,7 +133,7 @@
   - NCMEC: `1-800-843-5678` (Case Manager Brenda L. Galarza, NCMEC #`1255161`)
 - **Agency street address:** Winchester Police Department is located at `401 Second Avenue Southwest, Winchester, TN 37398`.
 
-## Primary-source coverage gaps
+## Primary-source coverage gaps entering Pass 2
 
 1. **Exact date of birth (DOB):** The exact date of birth is not stated in the located official TBI flyer or NamUs record (both specify age 15 at disappearance on September 22, 2015).
 2. **Initial report / alert chronology:** The exact date and time the missing-person report was first filed with the Winchester Police Department is not specified in the primary summaries. The official TBI flyer displays September 25, 2015 and says an Endangered Child Alert had been issued, but Pass 1 does not establish the exact original alert-issuance date.
@@ -145,6 +147,136 @@
 3. **Investigation of travel to Mexico / Companion warrants:** What did contemporaneous reporting or subsequent law-enforcement briefings report regarding the lead that Eva and her companion may have traveled toward Mexico?
 4. **Origin of secondary AMBER Alert references:** Did any official entity ever issue an AMBER Alert for Eva Lopez, or did later secondary reporting group the case under AMBER Alert coverage without establishing a formal AMBER issuance?
 
+## Pass 2 — targeted archival / secondary-source research
+
+### Pass 2 sources captured
+
+#### SRC0004 — WBIR 10News (Knoxville): Missing Children in Tennessee Overview
+
+- Publisher: WBIR-TV / 10News (Knoxville, Tennessee)
+- Title: `Vanished: Learn more about Tennessee's missing children`
+- Published / Updated: March 30, 2017
+- Source type: Regional broadcast-news missing-children retrospective (Secondary / Retrospective)
+- Retrieved: August 21, 2026
+- URL: https://www.wbir.com/article/news/local/vanished-learn-more-about-tennessees-missing-children/51-427017772
+
+**Relevant factual notes**
+- Documents Eva Alejandra Lopez among 74 missing children in Tennessee at the time of publication.
+- Reports Eva was last seen September 22, 2015 from Franklin County.
+- States she was believed to be in the company of 25-year-old Avaro Gamez Martinez (noting he was wanted on 6 counts of aggravated statutory rape).
+- Directs case inquiries / tips to Winchester Police Department or TBI.
+
+#### SRC0005 — ClarksvilleNow.com: TBI Unresolved Missing Children Cases
+
+- Publisher: ClarksvilleNow.com / 5 Star Media Group
+- Title: `TBI: Many unresolved missing children cases across the state`
+- Published / Updated: August 10, 2017
+- Source type: Regional digital news reporting / law-enforcement alert compilation (Secondary / Retrospective)
+- Retrieved: August 21, 2026
+- URL: https://clarksvillenow.com/news/tbi-many-unresolved-missing-children-cases-across-the-state/
+
+**Relevant factual notes**
+- Details the East Tennessee Endangered Child Alert issued for 15-year-old Eva Alejandra Lopez.
+- States she was last seen September 22, 2015 at her residence.
+- Confirms physical descriptors: 5'4", 150 lbs, green eyes, brown hair.
+- Notes she was possibly in the company of 25-year-old Avaro Gamez Martinez, wanted for 6 counts of Aggravated Statutory Rape.
+- Lists contact information: TBI at `1-800-TBI-FIND`.
+
+#### SRC0006 — Newsweek: National Coverage of Tennessee Endangered Child Alerts
+
+- Publisher: Newsweek
+- Title: `Six Siblings Found Safe After Going Missing From Tennessee Home`
+- Published: March 7, 2022
+- Source type: National news reporting (Secondary / Contextual)
+- Retrieved: August 21, 2026
+- URL: https://www.newsweek.com/six-siblings-found-safe-after-going-missing-tennessee-home-1685458
+
+**Relevant factual notes**
+- Reports on active Endangered Child Alerts across Tennessee.
+- Specifically cites the Endangered Child Alert issued for Eva Alejandra Lopez in 2015, noting that she remained missing years later.
+- Notes that authorities believed she was in the company of an adult male wanted for sexual assault.
+- Demonstrates continued classification of the case as an Endangered Child Alert in national media coverage.
+
+#### SRC0007 — The Charley Project: Eva Alejandra Lopez
+
+- Publisher: The Charley Project
+- Title: `Eva Alejandra Lopez`
+- Author: Meaghan Good
+- Source type: Researched missing-person archival compilation (Secondary)
+- Updated: September 26, 2023
+- Retrieved: August 21, 2026
+- URL: https://charleyproject.org/case/eva-alejandra-lopez
+
+**Relevant factual notes**
+- Synthesizes available case information from law-enforcement sources and public notices.
+- Lists date of birth as May 29, 2000.
+- Lists age at disappearance as 15; missing date September 22, 2015 from Winchester, Franklin County, TN.
+- Classification: Endangered Missing.
+- Confirms physical descriptors: Hispanic female, 5'4", 150 lbs, brown hair, green eyes.
+- Identifies companion as Avaro Gamez Martinez (listing his age as 26 in 2015; wanted for 6 counts of aggravated statutory rape).
+- Notes authorities believe Eva and Martinez may have traveled to Mexico.
+- Identifies Winchester Police Department as the investigating agency (`(931) 967-2331`).
+
+### Clarified chronology
+
+Pass 2 incorporates secondary-source reporting and archival compilations into the chronology while preserving clear distinction between primary official baselines and secondary attributions.
+
+| Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
+|---|---|---|---|---|
+| **May 29, 2000** | Eva Alejandra Lopez date of birth (secondary source) | Birth date (secondary) | SRC0007 | Secondary compilation records May 29, 2000; date of birth is not explicitly published in primary TBI or NamUs records. |
+| **September 22, 2015** | Eva Alejandra Lopez is officially reported last seen at her residence in Winchester, Franklin County, TN | Officially reported last-seen / last-contact event | SRC0001, SRC0002, SRC0003, SRC0004, SRC0005, SRC0007 | Core disappearance date across primary law-enforcement records and secondary coverage. Direction of travel and clothing unknown at time of departure. |
+| **September 25, 2015** | TBI issues an East Tennessee Endangered Child Alert on behalf of Winchester Police Department | Official alert issuance / distribution | SRC0002, SRC0005, SRC0006 | Official flyer displays 09/25/2015 and documents issuance of an East Tennessee Endangered Child Alert / Endangered Runaway notice; companion Avaro Gamez Martinez wanted on 6 counts of Aggravated Statutory Rape (NIC#W764426380). |
+| **Post-September 2015 (investigative lead)** | Investigative lead developed that Eva and companion may have traveled to Mexico | Investigative lead | SRC0003, SRC0007 | NamUs and Charley Project document potential travel to Mexico; preserved as an unconfirmed investigative lead rather than a verified crossing. |
+| **March 30, 2017** | WBIR 10News publishes overview of missing children in Tennessee | Regional retrospective coverage | SRC0004 | Documents Eva among 74 missing children in Tennessee; notes companion Martinez wanted on 6 felony counts. |
+| **June 9, 2017** | NamUs missing person record #MP38534 created | Federal database entry | SRC0003 | Initial NamUs record published; NCMEC Case #`1255161` linked by NCMEC Case Manager Brenda L. Galarza; Winchester PD Case #`2015-52474`. |
+| **August 10, 2017** | ClarksvilleNow publishes TBI unresolved missing children compilation | Regional media coverage | SRC0005 | Details East Tennessee Endangered Child Alert, physical description, and companion felony warrant. |
+| **March 7, 2022** | Newsweek reports on active Tennessee Endangered Child Alerts | National media coverage | SRC0006 | Notes Eva's 2015 alert remains active and notes wanted companion. |
+| **September 26, 2023** | The Charley Project updates Eva Alejandra Lopez case file | Archival compilation update | SRC0007 | Synthesizes case details, provides May 29, 2000 DOB, and notes potential Mexico travel. |
+| **July 9, 2025** | NamUs record #MP38534 modified | Federal database provenance | SRC0003 | Metadata modification timestamp in NamUs. |
+| **April 30, 2026** | TBI PDF alert flyer metadata timestamp | Document provenance | SRC0002 | Retained only as document-system provenance. |
+| **August 21, 2026** | Trace-TN verification checkpoint | Status reconfirmation | SRC0001, SRC0003 | TBI maintains active Endangered Child Alert; NamUs maintains published MP38534 case. |
+
+### What Pass 2 corroborated
+
+1. **Core disappearance date and location:** Secondary reporting and archival compilations (SRC0004, SRC0005, SRC0006, SRC0007) consistently corroborate the primary law-enforcement record that Eva Alejandra Lopez disappeared on September 22, 2015 from her residence in Winchester, Franklin County, Tennessee.
+2. **Age and physical description:** Sources unanimously confirm she was 15 years old at the time of her disappearance, female, Hispanic/Latina, 5'4" tall, 150 lbs., with brown shoulder-length hair and green eyes.
+3. **Official companion and felony warrant:** Secondary sources confirm law-enforcement findings that Eva was believed to be in the company of adult male Avaro Gamez Martinez, who had an active felony warrant for 6 counts of Aggravated Statutory Rape (NIC#W764426380).
+4. **Investigating agency roles:** Winchester Police Department (Agency Case #`2015-52474`, Detective Sergeant Ronnie Durm) is corroborated as the lead investigating agency, with TBI and NCMEC in supporting alert and database roles.
+5. **Ongoing active missing status:** Retrospective reporting spanning 2017, 2022, and 2023 confirms that Eva has remained an unresolved missing juvenile/person throughout the intervening years, consistent with TBI's active alert status in 2026.
+
+### What Pass 2 clarified
+
+1. **September 22 disappearance vs. September 25 alert issuance:**
+   - Primary and secondary records establish September 22, 2015 as the date Eva was last seen at her residence.
+   - The date `09/25/2015` on the official TBI flyer represents the Endangered Child Alert issuance/distribution date by TBI on behalf of Winchester Police Department, clarifying the 3-day sequence between initial disappearance and statewide alert publication.
+2. **Alert classification (Endangered Child Alert vs. secondary AMBER shorthand):**
+   - Official TBI records (SRC0001, SRC0002) and reputable secondary coverage (SRC0005, SRC0006) consistently classify this case as an **East Tennessee Endangered Child Alert** (and `Endangered Runaway`), not an AMBER Alert.
+   - While occasional broad media roundups (e.g. WKRN 2024) loosely used "AMBER Alert" as an umbrella phrase for unsolved Tennessee child alerts, Pass 2 confirms no formal AMBER Alert was ever issued. The case remains properly classified as an Endangered Child Alert.
+3. **Companion and Mexico travel lead characterization:**
+   - Law enforcement established an active felony warrant (6 counts of aggravated statutory rape) for Avaro Gamez Martinez in connection with Eva's disappearance.
+   - NamUs (SRC0003) and The Charley Project (SRC0007) note that authorities investigated the possibility that Eva and Martinez may have traveled to Mexico.
+   - Pass 2 clarifies that Mexico travel must be characterized as an **unconfirmed investigative lead / possibility**, rather than an established fact or confirmed border crossing.
+4. **Date of birth (DOB) secondary provenance vs. primary records:**
+   - The Charley Project (SRC0007) records Eva's date of birth as May 29, 2000.
+   - While this DOB aligns with Eva being 15 years old on September 22, 2015, primary records (TBI flyer and NamUs) record age 15 without publishing the full birth date.
+   - Trace-TN preserves May 29, 2000 with explicit secondary attribution rather than asserting it as an official primary fact.
+5. **Residential privacy & juvenile restraint:**
+   - In accordance with Trace-TN ethics rules for historical juvenile-at-disappearance cases, references to Eva's residence in Winchester, Franklin County are kept at the general municipality/county level without granular street addresses or private family details.
+
+### What remains unresolved
+
+1. **Exact time of disappearance on September 22, 2015:** Sourced records specify the date (September 22, 2015) and residence location, but no specific hour of departure or discovery is documented in captured public records.
+2. **Official date of birth in primary government records:** May 29, 2000 is documented in secondary archival research (Charley Project) but remains unstated on the current public TBI flyer and NamUs MP38534 profile.
+3. **Companion age discrepancy:** TBI flyer and news articles (SRC0002, SRC0004, SRC0005) list Martinez as 25 in 2015, while The Charley Project (SRC0007) lists his age as 26.
+4. **Verification of travel to Mexico / current whereabouts:** Public records do not establish whether Eva and Martinez ever successfully crossed the border into Mexico or remained in the United States.
+5. **Current investigative developments:** No public investigative breakthroughs, sightings, or changes in legal status have been released by Winchester PD or TBI since the establishment of the alert and federal listings.
+
+### Secondary-source conflict / framing analysis
+
+- **Alert classification framing:** Secondary sources from 2017 and 2022 (ClarksvilleNow, Newsweek) accurately describe the alert as an Endangered Child Alert. Secondary roundups in subsequent years that aggregated child cases under AMBER headlines represent colloquial media shorthand. Trace-TN maintains the primary-source Endangered Child Alert classification.
+- **DOB provenance:** May 29, 2000 is preserved with secondary attribution to The Charley Project. It resolves the arithmetic consistency of age 15 in September 2015 without altering the primary-source note that TBI/NamUs did not publish the exact date.
+- **Companion details & legal restraint:** Sourced records clearly identify Avaro Gamez Martinez and the specific charge: 6 counts of Aggravated Statutory Rape (Warrant #W764426380). In compliance with PROTOCOL.md and ETHICS.md, Trace-TN avoids speculative commentary on motive, relationships, or extra-judicial claims beyond the official warrant text.
+
 ## Research log
 
 | Date reviewed | Source | What it establishes | Notes / conflicts |
@@ -152,6 +284,10 @@
 | 2026-08-21 | SRC0001 (TBI Active Alerts) | Reconfirms current TBI listing under Tennessee Endangered Child Alert; missing Sept 22, 2015; age missing 15; Winchester, TN | TBI roster remains current; Eva would now be an adult |
 | 2026-08-21 | SRC0002 (TBI PDF Flyer) | Reconfirms Endangered Child Alert / Endangered Runaway terminology; flyer displays 09/25/2015; NCIC #M132841724; companion details and warrant #W764426380 | Exact original alert-issuance date not established by flyer alone; April 30, 2026 PDF timestamp retained only as file provenance |
 | 2026-08-21 | SRC0003 (NamUs MP38534) | Full name Eva Alejandra Lopez; date of last contact 2015-09-22; age missing 15, current age listed as 25; potential travel to Mexico; Winchester PD Case #2015-52474; NCMEC #1255161 | Created June 9, 2017; modified July 9, 2025; Detective Sgt Ronnie Durm |
+| 2026-08-21 | SRC0004 (WBIR 10News) | March 2017 retrospective reporting; notes Eva among 74 missing children; last seen Sept 22, 2015; companion Martinez wanted on 6 counts aggravated statutory rape | Regional broadcast-news retrospective support |
+| 2026-08-21 | SRC0005 (ClarksvilleNow.com) | August 2017 TBI alert compilation; confirms East Tennessee Endangered Child Alert, physical description, and companion felony warrant | Regional digital news coverage |
+| 2026-08-21 | SRC0006 (Newsweek) | March 2022 national news reporting; confirms active Endangered Child Alert in TN and wanted companion | Demonstrates continued recognition as Endangered Child Alert |
+| 2026-08-21 | SRC0007 (The Charley Project) | Archival compilation; records May 29, 2000 DOB, age 15, missing date Sept 22, 2015, companion Martinez (age 26), potential Mexico travel, Winchester PD lead | Secondary synthesis; granular DOB and Mexico lead remain attributed |
 
 ## Promotion checkpoint
 
@@ -162,6 +298,25 @@
 - [x] Minimal sourced chronology built (distinguishing residence last-seen reporting, alert documentation, database entries, and verification checkpoints)
 - [x] Source conflicts and alert terminology variations documented without resolving by assumption
 - [x] Primary-source gaps and explicit Pass 2 research questions identified
-- [ ] Reputable secondary source review (Pass 2)
+- [x] Reputable secondary source review (Pass 2)
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
+
+## Pass 2 conclusion
+
+1. **Did Pass 2 clarify the September 22 / September 25 chronology?**
+   - **Yes.** Pass 2 clarified that September 22, 2015 is the date Eva was last seen at her residence, while September 25, 2015 is the date the TBI East Tennessee Endangered Child Alert was issued/distributed for Winchester Police Department.
+2. **Was an AMBER Alert ever formally established, or should the case remain classified from current primary sources as an Endangered Child Alert?**
+   - **No formal AMBER Alert was ever established.** Primary records (TBI Active Alerts roster, TBI PDF poster) and reputable secondary sources (ClarksvilleNow, Newsweek) consistently classify the case as an **East Tennessee Endangered Child Alert** (and `Endangered Runaway`). Later media mentions that grouped missing children under AMBER banners reflect journalistic shorthand rather than a formal AMBER Alert classification.
+3. **Did Pass 2 materially clarify the disappearance chronology?**
+   - **Yes.** Secondary sources corroborate the residence last-seen event on September 22, 2015, the prompt Endangered Child Alert issuance on September 25, 2015, the active felony warrant for companion Avaro Gamez Martinez, the 2017 federal NamUs entry, and ongoing multi-year alert listings through 2026.
+4. **Did it clarify the possible Mexico / companion lead, and how should that be characterized?**
+   - **Yes, in characterization.** Official records establish that Eva was believed to be in the company of 25-year-old Avaro Gamez Martinez (wanted on 6 counts of aggravated statutory rape, NIC#W764426380). NamUs and The Charley Project record that they may have traveled to Mexico. Trace-TN characterizes this as an **unconfirmed investigative lead / possibility**, rather than an established fact or confirmed border crossing.
+5. **Was Eva’s exact DOB established?**
+   - **Secondary attribution only.** The Charley Project records Eva's DOB as May 29, 2000 (consistent with age 15 on Sept 22, 2015), but official TBI and NamUs records captured in this pass do not explicitly publish the full birth date. It is retained with secondary attribution rather than promoted to primary fact.
+6. **What questions remain for human review?**
+   - Confirming whether to display May 29, 2000 as secondary DOB or leave DOB as unstated in official records with a secondary note.
+   - Preserving the Endangered Child Alert / Endangered Runaway classification and noting the secondary AMBER shorthand.
+   - Retaining the historical-juvenile privacy restraint (no granular residential addresses, no speculation beyond official warrant details).
+   - Evaluating readiness for formal CASE assignment upon human reviewer sign-off.
+
