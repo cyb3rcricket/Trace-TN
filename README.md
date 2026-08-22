@@ -8,16 +8,19 @@ The goal is not to conduct amateur criminal investigations. The goal is to make 
 
 ## Current status
 
-Trace-TN has completed its initial three-case methodology pilot and its first post-pilot case:
+Trace-TN currently has five reviewed case records:
 
 - CASE0001 — Layla Santanello — **Complete for now**
 - CASE0002 — Jennifer Wix — **Complete for now**
 - CASE0003 — Daniel James Dewey — **Complete for now**
 - CASE0004 — Bethany Leanne Markowski — **Complete for now**
+- CASE0005 — Tabitha Danielle Tuders — **Complete for now**
 
 **Complete for now** describes the current Trace-TN research pass, not the status of the underlying missing-person investigation. A case can be reopened when a material new primary source, authoritative update, or previously inaccessible archival record becomes available.
 
-CASE0004 is the project's first historical juvenile-at-disappearance case. The scope was expanded narrowly to allow cases in which the missing person would now be an adult and remains publicly listed as missing by an official source. Current minors remain out of scope for v0.1.
+CASE0004 and CASE0005 are historical juvenile-at-disappearance cases. The scope allows these cases only when the missing person would now be an adult and remains publicly listed as missing by an official source. Current minors remain out of scope for v0.1.
+
+CASE0005 is also the first case to receive an external deep-research red-team pass before human review. External systems were used only for read-only source discovery; Trace-TN independently checked findings before incorporation. The red-team pass improved source depth but did not produce an escalation-worthy finding.
 
 The methodology remains intentionally stable unless a later case exposes a genuinely new evidence, safety, or reproducibility problem.
 
@@ -34,7 +37,7 @@ Trace-TN maintains a structured intake and triage layer separately from complete
 - [`scripts/build-public.py`](scripts/build-public.py) — canonical public regeneration command; checks escalation holds before writing generated public output.
 - [`docs/research-queue.html`](docs/research-queue.html) — public placeholder index for candidates currently classified `strong` or `good` and not already represented by a completed Trace-TN CASE file.
 
-The current in-progress working set is Kevin Darryl Greene (`CAND0015`), Linda Carol Taylor (`CAND0065`), Tabitha Danielle Tuders (`CAND0107`), and Eva Alejandra Lopez (`CAND0007`). These files remain keyed to candidate IDs while the research is incomplete.
+The current in-progress working set is Kevin Darryl Greene (`CAND0015`), Linda Carol Taylor (`CAND0065`), and Eva Alejandra Lopez (`CAND0007`). Tabitha Danielle Tuders (`CAND0107`) has been promoted to CASE0005.
 
 The internal research-priority score measures researchability, source quality, verification potential, project fit, and Trace-TN's ability to add useful organization. It is **not** a ranking of the importance of missing people and is not displayed on the public site.
 
