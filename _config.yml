@@ -9,4 +9,5 @@ exclude:
   - RESEARCH-QUEUE.md
   - cases
   - data
+  - research
   - scripts
