@@ -9,19 +9,20 @@ This is the second Trace-TN manual pilot case. Primary and reputable secondary s
 - **Tennessee connection:** Robertson County / Springfield area, Tennessee
 - **Investigating agency/agencies:** Robertson County Sheriff's Office (RCSO); later reporting also identifies the Tennessee Bureau of Investigation (TBI) as actively involved.
 - **Current lead agency, if publicly stated:** TBI, according to October 2025 NewsChannel 5 reporting. (SEC0004)
-- **Official identifiers:** NCMEC lists Jennifer as a companion in Adrianna Wix's missing-child record and gives Jennifer NCIC #M103965019.
+- **Official identifiers:** Jennifer NamUs #MP53; Jennifer NCIC #M103965019 via NCMEC's companion listing; Adrianna companion NamUs #MP1488.
 - **Current documented law-enforcement status:** Missing. RCSO's current Major Unsolved Cases page continues to list Jennifer and Adrianna as missing and says the investigation is underway.
 - **Status source:** SRC0001
 - **Investigative classification/assessment, if publicly stated:** RCSO announced on December 16, 2013 that the investigation had been formally reclassified from a missing-person case to a homicide case after having been treated as a homicide investigation since the early stages.
 - **Other legal/civil status, if materially relevant:** NewsChannel 5 reported in 2025 that the family obtained a civil declaration of death before filing a wrongful-death lawsuit. This is preserved separately from law-enforcement status. (SEC0004)
 - **Research status:** Complete for now.
-- **Last checked:** August 12, 2026
+- **Last checked:** August 22, 2026
 
 **Status caution:** A homicide investigation, a civil-court declaration of death, and an official located-deceased law-enforcement status are different things. Trace-TN therefore continues to record Jennifer's formal public missing-person status as missing while separately preserving the homicide classification and reported civil-court development.
 
 ## Associated minor reference
 
-- **Adrianna Wix:** Jennifer's minor daughter, who disappeared in the same event according to RCSO and NCMEC.
+- **Adrianna Wix:** Jennifer's minor daughter, who disappeared in the same event according to RCSO, NCMEC, and the companion NamUs record.
+- Adrianna's NamUs #MP1488 is retained only as a joint-case identifier and source-provenance point.
 - Adrianna is referenced only where necessary to accurately represent Jennifer's disappearance and the official joint-case record.
 - Trace-TN does not reproduce Adrianna's physical description, identifying marks, age-progression details, or other juvenile-specific information in this adult case file.
 
@@ -108,6 +109,37 @@ This is the second Trace-TN manual pilot case. Primary and reputable secondary s
 - Its main text says they were last seen by family on March 24, while an update says they were last seen March 25, reproducing the same date-layering issue visible on the current RCSO page.
 - The legacy page lists a $25,000 reward for information leading to locating Jennifer and Adrianna.
 - Juvenile-specific descriptive information on the legacy page is intentionally not reproduced in Trace-TN CASE0002.
+
+### SRC0006 — NamUs missing-person record: Jennifer Wix
+
+- **Publisher:** National Missing and Unidentified Persons System (NamUs) / U.S. Department of Justice
+- **Source type:** Official federal missing-person repository
+- **Published:** Current public record
+- **Displayed Date Created:** April 12, 2021
+- **Retrieved:** August 22, 2026
+- **URL:** https://namus.nij.ojp.gov/case/MP53
+
+**Relevant factual notes**
+
+- NamUs maintains the direct public record at missing-person identifier #MP53 for Jennifer Wix.
+- The public record displays `Date Created: April 12, 2021`.
+- Trace-TN uses this record as an additional official adult-focused identifier and repository source; it does not use the administrative creation date as the disappearance date or an investigative-event date.
+
+### SRC0007 — NamUs companion missing-person record: Adrianna Wix
+
+- **Publisher:** National Missing and Unidentified Persons System (NamUs) / U.S. Department of Justice
+- **Source type:** Official federal missing-person repository
+- **Published:** Current public record
+- **Displayed Date Created:** April 12, 2021
+- **Retrieved:** August 22, 2026
+- **URL:** https://namus.nij.ojp.gov/case/MP1488
+
+**Relevant factual notes**
+
+- NamUs maintains the direct public record at missing-person identifier #MP1488 for Adrianna Wix.
+- The public record displays `Date Created: April 12, 2021`.
+- CASE0002 retains this source only to document the official joint-case record and companion identifier. Juvenile-specific descriptive material is intentionally not reproduced.
+- As with SRC0006, the NamUs creation date is repository metadata, not a disappearance or investigative-event date.
 
 ## Reputable secondary source log
 
@@ -201,7 +233,7 @@ These sources are used for later attributed statements and developments that are
 - **Earlier/source A account:** Official and secondary sources show $25,000, $17,000, and $27,000 reward totals at different points. (SRC0002, SRC0003, SRC0005, SEC0001)
 - **Later/source B account:** The current RCSO page lists $17,000. (SRC0001)
 - **Status:** Evolving / unexplained.
-- **Notes:** The located sources do not establish a complete explanation for the transitions. Trace-TN does not infer whether reward components expired, changed, were withdrawn, or are simply omitted from the current page.
+- **Notes:** The located sources do not establish a complete explanation for the transitions. Trace-TN does not infer whether reward components expired, changed, were withdrawn, or are simply omitted from the current page. A 2026 external deep-research pass flagged a WKRN article as reporting a $20,000 figure, but a separate verification attempt could not independently retrieve or corroborate that amount; it is therefore not added to the accepted reward history at this time.
 
 ### DIS0003 — Missing status and homicide classification coexist
 
@@ -223,7 +255,7 @@ These sources are used for later attributed statements and developments that are
 - RCSO publishes later attributed accounts concerning the evening of March 25 and March 26, but explicitly says those accounts were never independently corroborated.
 - The located public sources do not explain the evidentiary basis for the homicide classification beyond RCSO's statements about foul-play implications and its long-standing homicide treatment of the case.
 - TBI confirmed in June 2024 that multiple locations were being searched as part of the case but did not disclose the locations, tips, or results.
-- The reward history remains incomplete: located sources show $17,000, $25,000, and $27,000 at different points without a complete public explanation.
+- The reward history remains incomplete: accepted located sources show $17,000, $25,000, and $27,000 at different points without a complete public explanation.
 - The underlying court order for the reported 2025 civil declaration of death has not been independently reviewed in Trace-TN; the development is currently represented through reputable secondary reporting only.
 
 A gap in these public sources is not evidence that the underlying investigation lacks additional information.
@@ -247,7 +279,7 @@ A gap in these public sources is not evidence that the underlying investigation 
 ### OBS0003 — The adult-only scope can handle a joint disappearance without creating a juvenile dossier
 
 - **Observation:** The official record treats Jennifer and Adrianna's disappearances jointly, so omitting Adrianna entirely would make Jennifer's record inaccurate. At the same time, most juvenile-specific descriptive material is unnecessary to understand Jennifer's case.
-- **Based on:** SRC0001, SRC0002, SRC0004, SRC0005 and Trace-TN protocol.
+- **Based on:** SRC0001, SRC0002, SRC0004, SRC0005, SRC0007 and Trace-TN protocol.
 - **Why it may matter:** CASE0002 demonstrates that limited necessary references to a minor can preserve evidentiary accuracy while maintaining the v0.1 adult-only boundary.
 - **Status:** Methodological observation.
 
@@ -281,7 +313,8 @@ A gap in these public sources is not evidence that the underlying investigation 
 
 ## Reviewed secondary material not promoted into case evidence
 
-- Later reporting about human remains discovered in Springfield was reviewed. No located law-enforcement statement established that those remains were evidence in the Wix disappearance. Trace-TN therefore does not add the discoveries to Jennifer's evidentiary timeline.
+- External deep-research red-team passes in August 2026 revisited 2025–2026 reporting about human remains recovered in Springfield and later identified as belonging to a different individual connected in public reporting to the historical case context. No located law-enforcement statement established those remains as evidence in the Jennifer and Adrianna Wix investigation. Trace-TN therefore keeps that reporting outside the evidentiary timeline and did not trigger escalation.
+- The same red-team review flagged a reported $20,000 WKRN reward figure. Because a separate verification attempt could not independently retrieve or corroborate that amount, it remains unaccepted and is not added to DIS0002's supported reward totals.
 - Family allegations contained in or surrounding the 2025 wrongful-death lawsuit are not treated as established facts and are not reproduced as accusations against private individuals.
 
 ## Open questions

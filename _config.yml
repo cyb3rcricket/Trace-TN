@@ -3,6 +3,7 @@
 exclude:
   - AGENTS.md
   - CASE-TEMPLATE.md
+  - ESCALATION.md
   - ETHICS.md
   - PROTOCOL.md
   - README.md

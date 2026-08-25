@@ -9,7 +9,8 @@ Trace-TN deals with real people, families, and unresolved events. Accuracy and r
 - distinguish sourced facts from analysis;
 - correct mistakes transparently;
 - minimize unnecessary personal information;
-- direct actionable information to the appropriate official investigative channel.
+- direct actionable information to the appropriate official investigative channel;
+- pause normal publication and follow `ESCALATION.md` when a concrete source-backed connection may be materially new or useful.
 
 ## Do not
 
@@ -21,11 +22,14 @@ Trace-TN deals with real people, families, and unresolved events. Accuracy and r
 - build dossiers on relatives, witnesses, or other private individuals;
 - encourage harassment, confrontation, surveillance, or independent contact with people connected to a case;
 - treat rumors, anonymous posts, or AI output as evidence;
-- publish sensitive material merely because it can be found online.
+- publish sensitive material merely because it can be found online;
+- use an escalation as permission to widen research into suspects, private people, relationships, property, or motive.
 
 ## Researcher observations
 
 Trace-TN may record questions, discrepancies, or patterns noticed during research. These must be clearly labeled as observations and must never be presented as proof of what happened.
+
+If an observation may be materially new and potentially useful to an investigating agency, it should move into the controlled escalation workflow rather than becoming a public theory. Escalation requires independent verification, human review, and a public-disclosure hold while the material is assessed.
 
 ## Resolved cases
 

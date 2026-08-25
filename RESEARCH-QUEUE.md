@@ -8,18 +8,17 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 
 ## Summary
 
-- Strong: **6**
+- Strong: **5**
 - Good: **42**
 - Verify first: **32**
-- Low priority / gated: **42**
+- Low priority / gated: **43**
 
-## Strong — 6
+## Strong — 5
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
 | CAND0015 | Kevin Darryl Greene | 12 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0065 | Linda Carol Taylor | 12 | verified_unresolved | — | Strong unresolved-status support, multiple credible sources, and enough dated material provide a solid basis for a careful, verifiable Trace-TN research pass. |
-| CAND0107 | Tabitha Danielle Tuders | 12 | verified_unresolved | — | Strong unresolved-status support, multiple credible sources, and enough dated material provide a solid basis for a careful, verifiable Trace-TN research pass. |
 | CAND0008 | Chloie Leverett | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0007 | Eva Alejandra Lopez | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0009 | Gage Daniel | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
@@ -108,7 +107,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0098 | Jimmy Bingham | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0096 | Shelia Bradford | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
-## Low priority / gated — 42
+## Low priority / gated — 43
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -147,6 +146,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0031 | Robert Jones Jr. | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0046 | Sulmi Caal-Pec | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0006 | Summer Wells | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
+| CAND0107 | Tabitha Danielle Tuders | 0 | verified_unresolved | CASE0005 | Already represented by CASE0005; excluded as a new Trace-TN research target. |
 | CAND0001 | Tah Yah Yona Chavez | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0011 | Thomas Flippin | 0 | resolved_or_located | — | Resolved: Subject located safe on 2026-08-20 per Clarksville Police Department; Silver Alert cancelled. |
 | CAND0048 | Tony Metcalf | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
