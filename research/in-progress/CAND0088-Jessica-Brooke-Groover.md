@@ -17,7 +17,7 @@
   - Roane County Sheriff's Office — Lead / Case Owner (Phone: 865-717-4700; Central Dispatch: 865-354-8045)
 - Official identifiers:
   - NamUs: `MP64775` (Case ID: `64775`)
-- Current public missing status: Active published NamUs case #MP64775; active missing person investigation with Roane County Sheriff's Office; current Charley Project record maintained as unresolved.
+- Current public missing status: NamUs MP64775 remains published and identifies the Roane County Sheriff's Office as the investigating agency.
 
 ## Physical and descriptive profile
 
@@ -53,11 +53,13 @@
 - Tattoos: "Angelina" on ankle; tattoo on hand.
 - Investigating agency: Roane County Sheriff's Office; Phone: `865-717-4700`.
 
-### SRC0002 — The Charley Project: Jessica Brooke Groover
+## Reputable secondary source log
+
+### SEC0001 — The Charley Project: Jessica Brooke Groover
 
 - Publisher: The Charley Project
 - Document / Page title: `Jessica Brooke Groover`
-- Source type: Established missing-person archival compilation citing NamUs and regional reporting
+- Source type: Established missing-person archival compilation citing NamUs and regional reporting (Secondary / Archival)
 - Published / Updated: Last updated 2026-04-22; retrieved 2026-08-25
 - URL: https://charleyproject.org/case/jessica-brooke-groover
 
@@ -68,13 +70,11 @@
 - Notes last seen in Little Emory Road / Webster Road area.
 - Directs tips to Roane County Sheriff's Office at `865-717-4700`.
 
-## Reputable secondary source log
-
-### SEC0001 — 3B Media News: Search continues for missing Roane County woman
+### SEC0002 — 3B Media News: Search continues for missing Roane County woman
 
 - Publisher: 3B Media News (Roane County, Tennessee)
 - Document / Page title: `Search continues for missing Roane County woman`
-- Source type: Established local journalism reporting Roane County Sheriff's Office search
+- Source type: Established local journalism reporting Roane County Sheriff's Office search (Secondary)
 - Published / Updated: 2020-02-25; retrieved 2026-08-25
 - URL: https://3bmedianews.com/search-continues-for-missing-roane-county-woman/
 
@@ -84,11 +84,11 @@
 - Contemporaneous physical description given as 5'4" and 130 lbs with brown hair and brown eyes.
 - Contact: Roane County Sheriff's Office at `(865) 717-4700` or dispatch `(865) 354-8045`.
 
-### SEC0002 — WATE-TV: Roane County woman still searching for missing sister
+### SEC0003 — WATE-TV: Roane County woman still searching for missing sister
 
 - Publisher: WATE-TV (Knoxville, Tennessee)
 - Document / Page title: `Roane County woman still searching for missing sister after father's murder`
-- Source type: Regional broadcast journalism
+- Source type: Regional broadcast journalism (Secondary)
 - Retrieved: August 25, 2026
 - URL: https://www.wate.com/news/roane-county-news/roane-county-woman-still-searching-for-missing-sister-after-fathers-murder/
 
@@ -101,10 +101,10 @@
 | Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
 |---|---|---|---|---|
 | **August 31, 2019** | Date of last contact recorded in NamUs MP64775 | Federal baseline date | SRC0001 | Sourced to NamUs structured field. |
-| **October 1 / October 2019** | Estimated disappearance window / last sighting in Webster Rd area | Disappearance window | SRC0002, SEC0001 | Sourced to local news and Charley Project archival update. |
-| **Autumn 2019** | Formal missing-person report filed with Roane County Sheriff's Office | Agency report date | SEC0001 | Reporting notes report filed weeks after disappearance. |
-| **February 25, 2020** | Roane County Sheriff's Office issues public appeal for information | Local public appeal | SEC0001 | Sourced to 3B Media News. |
-| **April 22, 2026** | Archival case profile updated | Archival review | SRC0002 | Charley Project confirms case remains open. |
+| **October 1 / October 2019** | Estimated disappearance window / last sighting in Webster Rd area | Disappearance window | SEC0001, SEC0002 | Sourced to local news and Charley Project archival update. |
+| **Autumn 2019** | Formal missing-person report filed with Roane County Sheriff's Office | Agency report date | SEC0002 | Reporting notes report filed weeks after disappearance. |
+| **February 25, 2020** | Roane County Sheriff's Office issues public appeal for information | Local public appeal | SEC0002 | Sourced to 3B Media News. |
+| **April 22, 2026** | Archival case profile updated | Archival review | SEC0001 | Charley Project confirms case remains open. |
 | **August 25, 2026** | Verification checkpoint | Active status recheck | SRC0001 | NamUs MP64775 remains published and active. |
 
 ## Date semantics and source conflict analysis
@@ -159,9 +159,26 @@
 
 - [x] Promotion preflight passed
 - [x] Current unresolved status re-verified through NamUs MP64775 and local reporting
-- [x] Primary-source set captured (NamUs MP64775, Charley Project, local journalism)
+- [x] Primary-source set captured (NamUs MP64775)
+- [x] Secondary-source set captured (Charley Project, 3B Media News, WATE-TV)
 - [x] Sourced chronology built with differing date semantics preserved
 - [x] Primary-source coverage gaps identified
 - [x] Secondary-source review complete
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
+
+## Pass 1 verification audit
+
+- **Audit result:** PASS
+- **Sources reopened:**
+  - NamUs MP64775: https://namus.nij.ojp.gov/missing-person-namus-mp64775 (re-verified published; 5'6", 110–120 lbs, August 31, 2019)
+  - The Charley Project: https://charleyproject.org/case/jessica-brooke-groover (reopened; verified archival profile, Oct 1, 2019 date, 115 lbs)
+  - 3B Media News: https://3bmedianews.com/search-continues-for-missing-roane-county-woman/ (reopened; verified Oct 2019, 5'4", 130 lbs)
+  - WATE-TV: https://www.wate.com/news/roane-county-news/roane-county-woman-still-searching-for-missing-sister-after-fathers-murder/ (reopened; verified ongoing case status)
+- **Corrections made:**
+  - Reclassified Charley Project from Primary Source Log to Reputable Secondary Source Log (taxonomy correction: archival compilation).
+  - Updated status wording to exact phrasing: "NamUs MP64775 remains published and identifies the Roane County Sheriff's Office as the investigating agency."
+  - Preserved height (5'6" vs. 5'4") and weight (110–120 lbs vs. 115 lbs vs. 130 lbs) descriptor conflicts without synthetic ranges.
+- **Unresolved conflicts:** August 31, 2019 (NamUs) vs. October 1 / October 2019 (Charley Project / 3B Media) disappearance date semantics; height/weight descriptor conflicts.
+- **Primary gaps:** Roane County Sheriff's Office internal case number; verified transit details.
+- **Publication/promotion gate:** Awaiting human review; promotion to formal CASE assignment blocked until human sign-off.

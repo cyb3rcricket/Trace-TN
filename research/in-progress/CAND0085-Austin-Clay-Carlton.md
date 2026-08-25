@@ -67,11 +67,27 @@
 - Clothing: Jeans, red shirt, black Crocs, backpack.
 - Investigating agency: Obion County Sheriff's Office; Case Number `202200930`; Phone: `731-885-5832`.
 
-### SRC0002 — WBBJ-TV: Missing 29-year-old Austin Carlton from Obion area
+## Reputable secondary source log
+
+### SEC0001 — Thunderbolt Radio: Missing Man from Obion County Still Being Sought
+
+- Publisher: Thunderbolt Radio / Digital News (Northwest Tennessee)
+- Document / Page title: `Missing Man from Obion County Still Being Sought`
+- Source type: Regional broadcast news reporting (Secondary)
+- Published / Updated: 2026-07-28; retrieved 2026-08-25
+- URL: https://thunderboltradio.com/2026/07/28/missing-man-from-obion-county-still-being-sought/
+
+**Relevant reported statements**
+- Reports that Austin had returned from Ohio to Northwest Tennessee to attend a scheduled court appearance in Weakley County prior to disappearing.
+- Disappeared after leaving his mother's home in Obion.
+- Witnesses (two utility linemen) reported seeing him walking down the street carrying a dark backpack toward a wooded area on or shortly after July 26 (reporting notes uncertainty across July 26 and July 27/28).
+- Directs information to Union City Police Department, Obion County Sheriff's Office, or Obion Police Department.
+
+### SEC0002 — WBBJ-TV: Missing 29-year-old Austin Carlton from Obion area
 
 - Publisher: WBBJ-TV (Jackson, Tennessee)
 - Document / Page title: `MISSING: 29-year-old Austin Carlton from Obion area`
-- Source type: Established local journalism reporting Obion Police confirmation
+- Source type: Established local journalism reporting Obion Police confirmation (Secondary)
 - Published / Updated: 2022-08-03; retrieved 2026-08-25
 - URL: https://www.wbbjtv.com/2022/08/03/missing-29-year-old-austin-carlton-from-obion-area/
 
@@ -81,11 +97,11 @@
 - Family reported he was wearing a red shirt, necklace, and carrying a dark backpack with pockets.
 - Directs tips to Obion Police Department at `(731) 536-6244`.
 
-### SRC0003 — WBBJ-TV: Still Missing — Families speak out on search for loved ones
+### SEC0003 — WBBJ-TV: Still Missing — Families speak out on search for loved ones
 
 - Publisher: WBBJ-TV
 - Document / Page title: `Still Missing: Families speak out on search for loved ones`
-- Source type: Established local journalism
+- Source type: Established local journalism (Secondary)
 - Published / Updated: 2024-06-28; retrieved 2026-08-25
 - URL: https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/
 
@@ -93,42 +109,28 @@
 - Confirms Austin Clay Carlton remained missing from Obion County as of mid-2024.
 - Case actively maintained by Obion Police Department.
 
-### SRC0004 — WBBJ-TV: Several West Tennessee disappearances remain unsolved
+### SEC0004 — WBBJ-TV: Several West Tennessee disappearances remain unsolved
 
 - Publisher: WBBJ-TV
 - Document / Page title: `Still Missing: Several West Tennessee disappearances remain unsolved`
-- Source type: Established local journalism
+- Source type: Established local journalism (Secondary)
 - Published / Updated: 2025-11-21; retrieved 2026-08-25
 - URL: https://www.wbbjtv.com/2025/11/21/still-missing-several-west-tennessee-disappearances-remain-unsolved/
 
 **Relevant factual notes**
 - Confirms Austin Clay Carlton remains an open, unsolved missing person investigation in West Tennessee.
 
-## Reputable secondary source log
-
-### SEC0001 — Thunderbolt Radio News Report
-
-- Publisher: Thunderbolt Radio / Digital News (Northwest Tennessee)
-- Document / Page title: `Authorities continue search for missing Obion County man`
-- Source type: Regional broadcast news reporting
-- Retrieved: August 25, 2026
-- URL: https://thunderboltradio.com
-
-**Relevant reported statements**
-- Reports that Austin had returned from a facility in Ohio to attend a court date in Weakley County prior to disappearing.
-- Disappeared from mother's home in Obion while she stepped into another room.
-- Witnesses (two utility linemen) reported seeing him walking down the street carrying a dark backpack toward a wooded area.
-- Directs information to Union City Police Department, Obion County Sheriff's Office, or Obion Police Department.
-
 ## Minimal sourced chronology
 
 | Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
 |---|---|---|---|---|
-| **July 2022** | Austin returns to Obion County, TN from Ohio for scheduled court appearance | Travel / Baseline context | SEC0001 | Sourced to family statements in local reporting. |
-| **July 26, 2022** | Austin is last seen at mother's residence in Obion; seen by utility linemen walking down street | Date of last contact | SRC0001, SRC0002, SEC0001 | Official NamUs date of last contact; missing report filed. |
-| **August 3, 2022** | Obion Police Department publicly appeals for information via WBBJ-TV | Official public appeal | SRC0002 | Initial broadcast appeal with physical descriptors. |
-| **June 28, 2024** | Case reviewed and confirmed active in multi-case missing person broadcast | Multi-year review | SRC0003 | Obion Police confirmed open investigation. |
-| **November 21, 2025** | WBBJ-TV West Tennessee missing persons update confirms case unresolved | Regional status update | SRC0004 | Ongoing unsolved status confirmed. |
+| **July 2022** | Austin returns to Northwest TN from Ohio for scheduled Weakley County court appearance | Travel / Baseline context | SEC0001 | Minimal context sourced to local reporting. |
+| **July 26, 2022** | Austin is last seen at mother's residence in Obion | Date of last contact | SRC0001, SEC0002 | Official NamUs date of last contact; missing report filed. |
+| **July 26–28, 2022 (approximate)** | Utility linemen report seeing Austin walking down street with dark backpack | Reported sighting | SEC0001 | Sighting date uncertainty preserved across July 26 vs. July 27/28. |
+| **August 3, 2022** | Obion Police Department publicly appeals for information via WBBJ-TV | Official public appeal | SEC0002 | Initial broadcast appeal with physical descriptors. |
+| **June 28, 2024** | Case reviewed and confirmed active in multi-case missing person broadcast | Multi-year review | SEC0003 | Obion Police confirmed open investigation. |
+| **November 21, 2025** | WBBJ-TV West Tennessee missing persons update confirms case unresolved | Regional status update | SEC0004 | Ongoing unsolved status confirmed. |
+| **July 28, 2026** | Thunderbolt Radio retrospective coverage notes case remains open | Retrospective reporting | SEC0001 | Regional news appeal for information. |
 | **August 25, 2026** | Verification checkpoint | Active status recheck | SRC0001 | NamUs MP100604 remains active and published. |
 
 ## Date semantics and source conflict analysis
@@ -138,6 +140,11 @@
 - **Obion Police Department:** Lead local investigating agency and public contact in broadcast announcements (`731-536-6244`).
 - **Obion County Sheriff's Office:** Listed as Case Owner in federal repository NamUs with Case Number `202200930` (`731-885-5832`).
 - **Trace-TN disposition:** Both agencies operate in coordination within Obion County; both contact channels and case numbers are preserved for comprehensive case provenance.
+
+### CON0002 — Linemen sighting date uncertainty
+
+- **Linemen sighting timing:** Local secondary reporting preserves uncertainty regarding whether utility linemen observed Austin walking with his backpack on July 26, 2022 (the date of last contact at the residence) or one to two days later (July 27 or 28).
+- **Trace-TN disposition:** Preserved as a documented date uncertainty rather than collapsing the reported sighting into a single definitive date.
 
 ## Primary-source coverage gaps
 
@@ -170,6 +177,7 @@
 - [x] No unnecessary personal information included.
 - [x] No private dossiers on family members or witnesses compiled.
 - [x] Residential location generalized.
+- [x] Court references minimized strictly to timeline nexus.
 - [x] Every factual assertion traceable to an identifiable source.
 - [x] No escalation triggers met.
 
@@ -177,9 +185,28 @@
 
 - [x] Promotion preflight passed
 - [x] Current unresolved status re-verified through NamUs MP100604 and broadcast records
-- [x] Primary-source set captured (NamUs MP100604, Obion PD / WBBJ records)
-- [x] Sourced chronology built
+- [x] Primary-source set captured (NamUs MP100604)
+- [x] Secondary-source set captured (WBBJ-TV records, Thunderbolt Radio)
+- [x] Sourced chronology built with date uncertainty preserved
 - [x] Primary-source coverage gaps identified
 - [x] Secondary-source review complete
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
+
+## Pass 1 verification audit
+
+- **Audit result:** PASS
+- **Sources reopened:**
+  - NamUs MP100604: https://namus.nij.ojp.gov/missing-person-namus-mp100604 (re-verified published; 5'11", 170 lbs, tattoos, July 26, 2022)
+  - Thunderbolt Radio: https://thunderboltradio.com/2026/07/28/missing-man-from-obion-county-still-being-sought/ (reopened exact URL; verified reporting on Weakley County court trip context, linemen sighting, Obion PD / OCSO / UCPD contacts)
+  - WBBJ-TV (2022-08-03): https://www.wbbjtv.com/2022/08/03/missing-29-year-old-austin-carlton-from-obion-area/ (re-verified reporting)
+  - WBBJ-TV (2024-06-28): https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/ (re-verified reporting)
+  - WBBJ-TV (2025-11-21): https://www.wbbjtv.com/2025/11/21/still-missing-several-west-tennessee-disappearances-remain-unsolved/ (re-verified reporting)
+- **Corrections made:**
+  - Reclassified WBBJ-TV reporting from Primary Source Log to Reputable Secondary Source Log (taxonomy correction).
+  - Replaced generic domain URL (`https://thunderboltradio.com`) with exact article URL (`https://thunderboltradio.com/2026/07/28/missing-man-from-obion-county-still-being-sought/`).
+  - Preserved linemen sighting date uncertainty (July 26 vs. July 27/28) rather than collapsing into single date.
+  - Minimized Weakley County court references to strictly necessary timeline context.
+- **Unresolved conflicts:** Linemen sighting date uncertainty (July 26 vs. July 27/28).
+- **Primary gaps:** Official law enforcement ground search after-action reports; specific Weakley County court docket / disposition details.
+- **Publication/promotion gate:** Awaiting human review; promotion to formal CASE assignment blocked until human sign-off.

@@ -27,11 +27,11 @@
 - Sex: Female
 - Race / Ethnicity: White / Caucasian
 - Age at disappearance: 19
-- Height: 4'8" (56 inches)
+- Height: **Source conflict** — TBI and NamUs record 4'8" (56 inches); CUE Center records 4'9" (57 inches)
 - Weight: **Source conflict** — TBI records 110 lbs; CUE Center records 90 lbs; NamUs records 90–110 lbs
 - Hair: Brown
 - Eyes: Hazel
-- Distinctive physical features: None listed in captured official primary records
+- Distinctive physical features: Inner left forearm tattoo (eye inside a pyramid, reported by CUE Center); no distinctive marks listed in official primary records
 - Clothing: Clothing at disappearance not described in captured official records
 
 ## Primary source log
@@ -69,29 +69,30 @@
 - Physical descriptors: Height 4'8" (56 inches), Weight 90–110 lbs, Hair Brown, Eyes Hazel.
 - Investigating agency: Sullivan County Sheriff's Office; Case Number `202310-0810`; Contact: Detective Anthony Stevens, `423-279-7330`.
 
-### SRC0003 — CUE Center for Missing Persons: Hollynn Snapp
+## Reputable secondary source log
+
+### SEC0001 — CUE Center for Missing Persons: Hollynn Snapp
 
 - Publisher: Community United Effort (CUE) Center for Missing Persons
 - Document / Page title: `Hollynn Snapp`
-- Source type: Established missing-person nonprofit case clearinghouse
+- Source type: Established missing-person nonprofit case clearinghouse (Secondary / Archival)
 - Published / Updated: Current case profile; retrieved 2026-08-25
 - URL: https://ncmissingpersons.org/hollynn-snapp/
 
 **Relevant factual notes**
 - Missing date recorded as October 5, 2023.
 - Missing from: Kingsport, Tennessee.
-- Demographics: Age 19, Female, 4'8", 90 lbs, brown hair, hazel eyes.
-- Contact: Sullivan County Sheriff's Office at `423-279-7330`.
+- Demographics: Age 19, Female, 4'9", 90 lbs, brown hair, hazel eyes.
+- Distinguishing marks: Tattoo of eye inside a pyramid on inner left forearm.
+- Contact: Sullivan County Sheriff's Office at `423-279-7330`; CUE 24-hour tip line at `910-232-1687`.
 
-## Reputable secondary source log
-
-### SEC0001 — Kingsport Times News Reporting on Hollynn Snapp Disappearance
+### SEC0002 — Kingsport Times News: 'She deserved help': Family seeks answers in Hollynn Snapp's disappearance
 
 - Publisher: Kingsport Times News
-- Document / Page title: `Search continues for Hollynn Snapp, missing since October 2023`
-- Source type: Established local journalism
-- Published / Updated: 2024–2025 reporting; retrieved 2026-08-25
-- URL: https://www.timesnews.net
+- Document / Page title: `'She deserved help': Family seeks answers in Hollynn Snapp's disappearance`
+- Source type: Established local journalism (Secondary)
+- Published / Updated: 2025-06-14; retrieved 2026-08-25
+- URL: https://www.timesnews.net/news/she-deserved-help-family-seeks-answers-in-hollynn-snapps-disappearance/article_f3e49e2e-293d-11ef-93e1-872f2d93e83b.html
 
 **Relevant reported statements**
 - Reports that Hollynn Snapp was last known to be at a residence on Belvedere Drive in the Bell Ridge area of Kingsport, Tennessee, in early October 2023.
@@ -103,11 +104,11 @@
 
 | Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
 |---|---|---|---|---|
-| **October 4, 2023** | Last text communication reported between Hollynn and family | Final reported contact | SEC0001 | Local reporting attributing family communications. |
-| **October 5, 2023** | Official Date of Last Contact recorded in NamUs and CUE Center | Federal/Clearinghouse baseline | SRC0002, SRC0003 | NamUs MP110454 structured date. |
+| **October 4, 2023** | Last text communication reported between Hollynn and family | Final reported contact | SEC0002 | Local reporting attributing family communications. |
+| **October 5, 2023** | Official Date of Last Contact recorded in NamUs and CUE Center | Federal/Clearinghouse baseline | SRC0002, SEC0001 | NamUs MP110454 structured date. |
 | **October 15, 2023** | Date of disappearance recorded on TBI Endangered Young Adult Alert | State alert baseline | SRC0001 | Official TBI registry missing date. |
-| **October 2023** | Sullivan County Sheriff's Office opens missing person investigation (Case #`202310-0810`) and TBI issues Endangered Young Adult Alert | Formal agency initiation | SRC0001, SRC0002, SEC0001 | Case opened; public appeals distributed. |
-| **2024–2025** | Law enforcement executes search warrants in Belvedere Drive area; community awareness vigils held | Investigative action / Community appeal | SEC0001 | Case remains open and unsolved. |
+| **October 2023** | Sullivan County Sheriff's Office opens missing person investigation (Case #`202310-0810`) and TBI issues Endangered Young Adult Alert | Formal agency initiation | SRC0001, SRC0002, SEC0002 | Case opened; public appeals distributed. |
+| **2024–2025** | Law enforcement executes search warrants in Belvedere Drive area; community awareness vigils held | Investigative action / Community appeal | SEC0002 | Case remains open and unsolved. |
 | **August 25, 2026** | Verification checkpoint | Active status recheck | SRC0001, SRC0002 | TBI alert remains active on official roster; NamUs MP110454 remains published. |
 
 ## Date semantics and source conflict analysis
@@ -119,12 +120,11 @@
 - **Secondary reporting:** Records final text message on October 4, 2023 and disappearance immediately following.
 - **Trace-TN disposition:** Preserve both dates explicitly. October 15 is the official TBI alert missing date; October 5 is the NamUs structured last-contact date. Neither date is discarded or averaged.
 
-### CON0002 — Weight description difference (90 lbs vs. 110 lbs vs. 90–110 lbs)
+### CON0002 — Height and weight descriptive variations
 
-- **TBI Alert:** Lists 110 lbs.
-- **CUE Center:** Lists 90 lbs.
-- **NamUs MP110454:** Lists 90–110 lbs.
-- **Trace-TN disposition:** Preserved as a documented descriptive variation across reporting agencies.
+- **Height conflict:** TBI and NamUs list 4'8" (56 inches); CUE Center lists 4'9" (57 inches).
+- **Weight conflict:** TBI lists 110 lbs; CUE Center lists 90 lbs; NamUs lists 90–110 lbs.
+- **Trace-TN disposition:** Preserved as documented descriptive conflicts across reporting sources without creating synthetic ranges or averages.
 
 ## Primary-source coverage gaps
 
@@ -166,9 +166,29 @@
 
 - [x] Promotion preflight passed
 - [x] Current unresolved status re-verified through TBI active alert registry and NamUs
-- [x] Primary-source set captured (TBI, NamUs MP110454, CUE Center, local journalism)
+- [x] Primary-source set captured (TBI, NamUs MP110454)
+- [x] Secondary-source set captured (CUE Center, Kingsport Times News)
 - [x] Chronology built with differing date semantics preserved
 - [x] Primary-source coverage gaps identified
 - [x] Secondary-source review complete
 - [ ] Human review complete
 - [ ] Ready for formal CASE assignment
+
+## Pass 1 verification audit
+
+- **Audit result:** PASS
+- **Sources reopened:**
+  - TBI Active Alert Roster: https://www.tn.gov/tbi/tennessees-missing-children/active-missing-child-alerts.html (re-verified active Endangered Young Adult Alert; 4'8", 110 lbs, Oct 15, 2023)
+  - NamUs MP110454: https://namus.nij.ojp.gov/missing-person-namus-mp110454 (re-verified published; 4'8", 90–110 lbs, Oct 5, 2023)
+  - CUE Center for Missing Persons: https://ncmissingpersons.org/hollynn-snapp/ (re-verified 4'9", 90 lbs, Oct 5, 2023)
+  - Kingsport Times News: https://www.timesnews.net/news/she-deserved-help-family-seeks-answers-in-hollynn-snapps-disappearance/article_f3e49e2e-293d-11ef-93e1-872f2d93e83b.html (reopened exact article URL; verified reporting on Oct 4 text contact, Belvedere Dr search warrants, ongoing active investigation)
+- **Corrections made:**
+  - Preserved three-way height conflict: TBI (4'8"), NamUs (4'8"), CUE (4'9") without synthetic ranges.
+  - Preserved three-way weight conflict: TBI (110 lbs), NamUs (90–110 lbs), CUE (90 lbs).
+  - Reclassified CUE Center under Reputable secondary source log (taxonomy correction: nonprofit clearinghouse).
+  - Replaced generic domain URL (`https://www.timesnews.net`) with exact article URL (`https://www.timesnews.net/news/she-deserved-help-family-seeks-answers-in-hollynn-snapps-disappearance/article_f3e49e2e-293d-11ef-93e1-872f2d93e83b.html`).
+- **Unresolved conflicts:**
+  - Disappearance date: TBI (October 15, 2023) vs. NamUs / CUE / Family text (October 4–5, 2023).
+  - Descriptors: Height (4'8" vs. 4'9") and Weight (90 lbs vs. 110 lbs vs. 90–110 lbs).
+- **Primary gaps:** Reason for TBI date disparity; exact movements after leaving Belvedere Drive; clothing description omitted in primary bulletins.
+- **Publication/promotion gate:** Awaiting human review; promotion to formal CASE assignment blocked until human sign-off.

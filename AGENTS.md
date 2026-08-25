@@ -23,7 +23,7 @@ Before changing this repository, read `README.md`, `PROTOCOL.md`, `ETHICS.md`, `
 - When uncertain, preserve the uncertainty rather than guessing.
 - If a concrete source-backed observation may meet an `ESCALATION.md` trigger, stop outward research expansion, keep the material off the public site, and route it into `research/escalations/` for independent verification and human review.
 - An escalation is never permission to investigate suspects, relatives, associates, property records, private social accounts, motive, or theories.
-- Do not regenerate or publish public output while an escalation disclosure hold is active or if any Rapid Prep file fails verification. Run `python3 scripts/check_escalation_holds.py` and `python3 scripts/check_rapid_prep.py`; use `python3 scripts/build-public.py` for generated public queue output.
+- Do not regenerate or publish public output while an escalation disclosure hold is active, or if any Rapid Prep or Pass 1 research file fails verification. Always run `python3 scripts/check_escalation_holds.py`, `python3 scripts/check_rapid_prep.py`, and `python3 scripts/check_pass1.py` before committing research batches; use `python3 scripts/build-public.py` for generated public queue output.
 
 ## Working style
 
