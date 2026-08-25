@@ -2,64 +2,54 @@
 
 - Candidate ID: `CAND0085`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; current-status recheck required before publication
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Austin Clay Carlton
-- **Missing date:** 2022-07-26
-- **Missing location:** Obion, Obion County, Tennessee
+- **Missing date:** July 26, 2022
+- **Missing from:** Obion / Obion County, Tennessee
 - **Age at disappearance:** 29
-- **Current age:** 33 (as of 2026; born circa 1993)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
-- **Height:** 5'11"
-- **Weight:** 170 lbs
-- **Hair color:** Brown
-- **Eye color:** Blue
-- **Distinguishing characteristics:** Wears eyeglasses; fork-shaped scar on back; Tattoos: "Let go" on left arm, "Let God" on right arm, skull on right hand, "Carlton" across stomach, "69" on left chest
-- **Clothing / personal effects:** Jeans, red shirt, necklace, black Crocs; carried a dark backpack with multiple pockets
-- **Known vehicle:** None reported (departed on foot)
-- **Investigating agency:** Obion Police Department
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** NamUs MP100604; WBBJ Still Missing Series
-- **Current documented law-enforcement status:** Active missing person
-- **Official tip contact:** Obion Police Department at (731) 536-6244
+- **Clothing / carried items in family-attributed reporting:** Red shirt, necklace, dark backpack with pockets
+- **Investigating agency/contact:** Obion Police Department, (731) 536-6244
+- **Latest exact public status located in this pass:** WBBJ reported on June 28, 2024 that Carlton remained missing
 
-## Factual circumstances summary
+## Verified circumstances
 
-Austin Clay Carlton, age 29, disappeared on July 26, 2022, from his mother's residence in Obion, Obion County, Tennessee. 
+Obion Police confirmed to WBBJ in August 2022 that a missing-person report had been filed for 29-year-old Austin Clay Carlton. Family said his whereabouts had been unknown since July 26, 2022 and described the clothing and backpack above. WBBJ again reported in June 2024 that Carlton remained missing.
 
-According to investigative statements, Carlton left the residence on foot carrying a dark backpack and wearing a red shirt, jeans, and black Crocs. Utility personnel working in the vicinity reported seeing him walking down a dead-end road leading toward a wooded sector shortly after his departure. He did not return and made no subsequent contact with family or acquaintances.
-
-The Obion Police Department initiated a missing-person investigation, and the case was entered into the National Missing and Unidentified Persons System under case #MP100604. Search operations in rural Obion County have produced no verified sightings or physical evidence. Carlton remains an active missing person.
+The original Pass 0 file added a 5'11" / 170-lb physical description, tattoos/scar, NamUs MP100604, and a utility-worker/dead-end-road sighting. Those details were not reproduced from a direct official/clearinghouse source during this strict pass and have been removed from the verified layer rather than assumed correct.
 
 ## Source log
 
-### SRC0001 — National Missing and Unidentified Persons System (NamUs MP100604)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2023-02
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP100604, date of last contact July 26, 2022, age (29), demographics (5'11", 170 lbs, brown hair, blue eyes), fork-shaped scar on back, specific arm/hand/chest tattoos.
-
-### SRC0002 — WBBJ 7 Eyewitness News Coverage: Missing 29-Year-Old
+### SRC0001 — MISSING: 29-year-old Austin Carlton from Obion area
 - **Publisher / Agency:** WBBJ-TV
-- **Source type:** Local Journalism
+- **Source type:** Established local journalism; Obion Police confirmation and family reporting
 - **URL:** https://www.wbbjtv.com/2022/08/03/missing-29-year-old-austin-carlton-from-obion-area/
-- **Published / Updated:** 2022-08-03
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Mother's residence departure point, utility worker sighting on dead-end road, clothing and backpack description, Obion PD contact (731) 536-6244.
+- **Published / Updated:** 2022-08-03; retrieved 2026-08-25
+- **Supported facts:** Missing-person report, age 29, July 26 date, clothing/backpack, Obion Police contact.
+
+### SRC0002 — Still Missing: Families speak out on search for loved ones
+- **Publisher / Agency:** WBBJ-TV
+- **Source type:** Established local journalism
+- **URL:** https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/
+- **Published / Updated:** 2024-06-28; retrieved 2026-08-25
+- **Supported facts:** Carlton remained missing from the Obion County area as of June 2024; Obion Police contact.
 
 ## Discrepancies / items requiring verification
 
-- **Primary Incident Number:** Exact Obion Police Department case report number needs documentation in Pass 1.
+- NamUs MP100604 and detailed physical/identifying characteristics from the first draft were not directly reproduced in this pass.
+- No current 2026 official case status was located.
 
 ## Questions for deeper research
 
-- What specific dead-end road and wooded acreage were identified by utility workers?
-- Did search teams utilize tracking dogs or thermal drones in the days immediately following July 26, 2022?
-- Were financial accounts, phone records, or social media accounts active after his departure?
+- Capture the NamUs record and current Obion Police status before publication.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS WITH STATUS / PRIMARY-SOURCE GAP
+- **Corrections:** Removed unverified physical identifiers and NamUs number; retained only facts reproducible from exact WBBJ pages and police confirmation.
+- **Publication gate:** Current official status and direct clearinghouse data must be verified before publication.

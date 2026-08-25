@@ -2,64 +2,54 @@
 
 - Candidate ID: `CAND0082`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; current-status recheck required before publication
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Joseph Edward Cantrell (commonly known as "Joe")
-- **Missing date:** 2024-06-25
-- **Missing location:** Beech Bluff, Madison County, Tennessee (Willoughby Road)
+- **Full name:** Joseph Edward Cantrell ("Joe" in local reporting)
+- **Missing date:** June 25, 2024
+- **Missing from:** Beech Bluff, Madison County, Tennessee; family places the last-seen residence on Willoughby Road
 - **Age at disappearance:** 54
-- **Current age:** 56 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
-- **Height:** 5'9" – 5'11"
-- **Weight:** 170 – 190 lbs
-- **Hair color:** Brown / Graying
-- **Eye color:** Blue / Hazel
-- **Distinguishing characteristics:** Brittle diabetic dependent on life-sustaining insulin; prior stroke resulting in slurred speech; left on foot without medication, phone, money, or vehicle
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None reported (departed on foot)
-- **Investigating agency:** Madison County Sheriff’s Office
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** Madison County Missing Person File; WBBJ Still Missing Series
-- **Current documented law-enforcement status:** Active missing person
-- **Official tip contact:** Madison County Sheriff’s Office at (731) 423-6098
+- **Height:** 5'9"–5'11"
+- **Weight:** 200–210 lbs
+- **Hair:** Brown
+- **Eyes:** Brown
+- **Investigating agency:** Madison County Sheriff's Office
+- **Latest exact public status located in this pass:** Still missing as of WBBJ's April 7, 2025 report
+- **Tip contact in that report:** Madison County Sheriff's Office, (731) 423-6000
 
-## Factual circumstances summary
+## Verified circumstances
 
-Joseph Edward Cantrell, age 54, disappeared from his residence on Willoughby Road in Beech Bluff, Madison County, Tennessee, between midnight and 6:00 a.m. on June 25, 2024. 
+WBBJ reported on April 7, 2025 that Joseph "Joe" Cantrell had been missing since June 25, 2024 from Beech Bluff. Family told WBBJ that he was last seen at his girlfriend's residence on Willoughby Road around midnight and was gone by about 6:00 a.m. The Madison County Sheriff's Office received the missing-person report.
 
-According to family and law enforcement reports, Cantrell was discovered missing by his domestic partner when she awoke on the morning of June 25. Cantrell did not have access to a vehicle and departed on foot, leaving his wallet, money, cellular telephone, and essential prescription insulin at the residence. Cantrell is a brittle diabetic requiring daily insulin and has had a previous stroke that impairs his speech.
+The same WBBJ report attributes to family that Cantrell is diabetic, did not have insulin or other medication with him, previously suffered a stroke that affected his speech, and left without money or a phone. Those details are retained only as family-attributed reporting, not as independently verified medical records.
 
-The Madison County Sheriff’s Office executed ground canvasses and utilized search K-9 teams and aerial drones across the Willoughby Road sector and adjacent rural timberland. Despite these operations, no physical evidence or confirmed sightings have emerged. Cantrell remains missing.
+The original Pass 0 file incorrectly listed 170–190 lbs, blue/hazel eyes, and a (731) 423-6098 contact. Those have been corrected to the exact WBBJ values and contact.
 
 ## Source log
 
-### SRC0001 — WBBJ 7 Eyewitness News: Still Missing Series
+### SRC0001 — Still Missing: What Happened to Joseph Cantrell?
 - **Publisher / Agency:** WBBJ-TV
-- **Source type:** Local Journalism
+- **Source type:** Established local journalism; family and law-enforcement reporting
 - **URL:** https://www.wbbjtv.com/2025/04/07/still-missing-what-happened-to-joseph-cantrell/
-- **Published / Updated:** 2025-04-07
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2024-06-25), location (Willoughby Rd, Beech Bluff, Madison County, TN), age (54), medical vulnerabilities (diabetes, prior stroke, insulin left behind).
-
-### SRC0002 — Madison County Sheriff's Office Public Notice
-- **Publisher / Agency:** Madison County Sheriff's Office
-- **Source type:** Law Enforcement Alert Release
-- **URL:** https://www.facebook.com
-- **Published / Updated:** 2024-06-26
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Departure window (midnight to 6 a.m.), drone/K9 searches, agency tip line (731) 423-6098.
+- **Published / Updated:** 2025-04-07; retrieved 2026-08-25
+- **Supported facts:** Name, June 25 date, Beech Bluff/Willoughby Road, age 54, 5'9"–5'11", 200–210 lbs, brown hair/eyes, Madison County Sheriff's Office report/contact, family-attributed medical and belongings information.
 
 ## Discrepancies / items requiring verification
 
-- **Primary Incident Number:** Exact Madison County Sheriff’s Office case file number needs documentation.
+- No current 2026 case-specific law-enforcement or NamUs record was independently reproduced in this verification pass.
+- The prior draft's 170–190 lb and blue/hazel-eye description was contradicted by the exact WBBJ case page and has been removed.
 
 ## Questions for deeper research
 
-- Has a NamUs missing-person record been registered for Joseph Cantrell?
-- Were specific farm ponds or creek beds on Willoughby Road drained or searched by dive teams?
-- Have hospital admissions or emergency response logs in Madison and surrounding counties been reviewed for unidentified patients?
+- Has a NamUs record been created, and what is the current 2026 law-enforcement status?
+- What is the Madison County Sheriff's Office incident number?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS WITH STATUS GAP
+- **Corrections:** Weight, eye color, and contact number corrected; medical/search statements explicitly attributed to family/reporting rather than presented as official facts.
+- **Publication gate:** Current unresolved status must be rechecked against a current official source before publication.

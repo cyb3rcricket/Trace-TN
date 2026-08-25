@@ -2,64 +2,58 @@
 
 - Candidate ID: `CAND0084`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; current-status primary-source recheck required before publication
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Rachel Lynn Conger (commonly known by nickname "Railyn")
-- **Missing date:** 2008-03-13
-- **Missing location:** Como / Paris, Henry County, Tennessee
+- **Full name:** Rachel Lyn Conger (nickname "Railyn" in secondary archival reporting)
+- **Missing date:** March 13, 2008
+- **Missing from:** Paris / Henry County, Tennessee
 - **Age at disappearance:** 30
-- **Current age:** 48 (as of 2026; born circa 1977)
-- **Sex / Gender:** Female
-- **Race / Ethnicity:** White
-- **Height:** 5'4"
-- **Weight:** 125 lbs
-- **Hair color:** Brown / Auburn
-- **Eye color:** Green
-- **Distinguishing characteristics:** Mother of one daughter; recently relocated to Como residence
-- **Clothing / personal effects:** Cell phone, purse, and medications recovered inside estranged husband's vehicle
-- **Known vehicle:** Observed in a gray 2000 Ford F-150 pickup truck on morning of disappearance
-- **Investigating agency:** Henry County Sheriff’s Office
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** Henry County Case File; Charley Project Profile; Doe Network 3816DFTN
-- **Current documented law-enforcement status:** Active missing person / cold case; foul play / suspected murder-suicide
-- **Official tip contact:** Henry County Sheriff’s Office at (731) 642-1672
+- **Height:** 5'2"
+- **Weight:** 128 lbs
+- **Hair:** Naturally brown; dyed blonde at the time of disappearance
+- **Eyes:** Green
+- **Vehicle associated with the public chronology:** Gray 2000 Ford F-150, accounted for
+- **Investigating agency/contact in current archival record:** Henry County Sheriff's Department, (731) 642-1672
 
-## Factual circumstances summary
+## Verified circumstances
 
-Rachel Lynn "Railyn" Conger, age 30, was last seen on the morning of March 13, 2008, in Henry County, Tennessee. 
+The current Charley Project case page, which cites NamUs among its sources, lists Rachel Lyn Conger as missing since March 13, 2008 from Paris, Tennessee, age 30, 5'2" and 128 lbs with blonde-dyed hair and green eyes. Established WBBJ reporting documents continued law-enforcement search activity in Henry County years after the disappearance.
 
-According to investigative files, Conger had recently separated from her estranged husband, Paul Conger, and established a separate residence in Como, Tennessee. On the morning of March 13, she was observed riding in Paul Conger's gray 2000 Ford F-150 truck in Paris. At approximately 9:33 a.m., an acquaintance phoned her mobile phone; Paul Conger answered the call in an agitated state and refused to allow the caller to speak with Rachel. By 10:30 a.m., Paul was seen alone at his residence.
-
-Both individuals were reported missing shortly thereafter. On March 16, 2008, Paul Conger was found deceased from a self-inflicted gunshot wound in a wooded area near the Como home. His truck was recovered containing Rachel's cell phone, purse, and prescription medications; however, exhaustive searches across Henry County produced no sign of Rachel. The Henry County Sheriff's Office investigates her disappearance as a suspected homicide.
+The original Rapid Prep file incorrectly listed Conger as 5'4", 125 lbs with brown/auburn hair. It also included a detailed phone-call and spouse-death chronology. Because this is only Pass 0—and because the available current source is secondary rather than a directly opened official case record—the verified layer is intentionally narrower and avoids unnecessary theory or private-person detail.
 
 ## Source log
 
-### SRC0001 — WBBJ 7 Eyewitness News: Still Missing — Rachel Conger
-- **Publisher / Agency:** WBBJ-TV
-- **Source type:** Local Journalism
-- **URL:** https://www.wbbjtv.com/2025/03/10/still-missing-what-happened-to-rachel-conger/
-- **Published / Updated:** 2025-03-10
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2008-03-13), location (Como, Henry County, TN), age (30), timeline of morning phone call, recovery of husband and vehicle, ongoing sheriff's office search.
-
-### SRC0002 — The Charley Project Profile: Rachel Lynn Conger
+### SRC0001 — Rachel Lyn Conger
 - **Publisher / Agency:** The Charley Project
-- **Source type:** Cold Case Archival Database
-- **URL:** https://charleyproject.org
-- **Published / Updated:** 2008-09
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Physical descriptors (5'4", 125 lbs, brown/auburn hair, green eyes), vehicle description (2000 Ford F-150), Henry County SO contact (731) 642-1672.
+- **Source type:** Secondary archival missing-person compilation citing NamUs and regional reporting
+- **URL:** https://charleyproject.org/case/rachel-lyn-conger
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** March 13, 2008 date, Paris, age 30, 5'2", 128 lbs, blonde-dyed hair, green eyes, associated vehicle, Henry County Sheriff's contact.
+
+### SRC0002 — New search planned for missing Henry County woman
+- **Publisher / Agency:** WBBJ-TV
+- **Source type:** Established local journalism
+- **URL:** https://www.wbbjtv.com/2013/06/07/new-search-planned-for-missing-henry-co-woman/
+- **Published / Updated:** 2013-06-07; retrieved 2026-08-25
+- **Supported facts:** Ongoing Henry County search/investigative context and unresolved disappearance as of that report.
 
 ## Discrepancies / items requiring verification
 
-- **NamUs Record Number:** NamUs profile identifier to be confirmed in Pass 1.
+- A direct current NamUs or Henry County case record was not reproduced in this verification pass.
+- The old draft's physical description was contradicted by the current archival case page and has been corrected.
 
 ## Questions for deeper research
 
-- What is the Henry County Sheriff's Office incident report number?
-- What specific acreage and waterways in northern Henry County were covered during the March 2008 grid searches?
-- Have family DNA reference samples been entered into CODIS?
+- Capture the current NamUs record and exact Henry County incident number.
+- Recheck current 2026 unresolved status against an official source before publication.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS WITH PRIMARY-SOURCE / STATUS GAP
+- **Corrections:** Height/weight/hair corrected; detailed theory-heavy chronology reduced; secondary-source nature of the descriptors made explicit.
+- **Publication gate:** Direct current law-enforcement or NamUs verification is required before publication.

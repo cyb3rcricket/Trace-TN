@@ -2,64 +2,65 @@
 
 - Candidate ID: `CAND0091`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; primary/current-status recheck required before publication
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Thelma Pauline Melton (commonly known as "Polly")
-- **Missing date:** 1981-09-25
-- **Missing location:** Great Smoky Mountains National Park, Sevier County, Tennessee / Swain County, North Carolina (Deep Creek Trail)
+- **Full name:** Thelma Pauline Melton ("Polly" in archival reporting)
+- **Missing date:** September 25, 1981
+- **Actual trail geography:** Deep Creek Trail / Deep Creek area, Great Smoky Mountains National Park, on the North Carolina side of the park near Bryson City; NPS records place Deep Creek in Swain County, North Carolina
 - **Age at disappearance:** 58
-- **Current age:** 103 (if living; born circa 1923)
-- **Sex / Gender:** Female
-- **Race / Ethnicity:** White
 - **Height:** 5'11"
-- **Weight:** 170 – 180 lbs
-- **Hair color:** Auburn / Reddish-Brown
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Wore eyeglasses; suffered from high blood pressure and nausea requiring medication; left crepe shoe sole with crack across the ball of the foot
-- **Clothing / personal effects:** Pink and white striped sleeveless blouse, tan pants, and tan low-cut crepe-soled shoes (size 8½)
-- **Known vehicle:** Seasonal Airstream trailer at campground
-- **Investigating agency:** National Park Service (Great Smoky Mountains NP) / Tennessee Bureau of Investigation assisting
-- **Agency case number:** NPS Case #81-3356
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** NamUs MP14284; NPS Case #81-3356; Charley Project Profile
-- **Current documented law-enforcement status:** Active missing person / cold case
-- **Official tip contact:** National Park Service / Great Smoky Mountains National Park Headquarters at (865) 436-1200 or TBI at (615) 744-4000
+- **Weight:** 170–180 lbs
+- **Hair:** Auburn
+- **Eyes:** Brown
+- **Clothing:** Pink-and-white striped sleeveless blouse, tan pants, tan low-cut crepe-soled shoes; additional jewelry described in archival records
+- **Investigating jurisdiction:** National Park Service has jurisdiction over park lands; the Charley Project lists TBI as an investigating agency/contact
 
-## Factual circumstances summary
+## Verified circumstances
 
-Thelma Pauline "Polly" Melton, age 58, disappeared on the afternoon of September 25, 1981, while hiking on the Deep Creek Trail in the Great Smoky Mountains National Park along the Tennessee/North Carolina park boundary.
+Archival missing-person reporting says Melton disappeared September 25, 1981 while hiking Deep Creek Trail with two companions. She walked ahead, passed over a hill and was not seen again. The current NPS Deep Creek page establishes that the Deep Creek area is just north of Bryson City and west of Cherokee, North Carolina; an NPS historic-preservation record specifically places the Deep Creek Campground/Picnic Area in Swain County, North Carolina.
 
-Melton, a resident of Jacksonville, Florida, was staying with her husband at an Airstream campground for their annual autumn visit. On September 25, Melton was hiking the trail with two companions when she accelerated her walking pace, crested a hill ahead of them, and was never seen again. She was wearing a pink and white striped sleeveless blouse, tan pants, and tan crepe-soled shoes.
-
-A major multi-agency search operation involving over 150 searchers, aerial spotters, and tracking dogs combed the Deep Creek corridor and surrounding rugged backcountry. While a search canine alerted near a downed tree trunk, no physical evidence, clothing, or remains were ever discovered. The National Park Service maintains an open cold case under incident #81-3356 and NamUs MP14284.
+The original Rapid Prep file described the missing location as `Sevier County, Tennessee / Swain County, North Carolina`. That was geographically misleading. Great Smoky Mountains National Park spans both states, but Deep Creek is a North Carolina park area. The old file's specific NamUs and NPS case identifiers were not reproduced from direct primary records in this strict pass and are deferred.
 
 ## Source log
 
-### SRC0001 — National Missing and Unidentified Persons System (NamUs MP14284)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2012-04
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP14284, date of last contact September 25, 1981, age (58), location (Great Smoky Mountains National Park), physical descriptors (5'11", 170–180 lbs, auburn hair, brown eyes), clothing (striped blouse, tan pants, crepe shoes with cracked sole).
+### SRC0001 — Thelma Pauline Melton
+- **Publisher / Agency:** The Charley Project
+- **Source type:** Secondary archival missing-person compilation
+- **URL:** https://charleyproject.org/case/thelma-pauline-melton
+- **Published / Updated:** Current archival page; retrieved 2026-08-25
+- **Supported facts:** September 25, 1981 date, age 58, 5'11", 170–180 lbs, auburn hair/brown eyes, clothing/medical descriptors, Deep Creek Trail circumstances, TBI contact as listed by the archive.
 
-### SRC0002 — WATE 6 News: Lonely Bones Series — Thelma Pauline Melton
-- **Publisher / Agency:** WATE 6 On Your Side / Nexstar Media
-- **Source type:** Local Journalism
-- **URL:** https://www.wate.com/news/lonely-bones/florida-woman-still-missing-in-smokies-after-being-last-seen-in-1981/
-- **Published / Updated:** 2022-09-25
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Deep Creek Trail hike circumstances, 150-person search effort, NPS Case #81-3356, TBI liaison.
+### SRC0002 — Deep Creek Area
+- **Publisher / Agency:** National Park Service, Great Smoky Mountains National Park
+- **Source type:** Official federal park geography page
+- **URL:** https://www.nps.gov/grsm/planyourvisit/deepcreek.htm?fullweb=1
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** Deep Creek is a North Carolina park area just north of Bryson City and west of Cherokee.
+
+### SRC0003 — NPS Section 110 consultation: Deep Creek Campground/Picnic Area
+- **Publisher / Agency:** National Park Service / North Carolina State Historic Preservation Office record
+- **Source type:** Official federal/state record
+- **URL:** https://files.nc.gov/ncdcr/historic-preservation-office/PDFs/ER_21-1942.pdf
+- **Published / Updated:** 2021; retrieved 2026-08-25
+- **Supported facts:** Deep Creek Campground/Picnic Area is in Swain County, North Carolina.
 
 ## Discrepancies / items requiring verification
 
-- **Jurisdictional Boundary:** Deep Creek Trail originates near Bryson City, NC within Great Smoky Mountains National Park, which spans Sevier/Blount/Cocke counties in TN and Swain/Haywood counties in NC. National Park Service holds primary federal jurisdiction.
+- Some missing-person databases label the case broadly as `Great Smoky Mountains National Park, Tennessee`; NPS geography places the Deep Creek area itself in North Carolina.
+- Direct current NamUs/NPS/TBI case records and the old draft's `MP14284` / `81-3356` identifiers were not independently reproduced in this pass.
 
 ## Questions for deeper research
 
-- Have family reference DNA profiles been submitted to CODIS / NamUs MP14284?
-- What specific backcountry search sectors along Deep Creek and upstream ridges were cleared in October 1981?
-- Were trail registration or campground vehicle logs preserved from the Deep Creek campground?
+- Capture the current NamUs and any NPS investigative case record directly.
+- Confirm current 2026 unresolved status through a primary agency source before publication.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS WITH PRIMARY-SOURCE / STATUS GAP
+- **Corrections:** Disappearance geography corrected to the North Carolina side of the park; unverified case identifiers removed; archival facts separated from official NPS geography.
+- **Publication gate:** Direct current agency/clearinghouse verification required before publication.

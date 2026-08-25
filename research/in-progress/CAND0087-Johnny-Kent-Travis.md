@@ -2,64 +2,57 @@
 
 - Candidate ID: `CAND0087`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Johnny Kent Travis
-- **Missing date:** 2020-12-29
-- **Missing location:** Camden, Benton County, Tennessee (North Forest Avenue / Timber Creek Apartments)
-- **Age at disappearance:** 59
-- **Current age:** 64 (as of 2026; born circa 1961)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
+- **Missing date:** December 29, 2020
+- **Last seen:** Around Timber Creek Apartments in Camden, Tennessee
 - **Height:** 6'1"
 - **Weight:** 189 lbs
-- **Hair color:** Black / Dark Brown
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Resident of Camden
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None reported
-- **Investigating agency:** Camden Police Department / Tennessee Bureau of Investigation (TBI) assisting
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** Camden PD Missing Person File; WBBJ Still Missing Series
-- **Current documented law-enforcement status:** Active missing person; $11,000 reward offered by Camden Police Department
-- **Official tip contact:** Camden Police Department Dispatch at (731) 584-4622
+- **Hair:** Black
+- **Eyes:** Brown
+- **Investigating agencies:** Camden Police Department, assisted by Tennessee Bureau of Investigation Special Agents
+- **Current status:** Still missing as of an April 6, 2026 WBBJ report based on a Camden Police announcement
+- **Reward:** $11,000 as of April 2026
+- **Tip contact:** Camden Police Dispatch, (731) 584-4622
 
-## Factual circumstances summary
+## Verified circumstances
 
-Johnny Kent Travis, age 59, disappeared from Camden, Benton County, Tennessee, on December 29, 2020. He was last seen in the vicinity of North Forest Avenue near the Timber Creek Apartments.
+Camden Police told WBBJ in April 2026 that Johnny Kent Travis had not been seen since December 29, 2020 and was last seen around Timber Creek Apartments. Police and TBI Special Agents had taken multiple statements and conducted interviews in Benton and surrounding counties. The announced reward had increased to $11,000.
 
-The Camden Police Department launched an investigation with assistance from the Tennessee Bureau of Investigation. Law enforcement conducted extensive witness interviews, reviewed local camera footage, and executed ground searches across Benton and surrounding counties.
-
-In 2025, the Camden Police Department announced an increased reward of $11,000 for information leading to the location of Travis or the arrest and conviction of any individual responsible for his disappearance. As of August 2026, Travis remains an active missing person.
+The earlier Pass 0 file listed age 59 and relied on a generic Facebook page for the reward/physical description. Because the exact 2026 WBBJ article does not establish age, age is omitted from the verified Pass 0 snapshot rather than carried forward from an untraceable source.
 
 ## Source log
 
-### SRC0001 — Radio NWTN: Camden PD & TBI Still Searching for Missing Man
-- **Publisher / Agency:** Radio NWTN / Regional Journalism
-- **Source type:** Local News Reporting
-- **URL:** https://www.radionwtn.com/2025/02/20/camden-pd-tbi-still-searching-for-missing-man/
-- **Published / Updated:** 2025-02-20
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2020-12-29), location (North Forest Ave / Timber Creek Apts, Camden, TN), age (59), multi-agency investigation with TBI.
+### SRC0001 — Reward increased to $11,000 in 2020 disappearance of Camden man
+- **Publisher / Agency:** WBBJ-TV, reporting Camden Police Department announcement
+- **Source type:** Established local journalism / law-enforcement update
+- **URL:** https://www.wbbjtv.com/2026/04/06/reward-increased-to-11000-in-2020-disappearance-of-camden-man/
+- **Published / Updated:** 2026-04-06; retrieved 2026-08-25
+- **Supported facts:** December 29, 2020 date, Timber Creek location, 6'1", 189 lbs, black hair, brown eyes, Camden PD/TBI investigation, $11,000 reward, current contact/status.
 
-### SRC0002 — Camden Police Department Reward Announcement
-- **Publisher / Agency:** Camden Police Department
-- **Source type:** Law Enforcement Media Release
-- **URL:** https://www.facebook.com
-- **Published / Updated:** 2025-04-15
-- **Retrieved:** 2026-08-25
-- **Supported facts:** $11,000 reward offered, physical descriptors (6'1", 189 lbs, black hair, brown eyes), dispatch tip contact (731) 584-4622.
+### SRC0002 — Reward For Info On Missing Camden Man Increases To $11,000
+- **Publisher / Agency:** Radio NWTN
+- **Source type:** Local journalism reproducing Camden Police update
+- **URL:** https://www.radionwtn.com/2025/04/21/reward-for-info-on-missing-camden-man-increases-to-11000/
+- **Published / Updated:** 2025-04-21; retrieved 2026-08-25
+- **Supported facts:** Reward wording, descriptors, last-seen area, Camden Police contact.
 
 ## Discrepancies / items requiring verification
 
-- **Age Standardization:** Registry baseline omitted age; primary Camden PD notices establish age at disappearance as 59.
+- Exact date of birth/age at disappearance and incident number remain to be captured from a case-specific official record.
 
 ## Questions for deeper research
 
-- What is the Camden Police Department incident case number?
-- Has a NamUs missing-person file been created for Johnny Kent Travis?
-- What specific locations or wooded areas in Benton County were searched by investigators?
+- What is the Camden Police incident number, and is there a NamUs record?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Generic Facebook citation replaced by exact 2025–2026 reporting; current status/reward/descriptors verified; untraceable age omitted.
+- **Publication gate:** Verified Pass 0 only.

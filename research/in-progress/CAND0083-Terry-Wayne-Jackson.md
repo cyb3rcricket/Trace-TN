@@ -2,64 +2,65 @@
 
 - Candidate ID: `CAND0083`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Terry Wayne Jackson
-- **Missing date:** 2024-03-27
-- **Missing location:** Parsons / Bath Springs, Decatur County, Tennessee
-- **Age at disappearance:** 42
-- **Current age:** 44 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
-- **Height:** 5'1" – 5'4"
+- **Last seen:** March 27, 2024, at a McDonald's in Parsons, Tennessee
+- **Age at disappearance:** 42 in contemporaneous WBBJ reporting; Decatur County's current portal displays age 44
+- **Sex / race as published by Decatur County:** Male / White
+- **Height:** 5'1"
 - **Weight:** 165 lbs
-- **Hair color:** Brown
-- **Eye color:** Brown
-- **Distinguishing characteristics:** None specified in clearinghouse
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** Personal vehicle recovered abandoned at Kelley Cemetery in Bath Springs, TN (driver's window down, ignition dismantled)
-- **Investigating agency:** Decatur County Sheriff’s Office / Parsons Police Department
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** Decatur County Missing Person File; WBBJ Still Missing Series
-- **Current documented law-enforcement status:** Active missing person
-- **Official tip contact:** Decatur County Sheriff’s Office at (731) 852-3703 or Parsons Police Department at (731) 847-9999
+- **Hair:** Brown
+- **Eyes:** Brown
+- **Current investigating agency/contact:** Decatur County Sheriff's Office, (731) 852-3703; Parsons Police Captain Adam England, (731) 852-3911
+- **Current status:** Listed on the Decatur County Sheriff's Office missing-person portal
 
-## Factual circumstances summary
+## Verified circumstances
 
-Terry Wayne Jackson, age 42, was last seen at approximately 11:00 a.m. on March 27, 2024, at a commercial establishment in Parsons, Decatur County, Tennessee. 
+Decatur County's current public missing-person portal lists Terry Wayne Jackson and says he was last seen March 27, 2024 at McDonald's in Parsons. Contemporaneous WBBJ reporting likewise places the last sighting on March 27 and says a missing-person report was initially filed with Parsons Police.
 
-Sourced reports state Jackson had delivered food to an acquaintance in Parsons and was expected to return home. He never arrived. Shortly after he was reported missing, his vehicle was located abandoned at Kelley Cemetery in the Bath Springs community of southern Decatur County. Law enforcement reported that the vehicle's driver-side window was rolled down and the ignition assembly had been torn out.
-
-The missing-person investigation, initially opened by the Parsons Police Department, was subsequently transitioned to the Decatur County Sheriff's Office. Search operations in the vicinity of Kelley Cemetery and surrounding wooded areas yielded no physical trace of Jackson. He remains an active missing person.
+Family members told WBBJ that Jackson had dropped food off to his girlfriend and later disappeared. During a family search, his car keys were found in a wooded area near Kelly Cemetery in Bath Springs and turned over to Parsons Police. The original Pass 0 file instead said Jackson's vehicle was recovered abandoned at the cemetery with a damaged ignition. That stronger vehicle claim was not supported by the sources reviewed and has been removed.
 
 ## Source log
 
-### SRC0001 — WBBJ 7 Eyewitness News: Still Missing Series
-- **Publisher / Agency:** WBBJ-TV
-- **Source type:** Local Journalism
-- **URL:** https://www.wbbjtv.com/2025/02/03/still-missing-what-happened-to-terry-wayne-jackson/
-- **Published / Updated:** 2025-02-03
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2024-03-27), age (42), location (Parsons, Decatur County, TN), abandonment of vehicle at Kelley Cemetery with damaged ignition.
+### SRC0001 — Decatur County Sheriff's Office Missing Persons: Terry Wayne Jackson
+- **Publisher / Agency:** Decatur County Sheriff's Office / Citizen Connect
+- **Source type:** Official county missing-person portal
+- **URL:** https://cc.southernsoftware.com/missingpersons/index.php?AgencyID=DecaturCoTN
+- **Published / Updated:** Current portal; retrieved 2026-08-25
+- **Supported facts:** Current listing, March 27, 2024 last-seen statement, Parsons/McDonald's, age 44 displayed currently, 5'1", 165 lbs, brown hair/eyes, current agency contacts.
 
-### SRC0002 — Decatur County Sheriff's Office Public Notice
-- **Publisher / Agency:** Decatur County Sheriff's Office
-- **Source type:** Law Enforcement Alert Release
-- **URL:** https://www.facebook.com
-- **Published / Updated:** 2024-04-02
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Physical descriptors (5'1", 165 lbs, brown hair/eyes), transfer of lead jurisdiction from Parsons PD to Decatur County SO, contact phone (731) 852-3703.
+### SRC0002 — Search for missing man continues, family recounts disappearance
+- **Publisher / Agency:** WBBJ-TV
+- **Source type:** Established local journalism
+- **URL:** https://www.wbbjtv.com/2024/04/29/search-for-missing-man-continues-family-recounts-disappearance/
+- **Published / Updated:** 2024-04-29; retrieved 2026-08-25
+- **Supported facts:** Age 42 at disappearance, March 27 date, family account of food delivery, car keys found near Kelly Cemetery, clothing, initial Parsons Police contact.
+
+### SRC0003 — Still Missing: Families speak out on search for loved ones
+- **Publisher / Agency:** WBBJ-TV
+- **Source type:** Established local journalism
+- **URL:** https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/
+- **Published / Updated:** 2024-06-28; retrieved 2026-08-25
+- **Supported facts:** McDonald's sighting around 11 a.m., keys near Kelly Cemetery, search context.
 
 ## Discrepancies / items requiring verification
 
-- **Age Listing:** Primary reports state age 42 at disappearance; some regional bulletin summaries list 45.
+- The official portal displays `Missing since: 04/01/2025` while its own additional-information field says Jackson was last seen `03/27/24`. Trace-TN treats March 27, 2024 as the supported last-seen date and preserves the portal metadata anomaly for review.
+- Early WBBJ reporting listed Parsons Police at (731) 847-9999; the current Decatur County portal lists Captain Adam England at (731) 852-3911. The current portal contact is preferred.
 
 ## Questions for deeper research
 
-- What is the Decatur County Sheriff's Office incident report number?
-- Has a NamUs missing-person case number been created?
-- Did forensic examination of the recovered vehicle reveal fingerprints, tool marks, or foreign DNA?
+- What does the underlying Decatur County / Parsons incident report list as the formal report date and case number?
+- Why does the current portal show a 2025 `Missing since` field despite the 2024 last-seen narrative?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Physical description corrected to 5'1" / 165; unsupported abandoned-vehicle/damaged-ignition narrative removed; current agency contacts captured; official portal date inconsistency preserved.
+- **Publication gate:** Verified Pass 0 only; portal-date inconsistency should remain visible in later work.
