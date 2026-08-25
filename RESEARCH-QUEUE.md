@@ -9,9 +9,9 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 ## Summary
 
 - Strong: **7**
-- Good: **43**
+- Good: **42**
 - Verify first: **32**
-- Low priority / gated: **40**
+- Low priority / gated: **41**
 
 ## Strong — 7
 
@@ -25,14 +25,13 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0009 | Gage Daniel | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0081 | William Boyd Harrell | 11 | verified_unresolved | — | Multiple credible sources and a usable chronology make the case researchable, but current status or primary-source completeness still needs a light verification check. |
 
-## Good — 43
+## Good — 42
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
 | CAND0085 | Austin Clay Carlton | 10 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
 | CAND0087 | Johnny Kent Travis | 10 | needs_status_check | — | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
 | CAND0079 | Ryan King | 10 | verified_unresolved | — | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
-| CAND0063 | Alice Sullivan | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0017 | Alma Fowler | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0058 | Andre El | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0013 | Annie Oliver | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
@@ -110,7 +109,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0098 | Jimmy Bingham | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0096 | Shelia Bradford | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
-## Low priority / gated — 40
+## Low priority / gated — 41
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -124,6 +123,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0073 | Lilly Hill | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0075 | Passion Echols | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0115 | Adrianna Wix | 0 | verified_unresolved | CASE0002 | Already represented by CASE0002; excluded as a new Trace-TN research target. |
+| CAND0063 | Alice Sullivan | 0 | resolved_or_located | — | Resolved: Skeletal remains identified in October 2025 as Alice Sullivan; MNPD investigating as homicide. |
 | CAND0032 | Bella Zerbe | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0095 | Bethany Leanne Markowski | 0 | verified_unresolved | CASE0004 | Already represented by CASE0004; excluded as a new Trace-TN research target. |
 | CAND0035 | Bryson Farr | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
