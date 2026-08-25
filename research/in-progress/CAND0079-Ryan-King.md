@@ -2,64 +2,53 @@
 
 - Candidate ID: `CAND0079`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Ryan King
-- **Missing date:** 2025-06-03
-- **Missing location:** Paris, Henry County, Tennessee (Shankle Road / Old Paris Murray Road)
+- **Missing date:** June 3, 2025
+- **Missing from:** Henry County / Paris area, Tennessee; Shankle Road toward Old Paris Murray Road
 - **Age at disappearance:** 28
-- **Current age:** 29 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
 - **Height:** 6'2"
-- **Weight:** Approximately 180 – 190 lbs
-- **Hair color:** Brown
-- **Eye color:** Green
-- **Distinguishing characteristics:** Brown, half-dollar-sized birthmark on left forearm below the elbow; similar half-dollar-sized birthmark in the center of lower back
-- **Clothing / personal effects:** Left behind cellular phone and wallet at residence
-- **Known vehicle:** None reported (departed on foot)
-- **Investigating agency:** Henry County Sheriff’s Office / Kentucky State Police / Tennessee Bureau of Investigation (TBI) assisting
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** CUE Center for Missing Persons Case; NBC Dateline Missing in America
-- **Current documented law-enforcement status:** Active missing person
-- **Official tip contact:** Henry County Sheriff’s Office Criminal Investigation Division at (731) 642-1672 or CUE Center 24-Hour Hotline at (910) 232-1687
+- **Weight:** **Source conflict** — early sheriff-attributed local reporting says approximately 185 lbs; later public appeals report approximately 160 lbs
+- **Hair:** Brown
+- **Eyes:** Green
+- **Clothing:** Purple shirt, khaki shorts, black tennis shoes in local reporting
+- **Investigating agency:** Henry County Sheriff's Office, with TBI assistance reported later
+- **Current status:** Still publicly sought in 2025–2026 reporting reviewed for Pass 0
+- **Tip contact:** Henry County Sheriff's Office (731) 642-1672
 
-## Factual circumstances summary
+## Verified circumstances
 
-Ryan King, age 28, was last seen on June 3, 2025, in the area of Shankle Road in Paris, Henry County, Tennessee. 
+Sheriff-attributed local reporting says Ryan King was last seen June 3, 2025 walking from Shankle Road toward Old Paris Murray Road and had said he intended to travel to Florida. Public reporting agrees on his height, hair and eye color but differs on weight. Trace-TN preserves that disagreement rather than using the original draft's synthetic 180–190 lb range.
 
-According to investigative summaries and family statements, King was observed walking from a residence on Shankle Road toward Old Paris Murray Road, reportedly indicating an intent to travel to Florida. However, King left behind his wallet, personal identification, and cellular phone at the home, and made no subsequent contact with family members in New Jersey or acquaintances in Tennessee.
-
-The Henry County Sheriff's Office, with investigative assistance from the Tennessee Bureau of Investigation and the CUE Center for Missing Persons, conducted ground searches and public appeals across Henry County and western Kentucky. A community and family reward was offered for information regarding his location. As of August 2026, King remains missing.
+The original file's birthmark, phone/wallet, and CUE/NBC identifier claims are not retained unless a reproducible exact source is captured in Pass 1.
 
 ## Source log
 
-### SRC0001 — NBC News Dateline: Missing in America
-- **Publisher / Agency:** NBC News
-- **Source type:** Investigative Journalism / Missing Person Series
-- **URL:** https://www.nbcnews.com/dateline/missing-in-america/ryan-king-missing-paris-tennessee-rcna353591
-- **Published / Updated:** 2025-07-15
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2025-06-03), age (28), location (Shankle Rd, Paris, Henry County, TN), physical descriptors (6'2", brown hair, green eyes), birthmarks on arm and lower back, wallet/phone left behind.
-
-### SRC0002 — Henry County Sheriff's Office / Radio NWTN Public Appeal
+### SRC0001 — Missing Man Last Seen In Henry County
 - **Publisher / Agency:** Radio NWTN / Henry County Now
-- **Source type:** Local Journalism
+- **Source type:** Local journalism based on Henry County Sheriff's Office information
 - **URL:** https://www.radionwtn.com/2025/07/08/missing-man-last-seen-in-henry-county/
-- **Published / Updated:** 2025-07-08
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Direction of travel toward Old Paris Murray Road; multi-agency investigation; Sheriff's Office contact (731) 642-1672.
+- **Published / Updated:** 2025-07-08; retrieved 2026-08-25
+- **Supported facts:** June 3 date, route, height, approximately 185-lb weight, brown hair, green eyes, clothing, sheriff contact.
 
 ## Discrepancies / items requiring verification
 
-- **Primary Incident Number:** Exact Henry County Sheriff's Office case report number needs documentation in Pass 1.
+- Approximately 185 lbs in early local reporting vs. approximately 160 lbs in later public appeals.
+- Exact NamUs status, incident number and any later TBI case-specific record remain to be captured.
 
 ## Questions for deeper research
 
-- Has a NamUs missing-person record been registered for Ryan King?
-- Were canine tracking units deployed from the Shankle Road departure point?
-- Did automated license plate readers or highway traffic cameras record any hitchhiking or transit pickup along Old Paris Murray Road on June 3, 2025?
+- Locate the latest Henry County Sheriff / TBI case-specific public bulletin and reconcile the weight change.
+- Has a NamUs record been created?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Replaced invented 180–190 range with explicit source conflict; removed unsupported birthmark/phone/wallet and generic identifier claims.
+- **Publication gate:** Verified Pass 0 only.

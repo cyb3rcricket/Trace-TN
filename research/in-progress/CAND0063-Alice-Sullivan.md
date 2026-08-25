@@ -2,62 +2,66 @@
 
 - Candidate ID: `CAND0063`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; case resolved (remains identified via forensic DNA)
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; missing-person status resolved by identification; homicide investigation remains open
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Alice Mae Sullivan
-- **Missing date:** 1986-08-28
-- **Missing location:** Nashville, Davidson County, Tennessee (Tennessee State University campus / Gentry Center)
+- **Missing date:** August 28, 1986
+- **Last known location:** Tennessee State University campus near the Gentry Center, Nashville
 - **Age at disappearance:** 20
-- **Current age:** Deceased (identified in October 2025)
-- **Sex / Gender:** Female
-- **Race / Ethnicity:** Black / African American
+- **Sex / race as published by MNPD:** Female / Black
 - **Height:** 5'2"
-- **Weight:** 115 lbs
-- **Hair color:** Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Student at Tennessee State University and mother of a three-year-old child
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None reported
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Homicide / Cold Case Unit
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** Formerly Stokers Lane Jane Doe (NamUs UP1569); NamUs MP18; MNPD Cold Case Listing
-- **Current documented law-enforcement status:** Resolved missing-person report; reclassified as an open homicide investigation following DNA identification in October 2025
-- **Official tip contact:** MNPD Homicide / Cold Case Unit at (615) 862-8600 or Nashville Crime Stoppers at (615) 742-7463
+- **Weight:** 90 lbs
+- **Hair:** Black
+- **Eyes:** Brown
+- **Date of birth:** August 3, 1966
+- **NCIC:** M217357334
+- **Resolution:** In October 2025, a skull recovered on Stokers Lane in 2004 was positively matched to Sullivan
+- **Current investigative status:** Nashville Cold Case states case 2004-083827 is being investigated as a homicide
 
-## Factual circumstances summary
+## Verified circumstances
 
-Alice Mae Sullivan, age 20, disappeared on August 28, 1986, from the campus of Tennessee State University in Nashville, Davidson County, Tennessee. Sullivan attended an 8:00 a.m. class and was last seen near the Gentry Center after visiting friends at a dormitory. She failed to attend her afternoon class and did not pick up her three-year-old son from his caregiver. Her family reported her missing the following day.
+Sullivan disappeared from the TSU campus in 1986. MNPD later announced that a skull discovered in a drainage area on Stokers Lane on February 20, 2004 was positively identified as Sullivan in October 2025. Nashville Cold Case says the unit received notification of a CODIS hit on October 8, 2025 and is investigating the case as a homicide.
 
-In February 2004, skeletal remains consisting of a human skull were located in a drainage area along Stokers Lane in North Nashville. The remains remained unidentified for two decades.
-
-In October 2025, the Metropolitan Nashville Police Department announced that mitochondrial DNA analysis conducted in conjunction with the University of North Texas Center for Human Identification and CODIS resulted in a definitive positive match identifying the remains as Alice Mae Sullivan. MNPD transitioned the case to an active cold case homicide investigation. Under Trace-TN protocol, the missing-person file is marked resolved.
+The original Pass 0 file incorrectly listed Sullivan at 115 lbs, dated the MNPD announcement October 15, and asserted a specific mitochondrial-DNA/UNTCHI mechanism not established by the cited release. Those details have been corrected or removed.
 
 ## Source log
 
-### SRC0001 — MNPD Official Announcement: Identification of Alice Mae Sullivan
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Media Release
-- **URL:** https://www.nashville.gov/departments/police
-- **Published / Updated:** 2025-10-15
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Identification of 2004 Stokers Lane skeletal remains as Alice Mae Sullivan via UNTCHI mitochondrial DNA; reclassification to homicide investigation; 1986 campus disappearance facts.
+### SRC0001 — Missing Person Alice Mae Sullivan
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/alice-sullivan
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** 1986 date, demographics/descriptors, DOB, NCIC, original missing-person record.
 
-### SRC0002 — National Missing and Unidentified Persons System (NamUs MP18)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2008-06
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP18, date of last contact August 28, 1986, age (20), TSU campus origin.
+### SRC0002 — Unidentified Skull Positively Matched to Woman Who Disappeared 39 Years Ago
+- **Publisher / Agency:** Metropolitan Nashville Police Department
+- **Source type:** Official media release
+- **URL:** https://www.nashville.gov/departments/police/news/unidentified-skull-positively-matched-woman-who-disappeared-39-years-ago
+- **Published / Updated:** 2025-10-13; retrieved 2026-08-25
+- **Supported facts:** Identification, 2004 recovery context, continuing death investigation.
+
+### SRC0003 — 2004-083827 – Alice Mae Sullivan
+- **Publisher / Agency:** Nashville Cold Case
+- **Source type:** Official Metro cold-case page
+- **URL:** https://nashvillecoldcase.gov/alice-sullivan/
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** Case number 2004-083827, TSU chronology, October 8 CODIS hit, homicide classification.
 
 ## Discrepancies / items requiring verification
 
-- **Registry Status Update:** Registry intake recorded candidate as `verified_unresolved` prior to the October 2025 identification. Status updated to resolved in the registry snapshot.
+- The exact laboratory pathway should not be expanded beyond what the official sources expressly state.
 
 ## Questions for deeper research
 
-- None required for missing-person status (case resolved / remains identified).
+- None required for missing-person status; avoid expanding into homicide investigation absent a separate Trace-TN rationale.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Weight corrected to 90 lbs; release date corrected; DNA-method overstatement removed; homicide classification tied to exact Nashville Cold Case source.
+- **Publication gate:** Resolved missing-person provenance record; active missing-person research stops.

@@ -2,64 +2,50 @@
 
 - Candidate ID: `CAND0062`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Lee Pasquelle Woodard (commonly cited as Lee Woodard)
-- **Missing date:** 1987-08-15 (reported 1991-05-07)
-- **Missing location:** Nashville, Davidson County, Tennessee (1306 Eastland Avenue)
-- **Age at disappearance:** 41
-- **Current age:** 80 (as of 2026; born circa 1946)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
+- **Full name:** Lee Pasquelle Woodard
+- **Missing date:** August 15, 1987
+- **Last known residence:** 1306 Eastland Avenue, Nashville
+- **Sex / race as published by MNPD:** Male / White
 - **Height:** 5'8"
 - **Weight:** 160 lbs
-- **Hair color:** Black
-- **Eye color:** Green
-- **Distinguishing characteristics:** Resident of Eastland Avenue; history of alcohol dependency
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None reported
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Cold Case Unit
-- **Agency case number:** 1991-114197
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** MNPD Case #1991-114197; NamUs MP19
-- **Current documented law-enforcement status:** Active missing person / cold case
-- **Official tip contact:** MNPD Cold Case Unit at (615) 862-8600 or Nashville Crime Stoppers at (615) 742-7463
+- **Hair:** Black
+- **Eyes:** Green
+- **Date of birth:** September 25, 1945
+- **NCIC:** M627248877
+- **Investigating agency:** Metropolitan Nashville Police Department
+- **Current status:** Listed in MNPD's outstanding missing-person archive as of 2026-08-25
+- **Tip contact:** MNPD (615) 862-8600; Crime Stoppers (615) 742-7463
 
-## Factual circumstances summary
+## Verified circumstances
 
-Lee Pasquelle Woodard, age 41, was last known to have had contact with relatives on August 15, 1987, while living at 1306 Eastland Avenue in Nashville, Davidson County, Tennessee. 
-
-According to investigative records, Woodard suffered from chronic alcohol dependency and was known to experience transient periods; however, all communication ceased completely after mid-August 1987. A formal missing-person report was filed with the Metropolitan Nashville Police Department on May 7, 1991, under incident #1991-114197.
-
-The nearly four-year gap between his last contact and the formal police report limited immediate investigative leads. As of August 2026, Woodard has not been located and remains cataloged under NamUs MP19.
+MNPD's current page says Woodard lived at 1306 Eastland Avenue and last made family contact on August 15, 1987. The official page also states that he had alcohol dependency; Trace-TN records that neutrally without expanding it into theory. The original draft's 1991 report date, case number, NamUs MP19, and broader narrative were not supported by the exact source used in that draft and are deferred to Pass 1.
 
 ## Source log
 
-### SRC0001 — MNPD Unsolved Missing Persons Directory
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Clearinghouse
-- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons
-- **Published / Updated:** 1991-05 (ongoing)
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (1987-08-15), reporting date (1991-05-07), location (1306 Eastland Ave, Nashville, TN), physical descriptors (5'8", 160 lbs, black hair, green eyes), MNPD Case #1991-114197.
-
-### SRC0002 — National Missing and Unidentified Persons System (NamUs MP19)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2008-06
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP19, date of last contact August 15, 1987, age (41), demographics, MNPD case number.
+### SRC0001 — Missing Person Lee Pasquelle Woodard
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/lee-woodard
+- **Published / Updated:** Updated 2025-11-05; retrieved 2026-08-25
+- **Supported facts:** Date/residence, descriptors, DOB, NCIC, last family contact, current listing/contact.
 
 ## Discrepancies / items requiring verification
 
-- **Age Standardization:** Registry baseline omitted age; primary MNPD and NamUs records establish age at disappearance as 41.
+- The prior draft's later report date, MNPD incident number and NamUs ID require exact source capture before reuse.
 
 ## Questions for deeper research
 
-- Were property ownership or tenancy records for 1306 Eastland Avenue examined in 1991?
-- Have biometric identifiers (dental/DNA) been collected from maternal/paternal relatives for CODIS comparison?
-- Did Social Security Death Index or federal benefits databases reflect any activity after August 1987?
+- Capture the Nashville Cold Case / NamUs records if still publicly available.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** NCIC added; exact official source captured; unsupported reporting-date/case-ID claims removed from verified layer.
+- **Publication gate:** Verified Pass 0 only.

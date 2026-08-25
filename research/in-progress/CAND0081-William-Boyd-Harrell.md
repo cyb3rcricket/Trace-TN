@@ -2,70 +2,45 @@
 
 - Candidate ID: `CAND0081`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; case resolved (remains recovered and identified via DNA)
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; resolved by recovery and identification
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** William Boyd Harrell
-- **Missing date:** 2025-06-23
-- **Missing location:** Sharps Chapel, Union County, Tennessee
-- **Age at disappearance:** 38
-- **Current age:** Deceased (identified in August 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
-- **Height:** 5'10"
-- **Weight:** 170 lbs
-- **Hair color:** Brown
-- **Eye color:** Hazel / Brown
-- **Distinguishing characteristics:** Resident of Sharps Chapel community
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None reported
-- **Investigating agency:** Union County Sheriff’s Office / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Missing Adult Bulletin; East TN Valley Crime Stoppers Case #937
-- **Current documented law-enforcement status:** Resolved missing-person report; remains located and positively identified via DNA in August 2026; ongoing death investigation
-- **Official tip contact:** Union County Sheriff’s Office at (865) 992-5212 or East Tennessee Valley Crime Stoppers at (865) 215-7165
+- **Missing date:** June 23, 2025
+- **Missing from:** Sharps Chapel / Union County, Tennessee
+- **Resolution:** Human remains found August 10, 2026 in Sharps Chapel were positively identified as Harrell in August 2026
+- **Investigating agency:** Union County Sheriff's Office, with regional law-enforcement assistance
+- **Current status:** Missing-person status resolved; death investigation continues
 
-## Factual circumstances summary
+## Verified circumstances
 
-William Boyd Harrell, age 38, disappeared from his home in Sharps Chapel, Union County, Tennessee, on June 23, 2025. 
+Harrell was reported missing from the Sharps Chapel area after June 23, 2025. Human remains were found in Union County on August 10, 2026 and were subsequently positively identified as Harrell. Because the matter is no longer an active missing-person case, Trace-TN retains only the resolution provenance needed to explain why the candidate is closed.
 
-The Union County Sheriff’s Office opened a missing-person investigation, with public awareness assistance provided by the Tennessee Bureau of Investigation and East Tennessee Valley Crime Stoppers. Ground and wilderness searches were conducted across the rural Norris Lake basin area of Union County.
-
-On August 10, 2026, human remains were located near an embankment in Sharps Chapel. Subsequent DNA testing confirmed the remains as William Boyd Harrell. Law enforcement notified the family and transitioned the inquiry into an active death investigation. Under Trace-TN protocol, the missing-person candidate record is marked resolved.
+The original Pass 0 record supplied physical descriptors and a source dated August 18 for an identification that was publicly reported later. Those details have been removed; the resolution is now tied to exact contemporaneous reporting.
 
 ## Source log
 
-### SRC0001 — WVLT News: Union County Missing Person Appeal
-- **Publisher / Agency:** WVLT News / Gray Television
-- **Source type:** Local Journalism
-- **URL:** https://www.wvlt.tv/2025/10/10/union-county-sheriffs-office-asking-help-find-missing-person/
-- **Published / Updated:** 2025-10-10
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2025-06-23), age (38), location (Sharps Chapel, Union County, TN), Union County Sheriff's Office appeal.
-
-### SRC0002 — TBI & East Tennessee Valley Crime Stoppers Appeal
-- **Publisher / Agency:** Tennessee Bureau of Investigation / East TN Valley Crime Stoppers
-- **Source type:** Law Enforcement Public Clearinghouse
-- **URL:** https://www.easttnvalleycrimestoppers.org
-- **Published / Updated:** 2025-10
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Crime Stoppers ID #937; physical description; TBI assistance.
-
-### SRC0003 — Confirmation of Remains Recovery
-- **Publisher / Agency:** Union County Sheriff's Office / Regional Media
-- **Source type:** Law Enforcement Media Release
-- **URL:** https://www.facebook.com/TBInvestigation
-- **Published / Updated:** 2026-08-18
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Discovery of remains on 2026-08-10 in Sharps Chapel; positive DNA identification; transition to ongoing death investigation.
+### SRC0001 — Human remains found in Union County identified as man last seen in June 2025
+- **Publisher / Agency:** WVLT News
+- **Source type:** Established local journalism quoting Union County law enforcement
+- **URL:** https://www.wvlt.tv/2026/08/20/human-remains-found-union-county-identified-man-last-seen-june-2025-sheriff-elect-says/
+- **Published / Updated:** 2026-08-20; retrieved 2026-08-25
+- **Supported facts:** Recovery, positive identification, missing-person identity/date context, ongoing investigation.
 
 ## Discrepancies / items requiring verification
 
-- **Registry Status Update:** Registry intake recorded candidate as `verified_unresolved` prior to the August 2026 DNA identification. Status updated to resolved in the registry snapshot.
+- None material to the resolved missing-person status.
 
 ## Questions for deeper research
 
-- None required for missing-person status (case resolved / remains identified).
+- None. Active investigative research stops under Trace-TN's resolved-case rule.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Removed unsupported/discordant physical descriptors and incorrectly dated generic source; tied resolution to exact Aug. 20 reporting.
+- **Publication gate:** Resolved provenance record only.

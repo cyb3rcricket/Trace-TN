@@ -2,64 +2,50 @@
 
 - Candidate ID: `CAND0068`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; historical juvenile privacy restraint applies
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Charlie Hall III (commonly known as "Little Charlie")
-- **Missing date:** 1981-12-31
-- **Missing location:** Nashville, Davidson County, Tennessee (525 40th Avenue North, Apt B-8)
-- **Age at disappearance:** 15 (historical juvenile-at-disappearance)
-- **Current age:** 60 (as of 2026; born circa 1966)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American
+- **Full name:** Charlie Hall III
+- **Missing date:** December 31, 1981
+- **Age at disappearance:** 15
+- **Sex / race as published by MNPD:** Male / Black
 - **Height:** 5'8"
-- **Weight:** 130 – 140 lbs
-- **Hair color:** Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Prominent distinctive birthmark on right cheek; historical juvenile-at-disappearance
-- **Clothing / personal effects:** Black jacket, maroon pants, and tennis shoes
-- **Known vehicle:** None reported (believed on foot)
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Cold Case Unit
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** NamUs MP13; NCMEC Case #601646; MNPD Cold Case Listing
-- **Current documented law-enforcement status:** Active missing person / cold case; potential non-family abduction
-- **Official tip contact:** MNPD Cold Case Unit at (615) 862-8600, NCMEC at 1-800-THE-LOST, or Nashville Crime Stoppers at (615) 742-7463
+- **Weight:** 140 lbs
+- **Hair:** Brown
+- **Eyes:** Brown
+- **Date of birth:** March 5, 1966
+- **NCIC:** M124450195
+- **Investigating agency:** Metropolitan Nashville Police Department
+- **Current status:** Listed in MNPD's outstanding missing-person archive as of 2026-08-25
+- **Tip contact:** MNPD (615) 862-8600; Crime Stoppers (615) 742-7463
 
-## Factual circumstances summary
+## Verified circumstances
 
-Charlie Hall III, age 15, was last seen on New Year's Eve, December 31, 1981, in Nashville, Davidson County, Tennessee. 
-
-Hall departed his residence at 525 40th Avenue North (Apartment B-8) during the afternoon to visit an acquaintance. He was observed departing that location at approximately 5:00 p.m. to return home, but never arrived. He was wearing a black jacket, maroon pants, and tennis shoes, and has a visible birthmark on his right cheek.
-
-The Metropolitan Nashville Police Department and the National Center for Missing & Exploited Children opened an active investigation, classifying the disappearance as a suspected non-family abduction. As of August 2026, Hall has reached adulthood (age 60) and remains an active open missing person on national databases. In accordance with Trace-TN historical juvenile guidelines, non-essential personal details are omitted to protect privacy while preserving official clearinghouse evidence.
+MNPD says Hall was last seen leaving his residence at about 3 p.m. on December 31, 1981 to visit his girlfriend and never returned. The prior Pass 0 file incorrectly listed black hair and a 130–140 lb range and added a birthmark, clothing, NCMEC number and non-family-abduction classification without an exact source captured in the file. Those details have been removed from the verified layer.
 
 ## Source log
 
-### SRC0001 — MNPD Unsolved Missing Persons Directory
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Clearinghouse
-- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons
-- **Published / Updated:** 1981-12 (ongoing)
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (1981-12-31), location (525 40th Ave N, Nashville, TN), physical descriptors (5'8", 130–140 lbs, black hair, brown eyes), birthmark on right cheek, clothing.
-
-### SRC0002 — National Missing and Unidentified Persons System (NamUs MP13)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2008-06
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP13, date of last contact December 31, 1981, age (15), demographics, NCMEC #601646.
+### SRC0001 — Missing Person Charlie Hall III
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/charlie-hall-iii
+- **Published / Updated:** Updated 2025-10-20; retrieved 2026-08-25
+- **Supported facts:** Date, age context, descriptors, DOB, NCIC, departure circumstance, current listing/contact.
 
 ## Discrepancies / items requiring verification
 
-- **Age Standardization:** Registry baseline omitted age; primary MNPD, NamUs, and NCMEC records establish age at disappearance as 15.
+- Clothing, identifying marks, NCMEC ID and case classification need exact clearinghouse capture before restoration.
 
 ## Questions for deeper research
 
-- What is the MNPD incident case number?
-- Has NCMEC created an updated adult age-progression composite for age 50+?
-- Were physical searches or canvasses conducted along the 40th Avenue North corridor in January 1982?
+- Capture current NCMEC/NamUs material and any age-progressed image metadata.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Hair corrected to brown; weight standardized to 140; NCIC added; unsupported NCMEC/classification details removed.
+- **Publication gate:** Historical juvenile privacy restraint and human review still apply.

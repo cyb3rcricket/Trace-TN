@@ -2,64 +2,51 @@
 
 - Candidate ID: `CAND0066`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Debra Ann Murr (also known as Debra Ann Hazelwood)
-- **Missing date:** 1983-02-08
-- **Missing location:** Nashville, Davidson County, Tennessee
-- **Age at disappearance:** 26 (DOB: 1956-12-18)
-- **Current age:** 69 (as of 2026)
-- **Sex / Gender:** Female
-- **Race / Ethnicity:** White
+- **Full name:** Debra A. Murr
+- **Missing date:** February 8, 1983
+- **Sex / race as published by MNPD:** Female / White
 - **Height:** 5'7"
 - **Weight:** 120 lbs
-- **Hair color:** Blonde / Strawberry Blonde
-- **Eye color:** Blue
-- **Distinguishing characteristics:** None specified in clearinghouse
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None reported
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Cold Case Unit
-- **Agency case number:** 83-38720
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** MNPD Case #83-38720; NamUs MP15; NCIC #M-653424558; Doe Network 1195DFTN
-- **Current documented law-enforcement status:** Active missing person / cold case; foul play suspected
-- **Official tip contact:** MNPD Cold Case Unit at (615) 862-8600 or Nashville Crime Stoppers at (615) 742-7463
+- **Hair:** Blonde
+- **Eyes:** Blue
+- **Date of birth:** December 18, 1956
+- **NCIC:** M653424558
+- **Investigating agency:** Metropolitan Nashville Police Department
+- **Current status:** Listed in MNPD's outstanding missing-person archive as of 2026-08-25
+- **Tip contact:** MNPD (615) 862-8600; Crime Stoppers (615) 742-7463
 
-## Factual circumstances summary
+## Verified circumstances
 
-Debra Ann Murr, age 26, disappeared from Nashville, Davidson County, Tennessee, on February 8, 1983. 
+MNPD states that Murr disappeared in Nashville on February 8, 1983. The official case material attributes to her husband the statement that she left to visit her stepson at a hospital and did not arrive or return. Trace-TN preserves that as an attributed statement, not an independently established fact.
 
-According to statements provided to police by her husband, Murr departed their Nashville residence on February 8 with the stated intention of visiting her stepson at a local hospital. She never arrived at the hospital facility and failed to return home or contact family members.
-
-The Metropolitan Nashville Police Department initiated an investigation under case #83-38720 and NCIC #M-653424558. While investigative attention focused on household relationships and foul play was suspected, no criminal charges were filed and her body has never been located. Murr remains an open, unsolved cold case missing person.
+The prior draft added an alias, incident number, NamUs identifier, foul-play characterization and relationship-focused language without all of those items being tied to the exact current case source. They have been removed from verified Pass 0 unless directly supported.
 
 ## Source log
 
-### SRC0001 — MNPD Unsolved Missing Persons Directory
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Clearinghouse
-- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons
-- **Published / Updated:** 1983-02 (ongoing)
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (1983-02-08), location (Nashville, TN), physical descriptors (5'7", 120 lbs, blonde hair, blue eyes), MNPD Case #83-38720.
-
-### SRC0002 — National Missing and Unidentified Persons System (NamUs MP15)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2008-06
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP15, date of last contact February 8, 1983, date of birth (1956-12-18), age (26), NCIC #M-653424558.
+### SRC0001 — Missing Person Debra A. Murr
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/debra-murr
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** Date, descriptors, DOB, NCIC, attributed hospital-trip circumstance, current listing/contact.
 
 ## Discrepancies / items requiring verification
 
-- **Age Standardization:** Registry baseline omitted age; primary MNPD and NamUs records establish age at disappearance as 26.
+- Any alias, incident number, NamUs ID or foul-play assessment should be added only from an exact current source.
 
 ## Questions for deeper research
 
-- What hospital was identified as her destination on February 8, 1983?
-- Have complete dental charting and nuclear DNA profiles been uploaded to NamUs MP15?
-- Were specific property or waterway searches conducted in Davidson County during the 1983 investigation?
+- Capture the Nashville Cold Case record for the incident number and any stronger case-status language.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Exact official source/NCIC captured; unsupported alias/identifier/speculative framing removed.
+- **Publication gate:** Verified Pass 0 only.
