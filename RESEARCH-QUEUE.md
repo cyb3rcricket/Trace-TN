@@ -28,8 +28,8 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
-| CAND0085 | Austin Clay Carlton | 10 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
-| CAND0087 | Johnny Kent Travis | 10 | needs_status_check | — | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
+| CAND0085 | Austin Clay Carlton | 10 | verified_unresolved | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
+| CAND0087 | Johnny Kent Travis | 10 | verified_unresolved | — | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
 | CAND0079 | Ryan King | 10 | verified_unresolved | — | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
 | CAND0017 | Alma Fowler | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0058 | Andre El | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
@@ -51,7 +51,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0069 | Jennifer Wyant | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0023 | Jerry Shoemake | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0088 | Jessica “Brooke” Groover | 9 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
-| CAND0082 | Joseph Edward Cantrell | 9 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
+| CAND0082 | Joseph Edward Cantrell | 9 | verified_unresolved | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
 | CAND0054 | Lakisha D. Jones | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0056 | Laresha Walker | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0025 | Laura Powers | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
@@ -60,14 +60,14 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0051 | Maniol Baldimar Pena Castro | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0053 | Mayme Johnson | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0059 | Pamela Mitchell | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
-| CAND0084 | Rachel “Railyn” Conger | 9 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
+| CAND0084 | Rachel “Railyn” Conger | 9 | verified_unresolved | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
 | CAND0064 | Ricky Franks | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0060 | Roger Liles | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0022 | Roy Whited | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0020 | Samuel Finnie | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0024 | Stephen Brien Elsinger | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0055 | Steven Paul | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
-| CAND0083 | Terry Wayne Jackson | 9 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
+| CAND0083 | Terry Wayne Jackson | 9 | verified_unresolved | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
 | CAND0067 | Veda Powers | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0091 | Thelma Pauline Melton | 8 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
