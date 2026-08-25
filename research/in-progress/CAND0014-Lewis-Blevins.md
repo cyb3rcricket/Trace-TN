@@ -2,64 +2,56 @@
 
 - Candidate ID: `CAND0014`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Lewis Blevins
-- **Missing date:** 2026-05-14
-- **Missing location:** South Pittsburg, Marion County, Tennessee (Kirk Circle area)
+- **Missing date:** **Source distinction** — TBI registry lists May 14, 2026; secondary case material says last seen May 7, 2026
+- **Missing from:** South Pittsburg, Tennessee
 - **Age at disappearance:** 74
-- **Current age:** 74 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
 - **Height:** 5'8"
 - **Weight:** 190 lbs
-- **Hair color:** Gray
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Medical condition (diagnosed with Alzheimer's disease / cognitive impairment)
-- **Clothing / personal effects:** Dark sweatpants, black jacket, black-and-gray baseball cap; did not take his phone or wallet
-- **Known vehicle:** None (departed on foot)
-- **Investigating agency:** South Pittsburg Police Department / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Silver Alert
-- **Current documented law-enforcement status:** Active missing person; active TBI Silver Alert
-- **Official tip contact:** South Pittsburg Police Department at (423) 942-2525 or TBI at 1-800-TBI-FIND (1-800-824-3463)
+- **Hair:** Gray
+- **Eyes:** Brown
+- **Clothing:** Dark sweatpants, black jacket, black-and-gray baseball hat in secondary alert reproduction
+- **Investigating agency:** South Pittsburg Police Department / TBI Silver Alert
+- **Current status:** Active TBI Silver Alert as of 2026-08-25
+- **Tip contact:** South Pittsburg Police (423) 942-2525; TBI 1-800-TBI-FIND
 
-## Factual circumstances summary
+## Verified circumstances
 
-Lewis Blevins, age 74, was last seen on the morning of May 14, 2026, leaving his residence on Kirk Circle in South Pittsburg, Marion County, Tennessee, on foot.
-
-According to statements issued by the South Pittsburg Police Department, Blevins left the residence without his wallet, identification, or cellular phone. He suffers from Alzheimer's disease and related cognitive impairment, placing him at immediate risk.
-
-The Tennessee Bureau of Investigation issued a Silver Alert to coordinate regional search operations across Marion County and adjacent mountain/river terrain. Despite multi-agency search efforts, no verified sightings or physical traces of Blevins have been confirmed.
+TBI lists Lewis Blevins as missing from South Pittsburg under a Silver Alert and provides the physical description above. A secondary reproduction of the alert says he was last seen May 7, 2026 and supplies the clothing and South Pittsburg Police contact. Because TBI's registry displays May 14 as the missing date, Trace-TN records the distinction rather than assuming the dates mean the same event.
 
 ## Source log
 
-### SRC0001 — Active Missing Adult Alerts (Silver Alert Listing)
+### SRC0001 — TBI Active Missing Adult Alerts: Lewis Blevins
 - **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Alert
+- **Source type:** Official state alert registry
 - **URL:** https://www.tn.gov/tbi/tennessees-missing-children/active-missing-adult-alerts.html
-- **Published / Updated:** 2026-05-14
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing date (2026-05-14), age (74), location (South Pittsburg, Marion County, TN), physical description (5'8", 190 lbs), Silver Alert activation.
+- **Published / Updated:** Current registry; retrieved 2026-08-25
+- **Supported facts:** May 14 registry date, age, South Pittsburg, physical description, active Silver Alert.
 
-### SRC0002 — South Pittsburg Police Department Search Notices
-- **Publisher / Agency:** South Pittsburg Police Department / Marion County Media
-- **Source type:** Law Enforcement Alert Release
-- **URL:** https://www.facebook.com/TBInvestigation
-- **Published / Updated:** 2026-05-15
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Sighting location on Kirk Circle, clothing worn, departure on foot without phone or wallet, Alzheimer's diagnosis.
+### SRC0002 — Lewis Blevins case page
+- **Publisher / Agency:** Missing People in America
+- **Source type:** Secondary missing-person compilation reproducing alert details
+- **URL:** https://missingpeopleinamerica.org/missing/Lewis-Blevins
+- **Published / Updated:** 2026-05-14; retrieved 2026-08-25
+- **Supported facts:** Last-seen May 7, clothing, South Pittsburg Police phone, NCIC identifier reported there.
 
 ## Discrepancies / items requiring verification
 
-- **Search Boundaries:** Extent of search radius into nearby wooded or mountainous areas along the Tennessee River.
+- TBI registry date May 14 vs. secondary last-seen date May 7, 2026.
 
 ## Questions for deeper research
 
-- What is the South Pittsburg Police Department case number?
-- Has a NamUs entry been published?
-- Have K9 search teams tracked scent trails from the Kirk Circle departure point?
+- Can a South Pittsburg Police case-specific release establish the exact last-confirmed-seen date and report/alert date?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Replaced generic social-media citation; preserved May 7 / May 14 source distinction; removed unsupported search-operation claims.
+- **Publication gate:** Verified Pass 0 only.

@@ -2,73 +2,60 @@
 
 - Candidate ID: `CAND0009`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Christopher Gage Daniel (commonly cited as Gage Daniel)
-- **Missing date:** 2012-09-23 (house fire date); 2012-09-28 recorded in some secondary sweeps
-- **Missing location:** Unionville, Bedford County, Tennessee
+- **Name used by TBI:** Gage Daniel
+- **Missing date:** **Source conflict** — TBI lists September 28, 2012; established retrospective reporting ties the disappearance to the September 23, 2012 house fire
+- **Missing location:** Unionville, Tennessee
 - **Age at disappearance:** 7
-- **Current age:** 21 (as of 2026; born circa 2005)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** White
-- **Height:** 4'0" (at disappearance)
-- **Weight:** 50 lbs (at disappearance)
-- **Hair color:** Brown
-- **Eye color:** Hazel / Brown
-- **Distinguishing characteristics:** Historical juvenile-at-disappearance; official age-progressed composites issued by NCMEC
-- **Clothing / personal effects:** Unknown / not established in public debris review
-- **Known vehicle:** None reported
-- **Investigating agency:** Bedford County Sheriff’s Office / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI AMBER Alert; NCMEC Case #1203597
-- **Current documented law-enforcement status:** Active missing person; subject of ongoing TBI AMBER Alert
-- **Official tip contact:** Tennessee Bureau of Investigation at 1-800-TBI-FIND (1-800-824-3463) or Bedford County Sheriff’s Office at (931) 684-3232
+- **Height:** 4'0"
+- **Weight:** 50 lbs
+- **Hair:** Brown
+- **Eyes:** Hazel
+- **Investigating agencies:** Bedford County authorities / Tennessee Bureau of Investigation
+- **Current status:** Active TBI AMBER Alert as of 2026-08-25
+- **Tip contact:** TBI 1-800-TBI-FIND
 
-## Factual circumstances summary
+## Verified circumstances
 
-Christopher Gage Daniel, age 7, disappeared alongside his older sister, Chloie Leverette, age 9, from their grandparents' home on Kingdom Cemetery Road in Unionville, Bedford County, Tennessee, on September 23, 2012.
+Gage Daniel disappeared alongside Chloie Leverett in the 2012 Unionville house-fire case. TBI continues to publish an active AMBER Alert and lists September 28, 2012 as the missing date. Established reporting describes the fire itself as occurring September 23. Trace-TN preserves that distinction pending Pass 1 source work.
 
-On the evening of September 23, 2012, a devastating fire burned the two-story residence to the ground. The remains of the grandparents and their household pets were located within the debris; however, comprehensive forensic and anthropological searches of the rubble produced no human remains, bone fragments, or personal effects belonging to Gage or Chloie.
-
-Because physical evidence of much smaller pets was recovered while no trace of the children was found, forensic specialists determined that Gage and Chloie were not inside the home when the structure burned. The Tennessee Bureau of Investigation issued an AMBER Alert, which remains an active, open missing-person case. No verified sightings or substantiated leads have emerged to establish his whereabouts.
+The original Pass 0 file supplied a specific NCMEC number and strong forensic conclusions without a reproducible case-specific clearinghouse citation in the file. Those details have been removed from the verified Pass 0 record.
 
 ## Source log
 
-### SRC0001 — Tennessee AMBER Alert Directory
+### SRC0001 — TBI Active Missing Child Alerts: Gage Daniel
 - **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Registry
+- **Source type:** Official state missing-person alert registry
 - **URL:** https://www.tn.gov/tbi/tennessees-missing-children/active-missing-child-alerts.html
-- **Published / Updated:** 2012-09 (ongoing)
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, age (7), missing location (Unionville, Bedford County, TN), active AMBER Alert status.
+- **Published / Updated:** Current registry; retrieved 2026-08-25
+- **Supported facts:** Active AMBER Alert; September 28, 2012 date; age 7; Unionville; 4'0", 50 lbs, brown hair, hazel eyes.
 
-### SRC0002 — National Center for Missing & Exploited Children Poster
-- **Publisher / Agency:** National Center for Missing & Exploited Children (NCMEC)
-- **Source type:** Missing Child Clearinghouse
-- **URL:** https://www.missingkids.org
-- **Published / Updated:** 2012-09
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NCMEC Case #1203597, physical descriptors (4'0", 50 lbs, brown hair, hazel/brown eyes), age-progression composites.
-
-### SRC0003 — Tennessee AMBER Alerts Unsolved Retrospective
+### SRC0002 — Tennessee AMBER Alerts retrospective
 - **Publisher / Agency:** WKRN News 2
-- **Source type:** Investigative Journalism
+- **Source type:** Established local journalism
 - **URL:** https://www.wkrn.com/news/tennessee-news/tn-amber-alerts-6-remain-unsolved/
-- **Published / Updated:** 2023-01-13
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Details of the farmhouse fire, forensic search finding no children's remains, joint disappearance with sister Chloie Leverette.
+- **Published / Updated:** 2023-01-13; retrieved 2026-08-25
+- **Supported facts:** Joint disappearance with Chloie Leverett and house-fire context.
 
 ## Discrepancies / items requiring verification
 
-- **Disappearance Date:** The fire occurred on September 23, 2012; early registry entries and news reports cite September 28, 2012.
-- **Full Legal Name:** Listed as Christopher Gage Daniel on official NCMEC records, commonly referred to in news as Gage Daniel.
+- TBI registry date September 28 vs. September 23, 2012 fire chronology in reporting.
+- Full legal name and exact NCMEC / NCIC identifiers require case-specific clearinghouse capture in Pass 1.
 
 ## Questions for deeper research
 
-- What official case file number is assigned by the Bedford County Sheriff's Office?
-- What are the specific NCIC / NamUs record numbers associated with Christopher Gage Daniel?
-- Has any updated age-progressed rendering been released by NCMEC beyond the age-15 projection?
+- What date does the Bedford County case file use as the formal missing-person date, and why?
+- Can exact current NCMEC and NCIC identifiers be captured from a case-specific official poster?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Method:** Rechecked official TBI data and exact established reporting independently of the original draft.
+- **Corrections:** Removed unsupported NCMEC number and forensic conclusion; preserved source-date conflict; retained only directly supported descriptors.
+- **Publication gate:** Verified Pass 0 only; historical juvenile privacy restraint and human review still apply.

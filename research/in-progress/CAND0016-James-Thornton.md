@@ -2,64 +2,48 @@
 
 - Candidate ID: `CAND0016`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** James Thornton
-- **Missing date:** 2026-03-25
-- **Missing location:** Madison / Nashville, Davidson County, Tennessee (Heritage Drive / Old Hickory Boulevard area)
+- **Missing date:** March 25, 2026
+- **Missing from:** Madison, Tennessee
 - **Age at disappearance:** 72
-- **Current age:** 72 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American
 - **Height:** 5'8"
 - **Weight:** 185 lbs
-- **Hair color:** Bald
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Medical condition impairing independent safe return
-- **Clothing / personal effects:** Unknown / not specified in official alert
-- **Known vehicle:** None reported
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Silver Alert
-- **Current documented law-enforcement status:** Active missing person; active TBI Silver Alert
-- **Official tip contact:** Metropolitan Nashville Police Department at (615) 862-8600 or TBI at 1-800-TBI-FIND (1-800-824-3463)
+- **Hair:** Bald
+- **Eyes:** Brown
+- **Investigating agency:** Nashville-area law enforcement / TBI Silver Alert
+- **Current status:** Active TBI Silver Alert as of 2026-08-25
+- **Tip contact:** TBI 1-800-TBI-FIND
 
-## Factual circumstances summary
+## Verified circumstances
 
-James Thornton, age 72, was reported missing after having last been seen on March 25, 2026, in the Madison community of Nashville, Davidson County, Tennessee. Official alerts cite his last known location in the vicinity of Heritage Drive and Old Hickory Boulevard.
-
-Thornton is diagnosed with a qualifying medical condition that could impair his judgment, physical stamina, and ability to return home safely. In response to his disappearance, the Metropolitan Nashville Police Department requested a Silver Alert through the Tennessee Bureau of Investigation.
-
-As of August 2026, Thornton remains unaccounted for, with no public updates indicating a confirmed location or resolution.
+TBI's current registry lists James Thornton as missing from Madison since March 25, 2026 and gives the physical description above. The earlier Rapid Prep record added a Heritage Drive / Old Hickory Boulevard anchor and detailed medical assertions using only a generic Nashville Police homepage. Those details are not retained at the verified Pass 0 level without a case-specific reproducible source.
 
 ## Source log
 
-### SRC0001 — Active Missing Adult Alerts (Silver Alert Listing)
+### SRC0001 — TBI Active Missing Adult Alerts: James Thornton
 - **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Alert
+- **Source type:** Official state alert registry
 - **URL:** https://www.tn.gov/tbi/tennessees-missing-children/active-missing-adult-alerts.html
-- **Published / Updated:** 2026-03-26
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2026-03-25), age (72), location (Madison, Davidson County, TN), physical descriptors (5'8", 185 lbs, bald, brown eyes), medical alert.
-
-### SRC0002 — Metropolitan Nashville Police Department Public Notification
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Law Enforcement Alert Release
-- **URL:** https://www.nashville.gov/departments/police
-- **Published / Updated:** 2026-03-26
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Heritage Drive / Old Hickory Boulevard geographic anchor, MNPD contact phone (615) 862-8600.
+- **Published / Updated:** Current registry; retrieved 2026-08-25
+- **Supported facts:** Date, age, Madison, physical description, active Silver Alert.
 
 ## Discrepancies / items requiring verification
 
-- **Specific Address of Origin:** Clarify whether the departure occurred from a private residence, care facility, or commercial area in the Heritage Drive corridor.
+- Exact last-seen location and requesting law-enforcement unit need a case-specific primary source.
 
 ## Questions for deeper research
 
-- What is the MNPD incident report number?
-- Has a NamUs missing-person file been created?
-- Were transit or hospital sweeps conducted across the Davidson County area?
+- Can an exact MNPD/TBI case bulletin establish the last-seen location, medical-risk basis, and incident identifier?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Removed unsupported location precision and generic agency citation; retained only current official registry facts.
+- **Publication gate:** Verified Pass 0 only.

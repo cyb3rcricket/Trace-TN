@@ -2,62 +2,56 @@
 
 - Candidate ID: `CAND0011`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; case resolved (located safe)
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; resolved / located safe
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Thomas Edward Flippin
-- **Missing date:** 2026-08-12
-- **Missing location:** Clarksville, Montgomery County, Tennessee (135 Commerce Street)
+- **Full name:** Thomas Flippin
+- **Missing date:** August 12, 2026
+- **Missing location:** Clarksville, Tennessee; last reported near 135 Commerce Street
 - **Age at disappearance:** 66
-- **Current age:** 66 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American (per alert notice)
-- **Height:** Approximately 5'8" – 5'10"
-- **Weight:** Approximately 160 – 180 lbs
-- **Hair color:** Grey / Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Medical condition requiring assistance; subject of TBI Silver Alert
-- **Clothing / personal effects:** Unknown / not retained after resolution
-- **Known vehicle:** None reported
-- **Investigating agency:** Clarksville Police Department / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / resolved
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Silver Alert (cancelled)
-- **Current documented law-enforcement status:** Resolved / Located safe on August 20, 2026
-- **Official tip contact:** Clarksville Police Department at (931) 648-0656 (case resolved)
+- **Height:** Approximately 6'1"
+- **Weight:** Approximately 200 lbs
+- **Hair:** Brown
+- **Eyes:** Brown
+- **Investigating agency:** Clarksville Police Department; TBI issued a Silver Alert
+- **Resolution:** Located safe in Nashville on August 20, 2026
 
-## Factual circumstances summary
+## Verified circumstances
 
-Thomas Edward Flippin, a 66-year-old resident of Clarksville, Tennessee, was reported missing after having last been seen on Wednesday, August 12, 2026, in the vicinity of 135 Commerce Street in Clarksville.
+Thomas Flippin was reported missing from Clarksville after last being seen August 12, 2026. Clarksville Now's case-specific report described him as approximately 6'1" and 200 lbs. An August 20 update reported that he had been located safe in Nashville.
 
-Due to qualifying medical criteria, a Silver Alert was issued on his behalf by the Tennessee Bureau of Investigation at the request of the Clarksville Police Department to enlist the public's help across Montgomery County and Middle Tennessee.
-
-On August 20, 2026, law enforcement officials confirmed that Flippin had been located safe in Nashville, Tennessee. The Silver Alert was formally cancelled by the TBI, resolving the active missing-person report. In accordance with Trace-TN ethics guidelines, active investigative research is discontinued.
+Because the missing-person matter is resolved, Trace-TN retains only the provenance necessary to document the resolution and does not continue investigative-style research.
 
 ## Source log
 
-### SRC0001 — Active Missing Adult Alerts (Silver Alert Listing)
-- **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Alert
-- **URL:** https://www.tn.gov/tbi/tennessees-missing-children/active-missing-adult-alerts.html
-- **Published / Updated:** 2026-08-13
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing date (2026-08-12), age (66), location (Clarksville, TN), Silver Alert issuance.
+### SRC0001 — TBI Silver Alert issued for 66-year-old Clarksville man
+- **Publisher / Agency:** Clarksville Now
+- **Source type:** Established local journalism citing the TBI / Clarksville Police Department alert
+- **URL:** https://clarksvillenow.com/local/tbi-silver-alert-issued-for-66-year-old-clarksville-man/
+- **Published / Updated:** August 2026; retrieved 2026-08-25
+- **Supported facts:** Missing date/location, age, physical description, Silver Alert context.
 
-### SRC0002 — Missing Clarksville Man Located Safe in Nashville
-- **Publisher / Agency:** Clarksville Now / Main Street Media
-- **Source type:** Local News Reporting
-- **URL:** https://clarksvillenow.com
-- **Published / Updated:** 2026-08-20
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Confirmed safe location in Nashville on August 20, 2026; cancellation of Silver Alert.
+### SRC0002 — Missing Clarksville man located safe in Nashville
+- **Publisher / Agency:** Clarksville Now
+- **Source type:** Established local journalism / law-enforcement update
+- **URL:** https://clarksvillenow.com/local/tbi-silver-alert-issued-for-66-year-old-clarksville-man/
+- **Published / Updated:** Updated 2026-08-20; retrieved 2026-08-25
+- **Supported facts:** Located safe in Nashville; alert resolved.
 
 ## Discrepancies / items requiring verification
 
-- **Candidate status update in registry:** Registry previously recorded candidate as `verified_unresolved` during initial baseline sweep prior to August 20, 2026; status updated to resolved in light of verified safe recovery.
+- None material to the resolved missing-person status.
 
 ## Questions for deeper research
 
-- None required (case resolved; retain record for provenance).
+- None. Active research stops under Trace-TN's resolved-case rule.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Replaced incorrect 5'8"–5'10" / 160–180 lb draft descriptors with the case-specific report's approximately 6'1" / 200 lb description; replaced generic homepage citation; minimized resolved-case details.
+- **Publication gate:** Resolved provenance record only.
