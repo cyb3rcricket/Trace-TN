@@ -2,64 +2,53 @@
 
 - Candidate ID: `CAND0055`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Steven Daniel Paul (commonly cited as Steven Paul)
-- **Missing date:** 1999-12-04
-- **Missing location:** Nashville, Davidson County, Tennessee
-- **Age at disappearance:** 22
-- **Current age:** 49 (as of 2026; born circa 1977)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American
+- **Full name:** Steven Daniel Paul
+- **Missing date:** December 4, 1999
+- **Missing from:** Nashville, Tennessee
+- **Sex / race as published by MNPD:** Male / Black
 - **Height:** 5'10"
 - **Weight:** 155 lbs
-- **Hair color:** Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Medical condition (suffers from occasional seizures and memory loss requiring daily medication); may have had mustache, beard, or goatee
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** None (traveling via bus / transit)
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Cold Case Unit
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** MNPD Cold Case Listing; NamUs Missing Person Record
-- **Current documented law-enforcement status:** Active missing person / cold case
-- **Official tip contact:** MNPD Cold Case Unit at (615) 862-8600 or Nashville Crime Stoppers at (615) 742-7463
+- **Hair:** Black
+- **Eyes:** Brown
+- **Date of birth:** May 26, 1977
+- **NCIC:** M240403796
+- **Investigating agency:** Metropolitan Nashville Police Department
+- **Current status:** Listed in MNPD's outstanding missing-person archive as of 2026-08-25
+- **Tip contact:** MNPD (615) 862-8600; Crime Stoppers (615) 742-7463
 
-## Factual circumstances summary
+## Verified circumstances
 
-Steven Daniel Paul, age 22, disappeared after arriving in Nashville, Tennessee, on December 4, 1999. 
+MNPD's current page says Paul left Oklahoma City by Greyhound on December 2, 1999 intending to travel to Chattanooga. His luggage continued to Chattanooga, but he was removed from the bus in Nashville. On December 4 he made calls from Nashville-area payphones to his grandfather requesting travel money and then disappeared.
 
-Paul had boarded a Greyhound bus in Oklahoma City on December 2, 1999, bound for Chattanooga, Tennessee, where he planned to visit his brother. While his luggage continued on to Chattanooga, Paul was removed from the bus in Nashville. On December 4, he placed several calls from Nashville-area payphones to his grandfather, requesting travel funds. He was never seen or heard from again after those phone calls.
-
-Family members reported that Paul suffered from a seizure disorder and intermittent memory impairment requiring prescription medication. Concerns grew that he became disoriented and unable to obtain necessary medical care. The Metropolitan Nashville Police Department opened a missing-person case, which remains an active, unsolved cold case.
+The original Pass 0 file added a seizure disorder, memory loss, and prescription-medication dependency. Those medical claims are not on the current MNPD page and were supported only by a non-authoritative secondary site in the draft. They have been removed from verified Pass 0.
 
 ## Source log
 
-### SRC0001 — MNPD Unsolved Missing Persons Directory
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Clearinghouse
-- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons
-- **Published / Updated:** 1999-12 (ongoing)
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (1999-12-04), location (Nashville, Davidson County, TN), physical descriptors (5'10", 155 lbs, black hair, brown eyes), medical vulnerability.
-
-### SRC0002 — Crime Solvers Central Case File: Steven Daniel Paul
-- **Publisher / Agency:** Crime Solvers Central
-- **Source type:** Cold Case Archival Database
-- **URL:** https://crimesolverscentral.com
-- **Published / Updated:** 2020-05
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Greyhound transit itinerary (Oklahoma City to Chattanooga via Nashville), payphone calls to grandfather on December 4, 1999, seizure/memory disorder.
+### SRC0001 — Missing Person Steven Daniel Paul
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/steven-paul
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** Date, Nashville circumstances, physical description, DOB, NCIC, Greyhound/payphone chronology, contacts.
 
 ## Discrepancies / items requiring verification
 
-- **Age Standardization:** Registry baseline omitted age; primary MNPD and case files establish age at disappearance as 22.
+- Medical-history claims from the prior draft require a stronger exact source before reuse.
 
 ## Questions for deeper research
 
-- What is the MNPD case report number?
-- What is the specific NamUs MP record number?
-- What payphone locations in Nashville were identified from phone records on December 4, 1999?
+- Can contemporaneous records identify the bus terminal and payphone locations?
+- Is there a current NamUs record?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Added NCIC and exact official page; removed unsupported medical claims and non-authoritative generic source.
+- **Publication gate:** Verified Pass 0 only.

@@ -2,62 +2,65 @@
 
 - Candidate ID: `CAND0057`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; case resolved (remains identified via forensic DNA)
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; missing-person status resolved by identification; death investigation remains open
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Marcus Teshay Rutledge (commonly cited as Marcus T. Rutledge)
-- **Missing date:** 1998-06-08
-- **Missing location:** Nashville, Davidson County, Tennessee (Park Dale Drive residence)
-- **Age at disappearance:** 23
-- **Current age:** Deceased (identified in January 2025)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American
-- **Height:** 5'10"
-- **Weight:** 150 lbs
-- **Hair color:** Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Student at Tennessee State University at the time of disappearance
-- **Clothing / personal effects:** Unknown / not specified
-- **Known vehicle:** Red 1995 Plymouth Neon (recovered abandoned at Riverwood Apartments on Cabot Drive in 1998)
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Homicide / Cold Case Unit
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** Formerly Pecan Valley John Doe (NamUs UP8055); MNPD Cold Case Listing
-- **Current documented law-enforcement status:** Resolved missing-person report; reclassified as an open homicide investigation following DNA identification in January 2025
-- **Official tip contact:** MNPD Homicide / Cold Case Unit at (615) 862-8600 or Nashville Crime Stoppers at (615) 742-7463
+- **Full name:** Marcus T. Rutledge / Marcus Teshay Rutledge
+- **Missing date:** June 8, 1998
+- **Sex / race as published by MNPD:** Male / Black
+- **Height:** 6'0"
+- **Weight:** 190 lbs
+- **Hair:** Black
+- **Eyes:** Brown
+- **Date of birth:** December 17, 1974
+- **NCIC:** M130344488
+- **Former unidentified-person identifier:** Pecan Valley John Doe, NamUs UP16916 per Othram
+- **Resolution:** MNPD announced January 31, 2025 that 2010 skeletal remains had been identified as Rutledge
+- **Current investigative status:** MNPD says foul play is suspected and the Cold Case-Homicide/Missing Persons investigation continues
 
-## Factual circumstances summary
+## Verified circumstances
 
-Marcus Teshay Rutledge, age 23, was last seen on June 8, 1998, leaving his residence on Park Dale Drive in Nashville, Davidson County, Tennessee. Rutledge was an enrolled student at Tennessee State University. Shortly after his disappearance, his red 1995 Plymouth Neon was discovered abandoned at the Riverwood Apartments on Cabot Drive.
+Rutledge disappeared in 1998. MNPD says his red 1995 Plymouth Neon was recovered later that month at Riverwood Apartments. In December 2010, skeletal remains were found near Pecan Valley Road. MNPD's January 31, 2025 release states that the unidentified person's DNA profile was uploaded to CODIS and matched DNA uploaded by a Rutledge family member, enabling the identification.
 
-In December 2010, a hunter located human skeletal remains in a wooded area near Ashland City Highway and Pecan Valley Road in Nashville. The remains were designated as "Pecan Valley John Doe" and cataloged in unidentified persons databases for more than a decade.
-
-In January 2025, the Metropolitan Nashville Police Department announced that advanced forensic genetic genealogy and DNA testing conducted by Othram positively identified the skeletal remains as Marcus Teshay Rutledge. Following this confirmation, MNPD transitioned the case from a missing-person investigation to an active homicide inquiry. Under Trace-TN protocols, the missing-person candidate record is marked resolved.
+The earlier Pass 0 file incorrectly listed Rutledge as 5'10" / 150 lbs, used NamUs UP8055, dated the announcement January 28, and described the identification as forensic genetic genealogy performed by Othram. Those claims have been corrected. Othram's case page identifies the former unidentified-person record as UP16916, while MNPD's primary release describes the decisive match through CODIS/family DNA.
 
 ## Source log
 
-### SRC0001 — MNPD Official Announcement: Identification of Marcus Rutledge
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Media Release
-- **URL:** https://www.nashville.gov/departments/police
-- **Published / Updated:** 2025-01-28
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Identification of 2010 Pecan Valley skeletal remains as Marcus Rutledge; transition to active homicide investigation; 1998 disappearance circumstances.
+### SRC0001 — Missing Person Marcus T. Rutledge
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/marcus-rutledge
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** 1998 missing date, descriptors, DOB, NCIC, vehicle and original circumstances.
 
-### SRC0002 — Othram DNASolves Case Summary: Marcus Teshay Rutledge
+### SRC0002 — Remains Found in 2010 Identified
+- **Publisher / Agency:** Metropolitan Nashville Police Department
+- **Source type:** Official law-enforcement media release
+- **URL:** https://www.nashville.gov/departments/police/news/remains-found-2010-identified
+- **Published / Updated:** 2025-01-31; retrieved 2026-08-25
+- **Supported facts:** Identification, CODIS/family-DNA match, remains chronology, continuing foul-play investigation.
+
+### SRC0003 — Marcus Teshay Rutledge identified
 - **Publisher / Agency:** Othram / DNASolves
-- **Source type:** Forensic Clearinghouse Report
-- **URL:** https://dnasolves.com
-- **Published / Updated:** 2025-01-28
-- **Retrieved:** 2026-08-25
-- **Supported facts:** DNA analysis and genealogy methodology; confirmation of identity; agency collaboration with MNPD.
+- **Source type:** Forensic laboratory case summary
+- **URL:** https://dnasolves.com/articles/marcus-rutledge-tennessee/
+- **Published / Updated:** 2025; retrieved 2026-08-25
+- **Supported facts:** Former Pecan Valley John Doe identifier NamUs UP16916 and Othram involvement in the unidentified-remains project.
 
 ## Discrepancies / items requiring verification
 
-- **Registry Status Update:** Registry intake recorded candidate as `verified_unresolved` prior to the January 2025 DNA identification. Status updated to resolved in the registry snapshot.
+- None material to missing-person resolution; future work should distinguish Othram's broader project role from MNPD's stated CODIS family-DNA identification mechanism.
 
 ## Questions for deeper research
 
-- None required for missing-person status (case resolved / remains identified).
+- None required for missing-person status. Do not expand into homicide investigation unless Trace-TN establishes a separate public-interest reason.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Major descriptor, NamUs UP identifier, announcement-date, and DNA-method corrections; exact official sources captured.
+- **Publication gate:** Resolved missing-person provenance record; active research stops under resolved-case ethics rule.

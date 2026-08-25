@@ -2,64 +2,52 @@
 
 - Candidate ID: `CAND0061`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Donald Lewis Johnson
-- **Missing date:** 1989-11-18
-- **Missing location:** Nashville, Davidson County, Tennessee (Boyd Hall, Tennessee State University)
-- **Age at disappearance:** 20
-- **Current age:** 57 (as of 2026; born circa 1969)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American
+- **Missing date:** November 18, 1989
+- **Last known location:** Boyd Hall, Tennessee State University, Nashville
+- **Sex / race as published by MNPD:** Male / Black
 - **Height:** 5'10"
 - **Weight:** 190 lbs
-- **Hair color:** Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Student at Tennessee State University residing in Room 327 Boyd Hall
-- **Clothing / personal effects:** White jacket, red sweatshirt, and white tennis shoes
-- **Known vehicle:** None reported
-- **Investigating agency:** Metropolitan Nashville Police Department (MNPD) Cold Case Unit
-- **Agency case number:** 89-301255
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** MNPD Case #89-301255; NamUs MP21; Doe Network Case 381DMTN
-- **Current documented law-enforcement status:** Active missing person / cold case
-- **Official tip contact:** MNPD Cold Case Unit at (615) 862-8600 or Nashville Crime Stoppers at (615) 742-7463
+- **Hair:** Black
+- **Eyes:** Brown
+- **Date of birth:** August 29, 1969
+- **NCIC:** M179483998
+- **Investigating agency:** Metropolitan Nashville Police Department
+- **Current status:** Listed in MNPD's outstanding missing-person archive as of 2026-08-25
+- **Tip contact:** MNPD (615) 862-8600; Crime Stoppers (615) 742-7463
 
-## Factual circumstances summary
+## Verified circumstances
 
-Donald Lewis Johnson, age 20, was last seen on November 18, 1989, in his dormitory room (Room 327) at Boyd Hall on the campus of Tennessee State University in Nashville, Davidson County, Tennessee. 
+MNPD's current case page says Donald Lewis Johnson was last seen at Boyd Hall on the Tennessee State University campus on November 18, 1989. It also notes that financial issues had barred him from classes and that he made no subsequent family contact.
 
-Johnson was an enrolled student at TSU who had recently experienced financial difficulties that temporarily affected his course registration. He was wearing a white jacket, red sweatshirt, and white tennis shoes on the day he vanished. He departed the dormitory leaving personal belongings behind and has made no subsequent contact with family or friends.
-
-The Metropolitan Nashville Police Department opened an investigation under case #89-301255. Despite campus inquiries and regional law-enforcement checks, no substantiated sightings or evidence of his location have been uncovered. Johnson remains listed as an active missing person under NamUs MP21 and MNPD cold case files.
+The original draft added a room number, clothing, a separate MNPD case number, NamUs MP21, and Doe Network identifier without exact reproducible source capture. Those details are not retained in verified Pass 0.
 
 ## Source log
 
-### SRC0001 — MNPD Unsolved Missing Persons Directory
-- **Publisher / Agency:** Metropolitan Nashville Police Department
-- **Source type:** Official Law Enforcement Clearinghouse
-- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons
-- **Published / Updated:** 1989-11 (ongoing)
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (1989-11-18), location (TSU Boyd Hall, Nashville, TN), physical descriptors (5'10", 190 lbs, black hair, brown eyes), clothing, MNPD Case #89-301255.
-
-### SRC0002 — National Missing and Unidentified Persons System (NamUs MP21)
-- **Publisher / Agency:** National Institute of Justice / NamUs
-- **Source type:** Federal Missing Persons Database
-- **URL:** https://namus.nij.ojp.gov
-- **Published / Updated:** 2008-06
-- **Retrieved:** 2026-08-25
-- **Supported facts:** NamUs Case MP21, date of last contact November 18, 1989, age (20), demographics, MNPD Case #89-301255.
+### SRC0001 — Missing Person Donald Lewis Johnson
+- **Publisher / Agency:** Metropolitan Nashville Police Department / Nashville.gov
+- **Source type:** Official case-specific missing-person page
+- **URL:** https://www.nashville.gov/departments/police/get-involved/missing-persons/donald-johnson
+- **Published / Updated:** Current page; retrieved 2026-08-25
+- **Supported facts:** Date/location, descriptors, DOB, NCIC, TSU/financial circumstance, current contact/status.
 
 ## Discrepancies / items requiring verification
 
-- **Age Standardization:** Registry baseline omitted age; primary MNPD and NamUs records establish age at disappearance as 20.
+- Room number, clothing and non-NCIC identifiers from the prior draft need exact sources before reuse.
 
 ## Questions for deeper research
 
-- Were dormitory room contents inventoried by MNPD or TSU Campus Police in November 1989?
-- Have familial DNA reference samples been collected and entered into CODIS / NamUs MP21?
-- Were financial accounts or identification cards ever utilized after November 18, 1989?
+- Capture NamUs and any TSU/MNPD contemporaneous material available publicly.
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** NCIC added; unsupported room/clothing/case-number identifiers removed; exact official page captured.
+- **Publication gate:** Verified Pass 0 only.
