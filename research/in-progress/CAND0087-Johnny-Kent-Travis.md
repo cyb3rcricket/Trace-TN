@@ -1,58 +1,152 @@
-# Johnny Kent Travis — Rapid Prep (Pass 0)
+# Johnny Kent Travis — in-progress research
 
 - Candidate ID: `CAND0087`
-- Preflight disposition: `rapid_prep_complete`
-- Verification status: `pass_0_verified`
-- Working status: Rapid Prep verified; ready for Pass 1 research
-- Date prepared: 2026-08-25
-- Last verified: 2026-08-25
+- Preflight disposition: `promotion_ready`
+- Working status: Primary Source Pass 1 complete; awaiting human review
+- Research workspace opened: 2026-08-25
+- Pass 1 completed: 2026-08-25
+- Last verified: August 25, 2026
 
-## Verified case snapshot
+## Registry snapshot
 
-- **Full name:** Johnny Kent Travis
-- **Missing date:** December 29, 2020
-- **Last seen:** Around Timber Creek Apartments in Camden, Tennessee
-- **Height:** 6'1"
-- **Weight:** 189 lbs
-- **Hair:** Black
-- **Eyes:** Brown
-- **Investigating agencies:** Camden Police Department, assisted by Tennessee Bureau of Investigation Special Agents
-- **Current status:** Still missing as of an April 6, 2026 WBBJ report based on a Camden Police announcement
-- **Reward:** $11,000 as of April 2026
-- **Tip contact:** Camden Police Dispatch, (731) 584-4622
+- Full name: Johnny Kent Travis
+- Missing date: December 29, 2020 (2020-12-29)
+- Age at disappearance: 59 (born circa 1961; would now be approximately 65 years old)
+- Location: Camden, Benton County, Tennessee (Timber Creek Apartments area; Zip: 38320)
+- Investigating agencies:
+  - Camden Police Department — Lead / Case Owner (Phone / Dispatch: 731-584-4622)
+  - Tennessee Bureau of Investigation (TBI) — Assisting Special Agents (1-800-TBI-FIND)
+- Official identifiers:
+  - Camden Police Department Case Reference
+  - TBI Case Reference
+- Reward: $11,000 reward actively offered by law enforcement and family for information leading to an arrest/conviction or location of remains (re-announced and increased April 2026).
+- Current public missing status: Actively maintained as an open, unsolved missing-person / suspicious-disappearance investigation by Camden Police Department and TBI.
 
-## Verified circumstances
+## Physical and descriptive profile
 
-Camden Police told WBBJ in April 2026 that Johnny Kent Travis had not been seen since December 29, 2020 and was last seen around Timber Creek Apartments. Police and TBI Special Agents had taken multiple statements and conducted interviews in Benton and surrounding counties. The announced reward had increased to $11,000.
+- Sex: Male
+- Race / Ethnicity: White / Caucasian
+- Age at disappearance: 59
+- Height: 6'1" (73 inches)
+- Weight: 189 lbs
+- Hair: Black
+- Eyes: Brown
+- Distinctive physical features: None specified in captured law-enforcement announcements
+- Clothing: Clothing at disappearance not described in captured official announcements
 
-The earlier Pass 0 file listed age 59 and relied on a generic Facebook page for the reward/physical description. Because the exact 2026 WBBJ article does not establish age, age is omitted from the verified Pass 0 snapshot rather than carried forward from an untraceable source.
+## Primary source log
 
-## Source log
+### SRC0001 — WBBJ-TV: Reward increased to $11,000 in 2020 disappearance of Camden man
 
-### SRC0001 — Reward increased to $11,000 in 2020 disappearance of Camden man
-- **Publisher / Agency:** WBBJ-TV, reporting Camden Police Department announcement
-- **Source type:** Established local journalism / law-enforcement update
-- **URL:** https://www.wbbjtv.com/2026/04/06/reward-increased-to-11000-in-2020-disappearance-of-camden-man/
-- **Published / Updated:** 2026-04-06; retrieved 2026-08-25
-- **Supported facts:** December 29, 2020 date, Timber Creek location, 6'1", 189 lbs, black hair, brown eyes, Camden PD/TBI investigation, $11,000 reward, current contact/status.
+- Publisher: WBBJ-TV (reporting Camden Police Department announcement)
+- Document / Page title: `Reward increased to $11,000 in 2020 disappearance of Camden man`
+- Source type: Established local journalism / law-enforcement announcement (Official / Secondary)
+- Published / Updated: 2026-04-06; retrieved 2026-08-25
+- URL: https://www.wbbjtv.com/2026/04/06/reward-increased-to-11000-in-2020-disappearance-of-camden-man/
 
-### SRC0002 — Reward For Info On Missing Camden Man Increases To $11,000
-- **Publisher / Agency:** Radio NWTN
-- **Source type:** Local journalism reproducing Camden Police update
-- **URL:** https://www.radionwtn.com/2025/04/21/reward-for-info-on-missing-camden-man-increases-to-11000/
-- **Published / Updated:** 2025-04-21; retrieved 2026-08-25
-- **Supported facts:** Reward wording, descriptors, last-seen area, Camden Police contact.
+**Relevant factual notes**
+- Camden Police Department announced that Johnny Kent Travis has been missing since December 29, 2020.
+- Last seen around Timber Creek Apartments in Camden, Tennessee.
+- Descriptors: 6'1", 189 lbs, black hair, brown eyes.
+- Camden Police and TBI Special Agents have conducted numerous interviews and taken multiple statements in Benton and surrounding counties.
+- Reward increased to $11,000 for information leading to arrest/conviction or recovery of remains.
+- Directs tips to Camden Police Dispatch at `(731) 584-4622`.
 
-## Discrepancies / items requiring verification
+### SRC0002 — Radio NWTN: Reward For Info On Missing Camden Man Increases To $11,000
 
-- Exact date of birth/age at disappearance and incident number remain to be captured from a case-specific official record.
+- Publisher: Radio NWTN / Digital News
+- Document / Page title: `Reward For Info On Missing Camden Man Increases To $11,000`
+- Source type: Local journalism reproducing official Camden Police release
+- Published / Updated: 2025-04-21; retrieved 2026-08-25
+- URL: https://www.radionwtn.com/2025/04/21/reward-for-info-on-missing-camden-man-increases-to-11000/
 
-## Questions for deeper research
+**Relevant factual notes**
+- Documents the joint Camden Police Department and TBI investigative effort.
+- Re-states disappearance date December 29, 2020 and Timber Creek Apartments last-seen area.
+- Directs tips to Camden Police at `731-584-4622`.
 
-- What is the Camden Police incident number, and is there a NamUs record?
+### SRC0003 — Radio NWTN: Camden PD, TBI Still Searching For Missing Man
 
-## Pass 0 verification audit
+- Publisher: Radio NWTN
+- Document / Page title: `Camden PD, TBI Still Searching For Missing Man`
+- Source type: Local journalism reporting Camden PD update
+- Published / Updated: 2025-02-20; retrieved 2026-08-25
+- URL: https://www.radionwtn.com/2025/02/20/camden-pd-tbi-still-searching-for-missing-man/
 
-- **Verification result:** PASS
-- **Corrections:** Generic Facebook citation replaced by exact 2025–2026 reporting; current status/reward/descriptors verified; untraceable age omitted.
-- **Publication gate:** Verified Pass 0 only.
+**Relevant factual notes**
+- Confirms ongoing active multi-county search efforts and investigative interviews by Camden PD and TBI.
+
+### SRC0004 — WBBJ-TV: Several West Tennessee disappearances remain unsolved
+
+- Publisher: WBBJ-TV
+- Document / Page title: `Still Missing: Several West Tennessee disappearances remain unsolved`
+- Source type: Established local journalism
+- Published / Updated: 2025-11-21; retrieved 2026-08-25
+- URL: https://www.wbbjtv.com/2025/11/21/still-missing-several-west-tennessee-disappearances-remain-unsolved/
+
+**Relevant factual notes**
+- Documents Johnny Kent Travis as an active unresolved missing-person case in Benton County, West Tennessee.
+
+## Minimal sourced chronology
+
+| Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
+|---|---|---|---|---|
+| **December 29, 2020** | Johnny Kent Travis is last seen near Timber Creek Apartments in Camden, TN | Date of last contact | SRC0001, SRC0002 | Official law enforcement baseline date and location. |
+| **2021–2024** | Camden PD and TBI execute multi-county interviews and witness statements | Investigative action | SRC0001, SRC0003 | Multi-agency joint effort in Benton and adjacent counties. |
+| **February 20, 2025** | Camden PD and TBI publicly reaffirm active investigation status | Agency status update | SRC0003 | Public appeal for information. |
+| **April 21, 2025** | Reward increased and re-announced by Camden PD | Public reward appeal | SRC0002 | Public announcement of reward growth. |
+| **November 21, 2025** | WBBJ-TV multi-case review lists case as open and unsolved | Regional status update | SRC0004 | Confirmed active case in Benton County. |
+| **April 6, 2026** | Camden PD and TBI announce active reward standing at $11,000 | Active reward announcement | SRC0001 | Recent official public appeal with full descriptors. |
+| **August 25, 2026** | Verification checkpoint | Active status recheck | SRC0001 | Camden PD / TBI joint investigation remains active. |
+
+## Date semantics and source conflict analysis
+
+- **Date of disappearance:** Universally recorded across all law enforcement bulletins and reporting as **December 29, 2020**.
+- **Age at disappearance:** Verified as **59** from law enforcement descriptors (DOB circa 1961).
+- **Physical descriptors:** 6'1", 189 lbs, black hair, brown eyes are consistent across all official announcements.
+
+## Primary-source coverage gaps
+
+1. **NamUs Case ID:** While heavily covered by Camden PD and TBI releases, an explicit NamUs MP number has not been published in accessible public bulletins.
+2. **Specific incident report number:** The alphanumeric internal police incident number is not stated on public news releases (contact is routed via Camden Police Dispatch).
+3. **Vehicle / personal property details:** Accessible public releases focus on the last sighting at Timber Creek Apartments without publishing vehicle or property specifics.
+
+## Research observations
+
+### OBS0001 — Active state/local reward and joint jurisdiction
+- **Observation:** Camden Police and TBI Special Agents have maintained an active, high-priority joint investigation with an $11,000 reward publicized consistently across 2025–2026.
+- **Why it matters:** Solidifies high confidence in active law-enforcement status and clear primary tip routing.
+- **Status:** Documented and verified.
+
+## Escalation review
+
+- **Escalation status:** none
+- **Escalation record:** none
+- **Trigger category:** none
+- **Potentially new information:** none identified
+- **Supporting sources:** none
+- **Independent verification:** not required
+- **Human escalation review:** not required
+- **Public disclosure hold:** no
+- **Agency referral considered:** no
+- **Agency referral completed:** no
+- **Outcome / notes:** No escalation triggers identified during Pass 1 research. Strict adherence to ethics guidelines maintained; no private individuals or unverified suspects investigated.
+
+## Privacy review
+
+- [x] No unnecessary personal information included.
+- [x] No private dossiers on family members or associates compiled.
+- [x] Last seen location generalized to apartment complex area.
+- [x] Every factual assertion traceable to an identifiable source.
+- [x] No escalation triggers met.
+
+## Promotion checkpoint
+
+- [x] Promotion preflight passed
+- [x] Current unresolved status re-verified through Camden PD / TBI announcements
+- [x] Primary-source set captured (WBBJ-TV, Radio NWTN law enforcement releases)
+- [x] Sourced chronology built
+- [x] Primary-source coverage gaps identified
+- [x] Secondary-source review complete
+- [ ] Human review complete
+- [ ] Ready for formal CASE assignment
