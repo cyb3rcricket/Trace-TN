@@ -8,12 +8,12 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 
 ## Summary
 
-- Strong: **7**
+- Strong: **6**
 - Good: **42**
 - Verify first: **32**
-- Low priority / gated: **41**
+- Low priority / gated: **42**
 
-## Strong — 7
+## Strong — 6
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -23,7 +23,6 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0008 | Chloie Leverett | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0007 | Eva Alejandra Lopez | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0009 | Gage Daniel | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
-| CAND0081 | William Boyd Harrell | 11 | verified_unresolved | — | Multiple credible sources and a usable chronology make the case researchable, but current status or primary-source completeness still needs a light verification check. |
 
 ## Good — 42
 
@@ -109,7 +108,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0098 | Jimmy Bingham | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0096 | Shelia Bradford | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
-## Low priority / gated — 41
+## Low priority / gated — 42
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -151,6 +150,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0001 | Tah Yah Yona Chavez | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0011 | Thomas Flippin | 0 | resolved_or_located | — | Resolved: Subject located safe on 2026-08-20 per Clarksville Police Department; Silver Alert cancelled. |
 | CAND0048 | Tony Metcalf | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
+| CAND0081 | William Boyd Harrell | 0 | resolved_or_located | — | Resolved: Skeletal remains discovered on 2026-08-10 in Sharps Chapel identified via DNA as William Boyd Harrell. |
 | CAND0038 | Yoselin Mancia | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0036 | Zakiyah Horsley | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0010 | Zaylee Grace Fryer | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
