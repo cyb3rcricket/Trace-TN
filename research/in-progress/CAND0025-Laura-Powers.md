@@ -2,64 +2,60 @@
 
 - Candidate ID: `CAND0025`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
-- **Full name:** Laura Beth Powers
-- **Missing date:** 2023-02-24 (last seen February 23–24, 2023; reported March 3, 2023)
-- **Missing location:** Woodbury, Cannon County, Tennessee (West Adams Street)
+- **Full name:** Laura Powers
+- **Missing date:** TBI active-alert registry lists February 24, 2023; TBI's July 2023 newsroom release says she was last seen February 23 and reported missing March 3
+- **Missing from:** Woodbury, Tennessee
 - **Age at disappearance:** 58
-- **Current age:** 61 (as of 2026)
-- **Sex / Gender:** Female
-- **Race / Ethnicity:** White
-- **Height:** 5'2"
-- **Weight:** 140 lbs
-- **Hair color:** Brown
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Medical condition (qualifying criteria for initial Silver Alert)
-- **Clothing / personal effects:** Unknown / not specified in official alert
-- **Known vehicle:** None reported
-- **Investigating agency:** Woodbury Police Department / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Silver Alert; TBI Homicide Investigation
-- **Current documented law-enforcement status:** Active missing person / criminal investigation; an individual was indicted and charged with criminal homicide in July 2023, but Powers has not been located
-- **Official tip contact:** Woodbury Police Department at (615) 563-5940 or TBI at 1-800-TBI-FIND (1-800-824-3463)
+- **Height:** 5'4"
+- **Weight:** 119 lbs
+- **Hair:** Brown and gray
+- **Eyes:** Hazel
+- **Investigating agencies:** Woodbury Police Department / Tennessee Bureau of Investigation
+- **Current missing-person status:** Powers has not been located; TBI continues to list her on the active missing-adult alert page
+- **Criminal-case status:** TBI announced in July 2023 that David Allen McCormick was arrested and charged with criminal homicide in connection with the investigation
+- **Tip contact:** TBI 1-800-TBI-FIND
 
-## Factual circumstances summary
+## Verified circumstances
 
-Laura Beth Powers, age 58, was last seen between February 23 and February 24, 2023, at her residence on West Adams Street in Woodbury, Cannon County, Tennessee. She was formally reported missing to the Woodbury Police Department on March 3, 2023, prompting a Silver Alert issued by the TBI on March 5, 2023.
+Laura Powers was reported missing to Woodbury Police on March 3, 2023 after being last seen in late February. TBI issued a Silver Alert, and a subsequent TBI newsroom release says the investigation developed into a homicide case. McCormick was arrested July 1, 2023 and charged with criminal homicide. Powers herself had not been located as of the current TBI registry reviewed on August 25, 2026.
 
-As investigators developed information, the inquiry was reclassified from an endangered missing adult search to a criminal homicide investigation. In July 2023, a neighbor, David Allen McCormick, was placed on the TBI Top 10 Most Wanted list and arrested on an indictment charging one count of criminal homicide.
-
-Despite the arrest and prosecution, law enforcement has not located Laura Powers or recovered her remains. In accordance with Trace-TN protocol, civil/prosecutorial status and physical missing-person recovery remain distinct; Powers remains an active unrecovered missing-person record.
+Trace-TN keeps the criminal charge and the physical missing-person status separate: a homicide charge does not itself establish recovery of the missing person.
 
 ## Source log
 
-### SRC0001 — Active Missing Adult Alerts & TBI Newsroom Release
+### SRC0001 — TBI Active Missing Adult Alerts: Laura Powers
 - **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Media Release
-- **URL:** https://tbinewsroom.com
-- **Published / Updated:** 2023-07-02
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing date (February 2023), location (West Adams Street, Woodbury, TN), Silver Alert issuance, Top 10 listing and arrest of homicide suspect.
+- **Source type:** Official state alert registry
+- **URL:** https://www.tn.gov/tbi/tennessees-missing-children/active-missing-adult-alerts.html
+- **Published / Updated:** Current registry; retrieved 2026-08-25
+- **Supported facts:** Active listing, February 24 registry date, age, Woodbury, 5'4", 119 lbs, brown/gray hair, hazel eyes.
 
-### SRC0002 — Cannon Courier Local News Coverage
-- **Publisher / Agency:** The Cannon Courier
-- **Source type:** Local Journalism
-- **URL:** https://www.cannoncourier.com
-- **Published / Updated:** 2023-07-06
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Formal missing-person report filed March 3, 2023; criminal homicide indictment; ongoing search for remains.
+### SRC0002 — Neighbor Charged with Homicide of Cannon County Silver Alert Subject
+- **Publisher / Agency:** Tennessee Bureau of Investigation Newsroom
+- **Source type:** Official law-enforcement media release
+- **URL:** https://tbinewsroom.com/2023/07/02/neighbor-charged-with-homicide-of-cannon-county-silver-alert-subject/
+- **Published / Updated:** 2023-07-02; retrieved 2026-08-25
+- **Supported facts:** Last seen February 23; reported missing March 3; homicide-investigation development; McCormick arrest/charge.
 
 ## Discrepancies / items requiring verification
 
-- **Exact Disappearance Date:** February 23 vs. February 24, 2023 in initial reports; formal police report date is March 3, 2023.
+- February 23 last-seen wording in the newsroom release vs. February 24 date displayed on the current TBI registry.
 
 ## Questions for deeper research
 
-- What is the Woodbury Police Department and TBI case tracking file number?
-- Has a NamUs missing-person entry been filed for Laura Powers?
-- What official trial court docket entries exist in Cannon County Circuit Court regarding the criminal proceedings?
+- What is the Woodbury/TBI case number?
+- Is there a current NamUs record?
+- What is the current publicly documented status of the criminal case?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Replaced incorrect 5'2" / 140 lb / brown-eye draft descriptors with current TBI 5'4" / 119 lb / hazel; corrected source capture; preserved date distinction and law-enforcement-status separation.
+- **Publication gate:** Verified Pass 0 only; criminal allegations/charges must remain attributed in later work.

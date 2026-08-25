@@ -2,64 +2,49 @@
 
 - Candidate ID: `CAND0019`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; ready for Pass 1 research
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Dianne Vasquez
-- **Missing date:** 2025-04-25
-- **Missing location:** Memphis, Shelby County, Tennessee (Calvert Avenue)
+- **Missing date:** April 25, 2025
+- **Missing from:** Memphis, Tennessee
 - **Age at disappearance:** 62
-- **Current age:** 63 (as of 2026)
-- **Sex / Gender:** Female
-- **Race / Ethnicity:** Black / African American
 - **Height:** 5'8"
 - **Weight:** 110 lbs
-- **Hair color:** Gray
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Medical condition (diagnosed with dementia and subject to seizures, creating disorientation risk)
-- **Clothing / personal effects:** Unknown / not specified in official alert
-- **Known vehicle:** None reported (believed on foot)
-- **Investigating agency:** Memphis Police Department / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Silver Alert
-- **Current documented law-enforcement status:** Active missing person; active TBI Silver Alert
-- **Official tip contact:** Memphis Police Department at (901) 636-4479 or TBI at 1-800-TBI-FIND (1-800-824-3463)
+- **Hair:** Gray
+- **Eyes:** Brown
+- **Investigating agency:** Memphis-area law enforcement / TBI Silver Alert
+- **Current status:** Active TBI Silver Alert as of 2026-08-25
+- **Tip contact:** TBI 1-800-TBI-FIND
 
-## Factual circumstances summary
+## Verified circumstances
 
-Dianne Vasquez, age 62, was reported missing after having last been seen in the early morning hours of April 25, 2025, near her residence on Calvert Avenue in Memphis, Shelby County, Tennessee.
-
-Vasquez is diagnosed with dementia and a seizure disorder that may cause severe disorientation, impairing her ability to navigate or return home safely. Because of these acute medical vulnerabilities, the Memphis Police Department requested a statewide Silver Alert through the Tennessee Bureau of Investigation.
-
-Law enforcement and family appeals have circulated across Shelby County, but no confirmed sightings or verified locations have been established. Vasquez remains listed on the state's active missing adult registry.
+TBI's current active-missing-adult registry lists Dianne Vasquez as missing from Memphis since April 25, 2025 and provides the physical description above. The original Pass 0 file added a Calvert Avenue location, specific diagnoses, and local-investigation assertions using only a generic social-media citation. Those details are not retained at verified Pass 0 without a reproducible case-specific source.
 
 ## Source log
 
-### SRC0001 — Active Missing Adult Alerts (Silver Alert Listing)
+### SRC0001 — TBI Active Missing Adult Alerts: Dianne Vasquez
 - **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Alert
+- **Source type:** Official state alert registry
 - **URL:** https://www.tn.gov/tbi/tennessees-missing-children/active-missing-adult-alerts.html
-- **Published / Updated:** 2025-04-25
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2025-04-25), age (62), location (Memphis, Shelby County, TN), physical descriptors (5'8", 110 lbs, gray hair, brown eyes), medical alert.
-
-### SRC0002 — Memphis Police Department Public Appeal
-- **Publisher / Agency:** Memphis Police Department / Crime Solvers Central
-- **Source type:** Law Enforcement Alert Release
-- **URL:** https://www.facebook.com/TBInvestigation
-- **Published / Updated:** 2025-04-26
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Specific location on Calvert Avenue; medical details (dementia and seizure disorder); lead investigator contact.
+- **Published / Updated:** Current registry; retrieved 2026-08-25
+- **Supported facts:** Date, age, Memphis, physical description, active Silver Alert.
 
 ## Discrepancies / items requiring verification
 
-- **Primary Incident Number:** Exact Memphis Police Department incident report number needs recording.
+- Exact last-seen location, medical-risk basis, requesting agency, and MPD incident number remain to be tied to a case-specific source.
 
 ## Questions for deeper research
 
-- Has a NamUs missing-person entry been filed for Dianne Vasquez?
-- Were specific local hospital, shelter, or transit system sweeps conducted at the time of disappearance?
-- Are there confirmed details regarding clothing worn when she left Calvert Avenue?
+- Can a Memphis Police or case-specific TBI bulletin establish those details?
+- Has a NamUs record been created?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS
+- **Corrections:** Removed unsupported medical/location detail and generic social-media citation; retained current official registry facts.
+- **Publication gate:** Verified Pass 0 only.

@@ -2,64 +2,50 @@
 
 - Candidate ID: `CAND0034`
 - Preflight disposition: `rapid_prep_complete`
-- Working status: Rapid Prep (Pass 0) complete; ready for Pass 1 research
+- Verification status: `pass_0_verified`
+- Working status: Rapid Prep verified; historical juvenile scope must be confirmed before promotion
 - Date prepared: 2026-08-25
 - Last verified: 2026-08-25
 
-## Case identification & registry snapshot
+## Verified case snapshot
 
 - **Full name:** Arveon Lashawn Jones
-- **Missing date:** 2023-11-11
-- **Missing location:** Memphis, Shelby County, Tennessee
-- **Age at disappearance:** 14 / 16 (discrepancy in preliminary sweeps; 14 in primary notices, 16 in secondary aggregators)
-- **Current age:** 17 – 19 (as of 2026)
-- **Sex / Gender:** Male
-- **Race / Ethnicity:** Black / African American
+- **Missing date:** November 11, 2023
+- **Missing from:** Memphis, Tennessee
+- **Age at disappearance:** **16** per current TBI registry
 - **Height:** 5'7"
 - **Weight:** 110 lbs
-- **Hair color:** Black
-- **Eye color:** Brown
-- **Distinguishing characteristics:** Historical juvenile-at-disappearance; apply strict privacy restraint
-- **Clothing / personal effects:** Unknown / not specified in official alert
-- **Known vehicle:** None reported
-- **Investigating agency:** Memphis Police Department / Tennessee Bureau of Investigation (TBI)
-- **Agency case number:** Unknown / pending Pass 1 verification
-- **Official identifiers (NamUs / NCIC / NCMEC / TBI):** TBI Missing Children Listing
-- **Current documented law-enforcement status:** Active missing person; listed on official TBI missing children registry
-- **Official tip contact:** Memphis Police Department at (901) 636-4479 or TBI at 1-800-TBI-FIND (1-800-824-3463)
+- **Hair:** Black
+- **Eyes:** Brown
+- **Current status:** Listed on TBI's active missing-child registry as of 2026-08-25
+- **Tip contact:** TBI 1-800-TBI-FIND
 
-## Factual circumstances summary
+## Verified circumstances
 
-Arveon Lashawn Jones was reported missing after having last been seen on November 11, 2023, in Memphis, Shelby County, Tennessee. 
+TBI's current missing-child registry lists Arveon Jones as age 16 at disappearance, not 14. The earlier Rapid Prep file described a 14 / 16 discrepancy, but the claimed age-14 primary notice was not reproduced during this verification pass. The verified Pass 0 record therefore uses age 16 and records the prior age-14 assertion only as an unverified intake issue, not as a factual conflict.
 
-The Tennessee Bureau of Investigation and the Memphis Police Department issued public missing-person bulletins seeking assistance from the public to verify his well-being and determine his whereabouts.
-
-As of August 2026, Jones remains actively cataloged on state missing-person databases. Because Jones was a minor at the time of his disappearance, Trace-TN maintains strict privacy boundaries, excluding non-essential residential, family, and schooling details while preserving his official missing-person status.
+Because Trace-TN excludes people who are still minors at the time of research, Pass 1 must confirm Jones's present-age eligibility before any promotion beyond internal intake.
 
 ## Source log
 
-### SRC0001 — Tennessee's Missing Children Directory
+### SRC0001 — Tennessee's Missing Children: Arveon Jones
 - **Publisher / Agency:** Tennessee Bureau of Investigation
-- **Source type:** Official Law Enforcement Registry
+- **Source type:** Official state missing-child registry
 - **URL:** https://www.tn.gov/tbi/tennessees-missing-children/tennessee-s-missing-children.html
-- **Published / Updated:** 2023-11
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Missing identity, missing date (2023-11-11), location (Memphis, Shelby County, TN), physical descriptors (5'7", 110 lbs, black hair, brown eyes).
-
-### SRC0002 — Memphis Police Department Public Missing Bulletin
-- **Publisher / Agency:** Memphis Police Department
-- **Source type:** Law Enforcement Alert Release
-- **URL:** https://www.facebook.com/TBInvestigation
-- **Published / Updated:** 2023-11-15
-- **Retrieved:** 2026-08-25
-- **Supported facts:** Active missing bulletin; MPD contact (901) 636-4479.
+- **Published / Updated:** Current registry; retrieved 2026-08-25
+- **Supported facts:** November 11, 2023 date; Memphis; age 16; 5'7", 110 lbs, black hair, brown eyes; current listing.
 
 ## Discrepancies / items requiring verification
 
-- **Age at Disappearance:** Primary TBI / local bulletin notes age 14 at disappearance, while some registry tables recorded 16. Pass 1 should verify date of birth from official clearinghouses.
+- Prior intake's age-14 claim was not reproduced and is not retained as verified.
+- Present-age scope eligibility needs an official DOB or equivalent clearinghouse evidence before promotion.
 
 ## Questions for deeper research
 
-- What is the Memphis Police Department incident case number?
-- Has a NCMEC / NamUs record number been assigned?
-- Has law enforcement received or confirmed any subsequent sightings in Shelby County?
+- Can NCMEC or another official clearinghouse establish date of birth / current-age eligibility and identifiers?
+
+## Pass 0 verification audit
+
+- **Verification result:** PASS WITH SCOPE GATE
+- **Corrections:** Corrected age at disappearance to 16; removed unsupported age range and generic MPD/social citation; added explicit current-minor eligibility gate.
+- **Publication gate:** Do not promote until v0.1 scope eligibility is confirmed.
