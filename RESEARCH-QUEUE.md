@@ -9,9 +9,9 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 ## Summary
 
 - Strong: **7**
-- Good: **44**
+- Good: **43**
 - Verify first: **32**
-- Low priority / gated: **39**
+- Low priority / gated: **40**
 
 ## Strong — 7
 
@@ -25,7 +25,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0009 | Gage Daniel | 11 | verified_unresolved | — | Strong unresolved-status support and multiple credible sources provide good verification potential, though the currently identified chronology is only partial. |
 | CAND0081 | William Boyd Harrell | 11 | verified_unresolved | — | Multiple credible sources and a usable chronology make the case researchable, but current status or primary-source completeness still needs a light verification check. |
 
-## Good — 44
+## Good — 43
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -60,7 +60,6 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0062 | Lee Woodard | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0014 | Lewis Blevins | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0051 | Maniol Baldimar Pena Castro | 9 | verified_unresolved | — | A current TBI listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
-| CAND0057 | Marcus T. Rutledge | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0053 | Mayme Johnson | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0059 | Pamela Mitchell | 9 | verified_unresolved | — | A current MNPD listing strongly supports unresolved status and Tennessee fit, but the registry identifies little chronology or source depth beyond the official record. |
 | CAND0084 | Rachel “Railyn” Conger | 9 | needs_status_check | — | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
@@ -111,7 +110,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0098 | Jimmy Bingham | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0096 | Shelia Bradford | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
-## Low priority / gated — 39
+## Low priority / gated — 40
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
@@ -141,6 +140,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0029 | Juan Flores Campos | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0005 | Kennedy Hoyle | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
 | CAND0004 | Layla Santanello | 0 | verified_unresolved | CASE0001 | Already represented by CASE0001; excluded as a new Trace-TN research target. |
+| CAND0057 | Marcus T. Rutledge | 0 | resolved_or_located | — | Resolved: Skeletal remains identified in January 2025 as Marcus Rutledge; MNPD investigating as homicide. |
 | CAND0106 | Mark “Shoestring” Nichols | 0 | resolved_or_located | — | Registry contains located/resolved evidence, so a new active missing-person research pass is not currently appropriate. |
 | CAND0105 | Mercedes Powers | 0 | resolved_or_located | — | Registry contains located/resolved evidence, so a new active missing-person research pass is not currently appropriate. |
 | CAND0028 | Mia Irving | 0 | eligibility_unclear | — | Registry supports an active missing-person record, but the candidate is outside Trace-TN v0.1 while still a minor. |
