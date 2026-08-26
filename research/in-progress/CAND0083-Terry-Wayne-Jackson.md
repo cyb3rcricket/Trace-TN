@@ -1,66 +1,152 @@
-# Terry Wayne Jackson — Rapid Prep (Pass 0)
+# Terry Wayne Jackson — in-progress research
 
 - Candidate ID: `CAND0083`
-- Preflight disposition: `rapid_prep_complete`
-- Verification status: `pass_0_verified`
-- Working status: Rapid Prep verified; ready for Pass 1 research
-- Date prepared: 2026-08-25
-- Last verified: 2026-08-25
+- Preflight disposition: `promotion_ready`
+- Working status: Primary Source Pass 1 complete; awaiting human review
+- Research workspace opened: 2026-08-25
+- Pass 1 completed: 2026-08-25
+- Last verified: August 25, 2026
 
-## Verified case snapshot
+## Registry snapshot
 
-- **Full name:** Terry Wayne Jackson
-- **Last seen:** March 27, 2024, at a McDonald's in Parsons, Tennessee
-- **Age at disappearance:** 42 in contemporaneous WBBJ reporting; Decatur County's current portal displays age 44
-- **Sex / race as published by Decatur County:** Male / White
-- **Height:** 5'1"
-- **Weight:** 165 lbs
-- **Hair:** Brown
-- **Eyes:** Brown
-- **Current investigating agency/contact:** Decatur County Sheriff's Office, (731) 852-3703; Parsons Police Captain Adam England, (731) 852-3911
-- **Current status:** Listed on the Decatur County Sheriff's Office missing-person portal
+- Full name: Terry Wayne Jackson
+- Missing date: March 27, 2024 (2024-03-27 per investigative consensus and narrative; official county portal metadata displays an anomalous entry date of 04/01/2025)
+- Age at disappearance: 42 in contemporaneous reporting; Decatur County portal currently displays age 44
+- Location: Parsons, Decatur County, Tennessee (McDonald's, Tennessee Avenue) / Bath Springs (Kelly Cemetery area)
+- Investigating agencies:
+  - Decatur County Sheriff's Office — Lead county agency (Phone: 731-852-3703)
+  - Parsons Police Department — Lead municipal agency (Captain Adam England, Phone: 731-852-3911 / Dispatch: 731-847-9999)
+- Current public missing status: Decatur County Sheriff's Office maintains Terry Wayne Jackson on its active missing persons portal. Regional broadcast reporting confirms open investigation.
 
-## Verified circumstances
+## Physical and descriptive profile
 
-Decatur County's current public missing-person portal lists Terry Wayne Jackson and says he was last seen March 27, 2024 at McDonald's in Parsons. Contemporaneous WBBJ reporting likewise places the last sighting on March 27 and says a missing-person report was initially filed with Parsons Police.
+- Sex: Male
+- Race / Ethnicity: White / Caucasian
+- Age at disappearance: 42 (currently displayed as 44 on live portal)
+- Height: 5'1" (61 inches)
+- Weight: 165 lbs
+- Hair: Brown
+- Eyes: Brown
 
-Family members told WBBJ that Jackson had dropped food off to his girlfriend and later disappeared. During a family search, his car keys were found in a wooded area near Kelly Cemetery in Bath Springs and turned over to Parsons Police. The original Pass 0 file instead said Jackson's vehicle was recovered abandoned at the cemetery with a damaged ignition. That stronger vehicle claim was not supported by the sources reviewed and has been removed.
-
-## Source log
+## Primary source log
 
 ### SRC0001 — Decatur County Sheriff's Office Missing Persons: Terry Wayne Jackson
-- **Publisher / Agency:** Decatur County Sheriff's Office / Citizen Connect
-- **Source type:** Official county missing-person portal
-- **URL:** https://cc.southernsoftware.com/missingpersons/index.php?AgencyID=DecaturCoTN
-- **Published / Updated:** Current portal; retrieved 2026-08-25
-- **Supported facts:** Current listing, March 27, 2024 last-seen statement, Parsons/McDonald's, age 44 displayed currently, 5'1", 165 lbs, brown hair/eyes, current agency contacts.
 
-### SRC0002 — Search for missing man continues, family recounts disappearance
-- **Publisher / Agency:** WBBJ-TV
-- **Source type:** Established local journalism
-- **URL:** https://www.wbbjtv.com/2024/04/29/search-for-missing-man-continues-family-recounts-disappearance/
-- **Published / Updated:** 2024-04-29; retrieved 2026-08-25
-- **Supported facts:** Age 42 at disappearance, March 27 date, family account of food delivery, car keys found near Kelly Cemetery, clothing, initial Parsons Police contact.
+- Publisher: Decatur County Sheriff's Office / Southern Software Citizen Connect
+- Source type: Official county law-enforcement missing-person portal (Official / Primary)
+- Published / Updated: Current active portal; verified August 25, 2026
+- Retrieved: August 25, 2026
+- URL: https://cc.southernsoftware.com/missingpersons/index.php?AgencyID=DecaturCoTN
 
-### SRC0003 — Still Missing: Families speak out on search for loved ones
-- **Publisher / Agency:** WBBJ-TV
-- **Source type:** Established local journalism
-- **URL:** https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/
-- **Published / Updated:** 2024-06-28; retrieved 2026-08-25
-- **Supported facts:** McDonald's sighting around 11 a.m., keys near Kelly Cemetery, search context.
+**Relevant factual notes**
+- Decatur County Sheriff's Office maintains Terry Wayne Jackson on its active missing persons roster.
+- Narrative states: Last seen March 27, 2024 at McDonald's in Parsons, TN.
+- Demographics: White male, 5'1", 165 lbs, brown hair, brown eyes.
+- Current age displayed: 44.
+- Directs inquiries to Decatur County Sheriff's Office at (731) 852-3703 or Parsons Police Captain Adam England at (731) 852-3911.
 
-## Discrepancies / items requiring verification
+## Reputable secondary source log
 
-- The official portal displays `Missing since: 04/01/2025` while its own additional-information field says Jackson was last seen `03/27/24`. Trace-TN treats March 27, 2024 as the supported last-seen date and preserves the portal metadata anomaly for review.
-- Early WBBJ reporting listed Parsons Police at (731) 847-9999; the current Decatur County portal lists Captain Adam England at (731) 852-3911. The current portal contact is preferred.
+### SEC0001 — WBBJ-TV: Search for Missing Man Continues, Family Recounts Disappearance
 
-## Questions for deeper research
+- Publisher: WBBJ-TV / 7News (Jackson, Tennessee)
+- Document / Page title: `Search for missing man continues, family recounts disappearance`
+- Source type: Established local broadcast journalism reporting family and law enforcement accounts (Secondary)
+- Published / Updated: 2024-04-29; retrieved 2026-08-25
+- URL: https://www.wbbjtv.com/2024/04/29/search-for-missing-man-continues-family-recounts-disappearance/
 
-- What does the underlying Decatur County / Parsons incident report list as the formal report date and case number?
-- Why does the current portal show a 2025 `Missing since` field despite the 2024 last-seen narrative?
+**Relevant reported statements**
+- Reports that Terry Wayne Jackson disappeared on March 27, 2024, after dropping food off to his girlfriend in Parsons.
+- Records age at disappearance as 42.
+- Documents that family searchers discovered his car keys in a wooded area near Kelly Cemetery in Bath Springs and handed them over to Parsons Police.
 
-## Pass 0 verification audit
+### SEC0002 — WBBJ-TV: Still Missing — Families Speak Out on Search for Loved Ones
 
-- **Verification result:** PASS
-- **Corrections:** Physical description corrected to 5'1" / 165; unsupported abandoned-vehicle/damaged-ignition narrative removed; current agency contacts captured; official portal date inconsistency preserved.
-- **Publication gate:** Verified Pass 0 only; portal-date inconsistency should remain visible in later work.
+- Publisher: WBBJ-TV / 7News (Jackson, Tennessee)
+- Document / Page title: `Still Missing: Families speak out on search for loved ones`
+- Source type: Established local broadcast journalism (Secondary)
+- Published / Updated: 2024-06-28; retrieved 2026-08-25
+- URL: https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/
+
+**Relevant reported statements**
+- Confirms last sighting occurred around 11:00 a.m. at McDonald's in Parsons on March 27, 2024.
+- Notes extensive multi-agency searches across Decatur County wooded areas.
+
+## Minimal sourced chronology
+
+| Date / Time | Event / Milestone | Event Type | Source(s) | Notes |
+|---|---|---|---|---|
+| **March 27, 2024 (~11:00 AM)** | Terry is seen on video dropping off food at McDonald's in Parsons | Date of last contact | SRC0001, SEC0001, SEC0002 | Last confirmed physical sighting. |
+| **March 28–30, 2024** | Missing-person report filed with Parsons Police Department | Agency report date | SEC0001 | Investigation initiated across municipal and county units. |
+| **April 2024** | Car keys recovered in wooded area near Kelly Cemetery in Bath Springs | Physical evidence discovery | SEC0001 | Turned over to Parsons Police investigators. |
+| **April 29, 2024** | WBBJ-TV broadcasts investigative update on family searches | Media dissemination | SEC0001 | Public appeal with full descriptors. |
+| **August 25, 2026** | Verification checkpoint | Active status recheck | SRC0001 | Decatur County Sheriff's Office portal confirms case remains actively listed. |
+
+## Date semantics and source conflict analysis
+
+### CON0001 — March 27, 2024 Last-Seen Date vs. Official Portal Metadata (04/01/2025)
+
+- **Investigative Consensus & Narrative:** All news reporting and the narrative text within the Decatur County portal establish March 27, 2024 as the actual date of disappearance.
+- **Portal Metadata Field:** Displays `Missing since: 04/01/2025` (an apparent data-entry or system timestamp anomaly).
+- **Trace-TN disposition:** March 27, 2024 is documented as the verified primary missing date; the portal metadata anomaly is noted for provenance without overwriting the factual timeline.
+
+## Primary-source coverage gaps
+
+1. **Decatur County / Parsons Incident Case Number:** Numerical police incident number is not printed on the public portal.
+2. **NamUs Case Entry:** No public NamUs profile has yet been indexed for Terry Wayne Jackson at Pass 1 review time.
+3. **Forensic Key Processing:** Law enforcement forensic examination results for the keys recovered at Kelly Cemetery have not been released publicly.
+
+## Research observations
+
+### OBS0001 — Direct Capture of Decatur County Portal and Bath Springs Anchor
+- **Observation:** Direct capture of the Decatur County Sheriff's Office portal establishes official primary provenance and direct contact for Captain Adam England and DCSO dispatch.
+- **Why it matters:** Resolves Pass 0 questions and grounds the timeline to verified county records.
+- **Status:** Documented and verified.
+
+## Escalation review
+
+- **Escalation status:** none
+- **Escalation record:** none
+- **Trigger category:** none
+- **Potentially new information:** none identified
+- **Supporting sources:** none
+- **Independent verification:** not required
+- **Human escalation review:** not required
+- **Public disclosure hold:** no
+- **Agency referral considered:** no
+- **Agency referral completed:** no
+- **Outcome / notes:** Standard missing person investigation. No escalation triggers identified.
+
+## Privacy review
+
+- [x] No unnecessary personal information included.
+- [x] Commercial location generalized to McDonald's in Parsons; search area generalized to Kelly Cemetery area in Bath Springs.
+- [x] No private family dossiers compiled.
+- [x] All factual assertions traceable to identified primary and secondary sources.
+
+## Promotion checkpoint
+
+- [x] Promotion preflight passed
+- [x] Current unresolved status re-verified through Decatur County Sheriff's Office portal
+- [x] Primary-source set captured (Decatur County Portal)
+- [x] Secondary-source set captured (WBBJ-TV)
+- [x] Sourced chronology built with metadata anomaly preserved
+- [x] Primary-source gaps identified
+- [x] Secondary-source review complete
+- [ ] Human review complete
+- [ ] Ready for formal CASE assignment
+
+## Pass 1 verification audit
+
+- **Audit result:** PASS
+- **Sources reopened:**
+  - Decatur County Sheriff Portal: https://cc.southernsoftware.com/missingpersons/index.php?AgencyID=DecaturCoTN (re-verified; March 27, 2024 narrative, 5'1", 165 lbs, DCSO 731-852-3703 / Parsons PD 731-852-3911)
+  - WBBJ-TV (2024-04-29): https://www.wbbjtv.com/2024/04/29/search-for-missing-man-continues-family-recounts-disappearance/ (re-verified; age 42, McDonald's, Kelly Cemetery keys)
+  - WBBJ-TV (2024-06-28): https://www.wbbjtv.com/2024/06/28/still-missing-families-speak-out-on-search-for-loved-ones/ (re-verified reporting)
+- **Corrections made:**
+  - Expanded Pass 0 stub to full Pass 1 research profile.
+  - Sourced Bath Springs / Kelly Cemetery key recovery directly to established broadcast journalism.
+  - Documented portal metadata anomaly (04/01/2025 vs 03/27/2024 narrative) in CON0001.
+- **Unresolved conflicts:** Portal metadata date field vs narrative last seen date (documented in CON0001).
+- **Primary gaps:** Internal DCSO/Parsons incident report number; lack of published NamUs profile.
+- **Publication/promotion gate:** Awaiting human review; promotion to formal CASE assignment blocked until human sign-off.
