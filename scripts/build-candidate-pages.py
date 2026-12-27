@@ -17,7 +17,7 @@ Trace-TN CASE file. Public cards do not expose internal scores or tiers.
 from __future__ import annotations
 
 import csv
-import json
+import html
 from datetime import datetime
 from pathlib import Path
 
@@ -68,17 +68,32 @@ def public_rows(rows):
 
 def build_public_html(rows):
     selected = public_rows(rows)
-    public_data = [
-        {
-            "name": (row.get("name") or "").strip(),
-            "location": format_location(row),
-            "date": format_date(row.get("missing_date", "")),
-            "listing": (row.get("publication_disposition") or "").strip() == "listing_only",
-        }
-        for row in selected
-    ]
-    queue_json = json.dumps(public_data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     count = len(selected)
+    card_blocks = []
+    for row in selected:
+        name = html.escape((row.get("name") or "").strip())
+        location = html.escape(format_location(row))
+        date_str = html.escape(format_date(row.get("missing_date", "")))
+        is_listing = (row.get("publication_disposition") or "").strip() == "listing_only"
+        pill_cls = "status-listing" if is_listing else "status-queued"
+        pill_label = "Official listing" if is_listing else "Research queued"
+        note_text = (
+            "Published from the official listing only. More information is added as it is verified."
+            if is_listing
+            else "Full source-by-source review is pending. More information is coming soon."
+        )
+        card_blocks.append(
+            f"""        <div class="col-md-6 col-xl-4">
+          <article class="queue-card">
+            <div><span class="status-pill {pill_cls}">{pill_label}</span></div>
+            <h2>{name}</h2>
+            <p class="text-secondary">{location}<br>Missing/date noted: {date_str}</p>
+            <p class="queue-restraint-note">{note_text}</p>
+          </article>
+        </div>"""
+        )
+
+    cards_html = "\n\n".join(card_blocks)
 
     return f"""<!doctype html>
 <html lang="en">
@@ -87,75 +102,68 @@ def build_public_html(rows):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace-TN research queue: Tennessee missing-person cases identified for future source-by-source evidence review.">
   <title>Research Queue — Trace-TN</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-<nav class="navbar navbar-expand-lg bg-white border-bottom">
-  <div class="container py-2">
-    <a class="navbar-brand" href="index.html">Trace-TN</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto">
-      <li class="nav-item"><a class="nav-link" href="index.html#cases">Reviewed cases</a></li>
-      <li class="nav-item"><a class="nav-link active" aria-current="page" href="research-queue.html">Research queue</a></li>
-      <li class="nav-item"><a class="nav-link" href="methodology.html">Methodology &amp; ethics</a></li>
-    </ul></div>
+<body class="page-queue" id="top">
+<a class="skip-link" href="#queueCards">Skip to official-listing queue</a>
+
+<div class="lc-wrapper">
+  <div class="lc-top-cap" aria-hidden="true"></div>
+
+  <header class="lc-header">
+    <a class="lc-logo" href="index.html">
+      <span class="lc-logo-strong">Trace</span><span class="lc-logo-light">TN</span>
+    </a>
+    <div class="lc-header-meta">
+      <div>official-listing queue: <strong>{count} cases queued</strong></div>
+      <div>scope rule: <strong>registry-level information only</strong></div>
+    </div>
+  </header>
+
+  <div class="lc-sheet">
+    <nav class="navbar" aria-label="Primary">
+      <ul class="navbar-nav">
+        <li><a class="nav-link" href="index.html">Reviewed Cases</a></li>
+        <li><a class="nav-link active" aria-current="page" href="research-queue.html">Research Queue</a></li>
+        <li><a class="nav-link" href="methodology.html">Methodology &amp; Ethics</a></li>
+      </ul>
+      <span class="lc-nav-badge">{count} OFFICIAL LISTINGS</span>
+    </nav>
+
+    <header class="queue-header">
+      <div class="site-kicker">Preliminary Public Index &nbsp;/&nbsp; Official-Listing Depth Only</div>
+      <h1>Research queue</h1>
+      <p class="lead mb-2">These {count} Tennessee missing-person cases have been identified through preliminary source triage as potentially suitable for a future Trace-TN evidence pass.</p>
+      <p class="small text-secondary mb-0">A listing here is <strong>not</strong> a completed case investigation, endorsement of every intake claim, or ranking of the importance of one missing person over another. Full source-by-source review is still pending.</p>
+    </header>
+
+    <div class="public-gap p-4 mt-3">
+      <strong>Why these placeholders are limited:</strong> Trace-TN does not turn discovery notes into established facts, and current minors do not receive full narrative dossiers under Trace-TN v0.1 scope rules. Each card below reproduces only name, jurisdiction, and missing date from an active official listing.
+    </div>
+
+    <main>
+      <div class="row queue-grid" id="queueCards">
+{cards_html}
+      </div>
+    </main>
   </div>
-</nav>
 
-<header class="hero py-5"><div class="container py-4">
-  <div class="site-kicker mb-3">Preliminary public index</div>
-  <h1 class="display-5 fw-bold mb-3">Research queue</h1>
-  <p class="lead lead-narrow text-secondary mb-3">These {count} Tennessee missing-person cases have been identified through preliminary source triage as potentially suitable for a future Trace-TN evidence pass.</p>
-  <p class="lead-narrow mb-0">A listing here is <strong>not</strong> a completed case investigation, endorsement of every intake claim, or ranking of the importance of one missing person over another. Full source-by-source review is still pending.</p>
-</div></header>
+  <footer class="lc-footer-bar">
+    <span>Trace-TN &nbsp;/&nbsp; Preliminary Official-Listing Queue ({count} Entries)</span>
+    <span class="lc-footer-logo"><strong>Trace</strong><span>TN</span></span>
+  </footer>
+</div>
 
-<main><section class="py-5"><div class="container">
-  <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
-    <div><div class="site-kicker mb-2">Coming research</div><h2 class="h1 mb-1">{count} cases queued</h2>
-    <p class="text-secondary mb-0">Public placeholders use only basic registry-level information. Internal triage scores and tiers remain in GitHub.</p></div>
-    <a class="btn btn-outline-secondary" href="index.html#cases">View reviewed cases</a>
+<div class="lc-colophon">
+  <div>
+    <a href="index.html">Reviewed Cases</a> ·
+    <a href="methodology.html">Methodology &amp; Ethics</a> ·
+    <a href="#top">Scroll to Top</a>
   </div>
-  <div class="public-gap rounded-3 p-4 mb-4"><strong>Why these placeholders are limited:</strong> Trace-TN does not turn discovery notes into established facts. Each case will receive a separate evidence review before a full public case record is published.</div>
-  <div class="row g-4" id="queueCards"></div>
-  <noscript><p class="alert alert-secondary mt-4">JavaScript is required to render the preliminary queue cards on this page.</p></noscript>
-</div></section></main>
-
-<footer class="py-4 mt-5"><div class="container small d-flex flex-column flex-md-row justify-content-between gap-2">
-  <span>Trace-TN · Evidence-first public research</span><div class="d-flex gap-3"><a href="index.html">Home</a><a href="methodology.html">Methodology &amp; ethics</a></div>
-</div></footer>
-
-<script>
-const queueCases={queue_json};
-const cards=document.getElementById("queueCards");
-for(const item of queueCases){{
-  const col=document.createElement("div");
-  col.className="col-md-6 col-xl-4";
-  const article=document.createElement("article");
-  article.className="card case-card shadow-sm";
-  const body=document.createElement("div");
-  body.className="card-body p-4";
-  const pill=document.createElement("span");
-  pill.className="status-pill status-queued mb-3";
-  pill.textContent=item.listing?"Official listing":"Research queued";
-  if(item.listing){{pill.classList.remove("status-queued");pill.classList.add("status-listing");}}
-  const title=document.createElement("h2");
-  title.className="h4";
-  title.textContent=item.name;
-  const meta=document.createElement("p");
-  meta.className="text-secondary";
-  meta.append(document.createTextNode(item.location),document.createElement("br"),document.createTextNode("Missing/date noted: "+item.date));
-  const note=document.createElement("p");
-  note.className="mb-0";
-  note.textContent=item.listing?"Published from the official listing only. More information is added as it is verified.":"Full source-by-source review is pending. More information is coming soon.";
-  body.append(pill,title,meta,note);
-  article.append(body);
-  col.append(article);
-  cards.append(col);
-}}
-</script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-</body></html>
+  <div>Open Evidence Archive · Public-Interest Research</div>
+</div>
+</body>
+</html>
 """
 
 

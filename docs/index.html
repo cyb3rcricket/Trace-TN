@@ -5,1011 +5,1488 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace-TN is an open evidence project organizing publicly available information about missing-person cases connected to Tennessee.">
   <title>Trace-TN — An Open Evidence Project for Tennessee Missing Persons</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-<nav class="navbar navbar-expand-lg bg-white border-bottom">
-  <div class="container py-2">
-    <a class="navbar-brand" href="index.html">Trace-TN</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#cases">Reviewed cases</a></li>
-        <li class="nav-item"><a class="nav-link" href="research-queue.html">Research queue</a></li>
-        <li class="nav-item"><a class="nav-link" href="methodology.html">Methodology &amp; ethics</a></li>
+<body id="top">
+<a class="skip-link" href="#cases">Skip to reviewed case records</a>
+
+<div class="lc-wrapper">
+  <div class="lc-top-cap" aria-hidden="true"></div>
+
+  <header class="lc-header">
+    <a class="lc-logo" href="index.html">
+      <span class="lc-logo-strong">Trace</span><span class="lc-logo-light">TN</span>
+    </a>
+    <div class="lc-header-meta">
+      <div>published dossiers: <strong>64 active records</strong></div>
+      <div>official queue: <strong>17 listings &nbsp;/&nbsp; 122 candidates examined</strong></div>
+    </div>
+  </header>
+
+  <div class="lc-sheet">
+    <nav class="navbar" aria-label="Primary">
+      <ul class="navbar-nav">
+        <li><a class="nav-link active" aria-current="page" href="index.html">Reviewed Cases</a></li>
+        <li><a class="nav-link" href="research-queue.html">Research Queue</a></li>
+        <li><a class="nav-link" href="methodology.html">Methodology &amp; Ethics</a></li>
       </ul>
-    </div>
-  </div>
-</nav>
+      <form class="lc-search" id="caseFilterForm" role="search" aria-label="Filter reviewed cases">
+        <input type="search" id="caseFilterInput" placeholder="Filter name or county..." aria-label="Filter reviewed cases by name or county">
+        <button type="submit">Go</button>
+      </form>
+    </nav>
 
-<header class="hero py-5 py-lg-6">
-  <div class="container py-4">
-    <div class="site-kicker mb-3">Public-interest research</div>
-    <h1 class="display-4 fw-bold mb-3">Trace-TN</h1>
-    <p class="fs-3 mb-3">An Open Evidence Project for Tennessee Missing Persons</p>
-    <p class="lead lead-narrow text-secondary mb-4">Trace-TN organizes, compares, and preserves publicly available information about missing-person cases connected to Tennessee. The goal is to make the public record easier to understand without turning uncertainty into speculation.</p>
-    <div class="d-flex flex-wrap gap-2">
-      <a class="btn btn-dark" href="#cases">Reviewed cases</a>
-      <a class="btn btn-outline-dark" href="research-queue.html">Browse research queue</a>
-      <a class="btn btn-outline-secondary" href="methodology.html">How the research works</a>
-    </div>
-  </div>
-</header>
+    <section class="lc-stage" aria-label="Project mission">
+      <div class="lc-stage-kicker">Public-Interest Research &nbsp;/&nbsp; Open Evidence Archive</div>
+      <p class="lc-stage-lead">Trace-TN organizes, compares, and preserves publicly available information about missing-person cases connected to Tennessee. The goal is to make the public record easier to understand without turning uncertainty into speculation.</p>
+      <p class="lc-stage-sub">Every published dossier separates official sources from secondary reporting, records corrections transparently, and preserves conflicting claims side by side.</p>
 
-<main>
-  <section class="py-5" id="cases">
-    <div class="container">
-      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
-        <div>
-          <div class="site-kicker mb-2">Full evidence passes</div>
-          <h2 class="h1 mb-1">Reviewed cases</h2>
-          <p class="text-secondary mb-0">Each completed page separates official sources, attributed reporting, corrections, unresolved gaps, and researcher observations.</p>
-        </div>
-        <span class="status-pill status-complete">64 complete for now</span>
+      <div class="lc-stage-caption">
+        <div class="lc-stage-caption-kicker">/ TENNESSEE MISSING PERSONS /</div>
+        <h1>An Open Evidence Project for Tennessee Missing Persons</h1>
       </div>
+    </section>
 
-      <div class="row g-4">
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Layla Santanello</h3>
-              <p class="text-secondary mb-3">Kingsport, Sullivan County · Missing since June 27, 2023</p>
-              <p>KPD corrected a major early last-seen account, and later investigator statements indicate the public chronology remains incomplete.</p>
-              <a class="case-link fw-semibold" href="cases/layla-santanello.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Jennifer Wix</h3>
-              <p class="text-secondary mb-3">Robertson County · Missing since March 2004</p>
-              <p>The public record contains confirmed contact, uncorroborated attributed accounts, a homicide classification, and a separate civil declaration of death.</p>
-              <a class="case-link fw-semibold" href="cases/jennifer-wix.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Daniel James Dewey</h3>
-              <p class="text-secondary mb-3">Knoxville / Knox County · Silver Alert issued March 26, 2022</p>
-              <p>Different March 2022 dates represent different event types: in-person contact, surveillance sighting, missing-person report, and Silver Alert issuance.</p>
-              <a class="case-link fw-semibold" href="cases/daniel-james-dewey.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Bethany Leanne Markowski</h3>
-              <p class="text-secondary mb-3">Jackson · Missing since March 4, 2001</p>
-              <p>TBI preserves Old Hickory Mall as a father-reported last-seen location, while later investigator statements say Bethany's presence there could not be corroborated.</p>
-              <a class="case-link fw-semibold" href="cases/bethany-leanne-markowski.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Tabitha Danielle Tuders</h3>
-              <p class="text-secondary mb-3">East Nashville, Davidson County · Missing since April 29, 2003</p>
-              <p>Official sources differ on the precise last-known-location framing, while historical reporting preserves important uncertainty around the red-car eyewitness narrative.</p>
-              <a class="case-link fw-semibold" href="cases/tabitha-danielle-tuders.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Hollynn Snapp</h3>
-              <p class="text-secondary mb-3">Kingsport, Sullivan County, Tennessee · Missing since Source conflict: October 5, 2023 / October 15, 2023</p>
-              <p>The last reported contact was a text communication between Hollynn and her family; the records conflict on the date — October 5 vs. October 15, 2023 — and both are preserved.</p>
-              <a class="case-link fw-semibold" href="cases/hollynn-snapp.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Eva Alejandra Lopez</h3>
-              <p class="text-secondary mb-3">Winchester, Franklin County, Tennessee · Missing since September 22, 2015</p>
-              <p>Eva Alejandra Lopez is officially reported as last seen at her residence in Winchester, TN.</p>
-              <a class="case-link fw-semibold" href="cases/eva-alejandra-lopez.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Chloie Leverett</h3>
-              <p class="text-secondary mb-3">Unionville, Bedford County, Tennessee · Missing since Source conflict: September 23, 2012 / September 28, 2012</p>
-              <p>Chloie is last seen in Unionville, TN (with Gage Daniel).</p>
-              <a class="case-link fw-semibold" href="cases/chloie-leverett.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Gage Daniel</h3>
-              <p class="text-secondary mb-3">Unionville, Bedford County, Tennessee · Missing since Source conflict: September 23, 2012 / September 28, 2012</p>
-              <p>Gage is last seen in Unionville, TN (with Chloie Leverette).</p>
-              <a class="case-link fw-semibold" href="cases/gage-daniel.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Eugene Wrenne</h3>
-              <p class="text-secondary mb-3">Source conflict — Gallatin, Sumner County, Tennessee (TBI active alert) vs. Lebanon, Tennessee · Missing since July 19, 2026</p>
-              <p>Eugene Wrenne reported missing from Gallatin, TN; TBI Silver Alert issued.</p>
-              <a class="case-link fw-semibold" href="cases/eugene-wrenne.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Annie Oliver</h3>
-              <p class="text-secondary mb-3">Memphis, Shelby County, Tennessee · Missing since August 10, 2023</p>
-              <p>Annie Oliver last seen in Memphis, TN; TBI Silver Alert issued.</p>
-              <a class="case-link fw-semibold" href="cases/annie-oliver.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Lewis Blevins</h3>
-              <p class="text-secondary mb-3">South Pittsburg, Marion County, Tennessee · Missing since Source conflict: May 14, 2026 / May 7, 2026</p>
-              <p>Lewis Blevins, 74, was reported missing from South Pittsburg on May 14, 2026, while NamUs places his last known location in Chattanooga. TBI and NamUs conflict on location and descriptors; both records are preserved.</p>
-              <a class="case-link fw-semibold" href="cases/lewis-blevins.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Kevin Darryl Greene</h3>
-              <p class="text-secondary mb-3">Harrogate, Claiborne County, Tennessee · Missing since April 11, 2026</p>
-              <p>Kevin is reported last seen at the Harrogate residence on Forge Ridge Road.</p>
-              <a class="case-link fw-semibold" href="cases/kevin-darryl-greene.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">James Thornton</h3>
-              <p class="text-secondary mb-3">Madison, Davidson County, Tennessee · Missing since March 25, 2026</p>
-              <p>James Thornton last seen in Madison, TN; TBI Silver Alert issued on behalf of MNPD.</p>
-              <a class="case-link fw-semibold" href="cases/james-thornton.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Alma Fowler</h3>
-              <p class="text-secondary mb-3">Camden, Benton County, Tennessee · Missing since February 11, 2026</p>
-              <p>Alma Fowler leaves Herrington Place assisted living in Camden on foot.</p>
-              <a class="case-link fw-semibold" href="cases/alma-fowler.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Anthony Hill</h3>
-              <p class="text-secondary mb-3">Cornersville, Marshall County, Tennessee · Missing since October 11, 2025</p>
-              <p>Anthony Hill last seen in Cornersville, TN.</p>
-              <a class="case-link fw-semibold" href="cases/anthony-hill.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Dianne Vasquez</h3>
-              <p class="text-secondary mb-3">Memphis, Shelby County, Tennessee · Missing since April 25, 2025</p>
-              <p>Dianne Vasquez last seen in Memphis, TN; TBI Silver Alert issued on behalf of MPD.</p>
-              <a class="case-link fw-semibold" href="cases/dianne-vasquez.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Samuel Finnie</h3>
-              <p class="text-secondary mb-3">Memphis, Shelby County, Tennessee · Missing since August 2, 2024</p>
-              <p>Samuel Finnie last seen in Memphis, TN; TBI Silver Alert issued on behalf of MPD.</p>
-              <a class="case-link fw-semibold" href="cases/samuel-finnie.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Audie Harness</h3>
-              <p class="text-secondary mb-3">Scott County, Tennessee · Missing since Source conflict: May 5, 2024 / May 4, 2024</p>
-              <p>Audie Harness reported last seen in Scott County.</p>
-              <a class="case-link fw-semibold" href="cases/audie-harness.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Roy Whited</h3>
-              <p class="text-secondary mb-3">White County, Tennessee · Missing since May 3, 2024</p>
-              <p>Roy Whited last seen on Lovejoy Road in White County.</p>
-              <a class="case-link fw-semibold" href="cases/roy-whited.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Jerry Shoemake</h3>
-              <p class="text-secondary mb-3">Jackson County, Tennessee · Missing since Source conflict: April 16, 2024 / April 14, 2024</p>
-              <p>Last contact with family while gathering belongings.</p>
-              <a class="case-link fw-semibold" href="cases/jerry-shoemake.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Stephen Brien Elsinger</h3>
-              <p class="text-secondary mb-3">Petersburg, Marshall County, Tennessee · Missing since July 10, 2023</p>
-              <p>Stephen Brien Elsinger last seen in Petersburg, Marshall County, TN; reported to MCSO (#23-07-509) and TBI Silver Alert issued.</p>
-              <a class="case-link fw-semibold" href="cases/stephen-brien-elsinger.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Laura Powers</h3>
-              <p class="text-secondary mb-3">Woodbury, Cannon County, Tennessee · Missing since Source conflict: February 24, 2023 / February 23, 2023</p>
-              <p>Laura Beth Powers last seen at her West Adams Street home in Woodbury.</p>
-              <a class="case-link fw-semibold" href="cases/laura-powers.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Carlos Edwardo Simon</h3>
-              <p class="text-secondary mb-3">Knoxville, Knox County, Tennessee · Missing since May 28, 2008</p>
-              <p>Carlos Edwardo Simon last seen in Knoxville, TN.</p>
-              <a class="case-link fw-semibold" href="cases/carlos-edwardo-simon.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Maniol Baldimar Pena Castro</h3>
-              <p class="text-secondary mb-3">Knoxville, Knox County, Tennessee · Missing since May 28, 2008</p>
-              <p>Maniol Baldimar Pena Castro last seen in Knoxville, TN.</p>
-              <a class="case-link fw-semibold" href="cases/maniol-baldimar-pena-castro.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Jason Baker Wilson</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since December 30, 2006</p>
-              <p>Jason Baker Wilson last seen at 2403 Seifried Street, Nashville; reported to MNPD (#06-738673).</p>
-              <a class="case-link fw-semibold" href="cases/jason-baker-wilson.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Mayme Johnson</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since June 12, 2000</p>
-              <p>Mayme H. Johnson seen by maintenance employee; absence discovered and reported to MNPD (#00-282794).</p>
-              <a class="case-link fw-semibold" href="cases/mayme-johnson.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Lakisha D. Jones</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since Source conflict: December 14, 1999 / December 15, 1999</p>
-              <p>Lakisha Danielle Jones last seen in Nashville, TN.</p>
-              <a class="case-link fw-semibold" href="cases/lakisha-d-jones.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Steven Paul</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since December 4, 1999</p>
-              <p>Steven Daniel Paul departs Oklahoma City via Greyhound bus bound for Chattanooga.</p>
-              <a class="case-link fw-semibold" href="cases/steven-paul.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Laresha Walker</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since November 19, 1999</p>
-              <p>Laresha Deana Walker drops off her son with her sister, stating plans to go to Murfreesboro for a vehicle appraisal.</p>
-              <a class="case-link fw-semibold" href="cases/laresha-walker.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Andre El</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since June 23, 1997</p>
-              <p>Last confirmed contact with Andre Donielle El (2621 Airpark Drive, Nashville).</p>
-              <a class="case-link fw-semibold" href="cases/andre-el.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Pamela Mitchell</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since August 19, 1992</p>
-              <p>Pamela Jean Mitchell last seen at Krystal (100 West Trinity Lane).</p>
-              <a class="case-link fw-semibold" href="cases/pamela-mitchell.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Roger Liles</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since May 5, 1992</p>
-              <p>Roger Kay Liles disappears from 547 Cedar Lane, Nashville.</p>
-              <a class="case-link fw-semibold" href="cases/roger-liles.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Donald Johnson</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since November 18, 1989</p>
-              <p>Donald Lewis Johnson last seen leaving Boyd Hall at Tennessee State University.</p>
-              <a class="case-link fw-semibold" href="cases/donald-johnson.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Lee Woodard</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since August 15, 1987</p>
-              <p>Last family contact with Lee Pasquelle Woodard (1306 Eastland Avenue, Nashville).</p>
-              <a class="case-link fw-semibold" href="cases/lee-woodard.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Ricky Franks</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since June 7, 1985</p>
-              <p>Ricky Lee Franks leaves 1610 Norvel Avenue for a grocery store and never returns.</p>
-              <a class="case-link fw-semibold" href="cases/ricky-franks.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Linda Carol Taylor</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since Source conflict: April 23, 1983 / April 24, 1983</p>
-              <p>Linda Carol Taylor goes out with friends and reaches 2120 Belmont Boulevard.</p>
-              <a class="case-link fw-semibold" href="cases/linda-carol-taylor.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Debra Murr</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since February 8, 1983</p>
-              <p>Debra A. Murr last seen in Nashville (2519 Ketharn Street).</p>
-              <a class="case-link fw-semibold" href="cases/debra-murr.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Veda Powers</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since May 26, 1982</p>
-              <p>Veda Lou Powers disappears from Nashville (917 9th Avenue, South).</p>
-              <a class="case-link fw-semibold" href="cases/veda-powers.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Charlie Hall III</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since December 31, 1981</p>
-              <p>Charlie Hall III leaves 525 40th Avenue, North, Apt. B-8 to visit his girlfriend.</p>
-              <a class="case-link fw-semibold" href="cases/charlie-hall-iii.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Jennifer Wyant</h3>
-              <p class="text-secondary mb-3">Nashville, Davidson County, Tennessee · Missing since June 28, 1980</p>
-              <p>Jennifer Wyant disappears from Tanglewood Apartments on Harding Place.</p>
-              <a class="case-link fw-semibold" href="cases/jennifer-wyant.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Ryan King</h3>
-              <p class="text-secondary mb-3">Henry County, Tennessee · Missing since June 3, 2025</p>
-              <p>Ryan J King last seen walking in the Shankle Road area toward Old Paris Murray Road.</p>
-              <a class="case-link fw-semibold" href="cases/ryan-king.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Joseph Edward Cantrell</h3>
-              <p class="text-secondary mb-3">Beech Bluff, Madison County, Tennessee · Missing since Source conflict: June 24, 2024 / June 25, 2024</p>
-              <p>Joseph Edward Cantrell last seen in Beech Bluff, Madison County, TN.</p>
-              <a class="case-link fw-semibold" href="cases/joseph-edward-cantrell.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Terry Wayne Jackson</h3>
-              <p class="text-secondary mb-3">Parsons, Decatur County, Tennessee (McDonald&#x27;s) / Bath Springs · Missing since March 27, 2024</p>
-              <p>Terry Wayne Jackson last seen at McDonald&#x27;s in Parsons; reported to Parsons PD (#202403723).</p>
-              <a class="case-link fw-semibold" href="cases/terry-wayne-jackson.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Rachel “Railyn” Conger</h3>
-              <p class="text-secondary mb-3">Como, Henry County, Tennessee · Missing since March 13, 2008</p>
-              <p>Rachel Lynn Conger last seen in a gray Ford F-150 in Como, Henry County, TN; reported to HCSO (#08-03131747).</p>
-              <a class="case-link fw-semibold" href="cases/rachel-railyn-conger.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Austin Clay Carlton</h3>
-              <p class="text-secondary mb-3">Obion, Obion County, Tennessee · Missing since July 26, 2022</p>
-              <p>Austin Clay Carlton last seen at his mother&#x27;s home in Obion, TN.</p>
-              <a class="case-link fw-semibold" href="cases/austin-clay-carlton.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Carol R Thompson</h3>
-              <p class="text-secondary mb-3">Paris, Henry County, Tennessee · Missing since November 1, 2024</p>
-              <p>Carol R Thompson last seen in Paris, Henry County, TN by a family member.</p>
-              <a class="case-link fw-semibold" href="cases/carol-r-thompson.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Johnny Kent Travis</h3>
-              <p class="text-secondary mb-3">Camden, Benton County, Tennessee · Missing since Source conflict: December 29, 2020 / January 1, 2021</p>
-              <p>Johnny Kent Travis last seen near Timber Creek Apartments in Camden, TN.</p>
-              <a class="case-link fw-semibold" href="cases/johnny-kent-travis.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Jessica “Brooke” Groover</h3>
-              <p class="text-secondary mb-3">Harriman, Roane County, Tennessee · Missing since Source conflict: August 31, 2019 / October 1, 2019</p>
-              <p>NamUs records a date of last contact of August 31, 2019; the Charley Project lists October 1, 2019, and she was reported missing on November 4, 2019. Both datings are preserved.</p>
-              <a class="case-link fw-semibold" href="cases/jessica-brooke-groover.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Lucy Rebecca Meadows</h3>
-              <p class="text-secondary mb-3">Goodlettsville, Davidson County, Tennessee · Missing since Source conflict: July 25, 1995 / July 25, 1996</p>
-              <p>Lucy was 2 or 3 years old when she disappeared in July 1995 or 1996 — the official records conflict on the year and her age, and both versions are preserved. She would now be an adult and remains listed on NamUs.</p>
-              <a class="case-link fw-semibold" href="cases/lucy-rebecca-meadows.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">David Clayton Warner</h3>
-              <p class="text-secondary mb-3">Jefferson City, Jefferson County, Tennessee · Missing since March 2, 1983</p>
-              <p>David leaves a friend&#x27;s house after watching TV, saying he is going to his Beeler Avenue home (~30 yards away).</p>
-              <a class="case-link fw-semibold" href="cases/david-clayton-warner.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Thelma Pauline Melton</h3>
-              <p class="text-secondary mb-3">Great Smoky Mountains National Park · Missing since September 25, 1981</p>
-              <p>Polly Melton walks ahead of hiking companions on Deep Creek Trail in Great Smoky Mountains National Park and is not seen again.</p>
-              <a class="case-link fw-semibold" href="cases/thelma-pauline-melton.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-queued">Not confirmed</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">David McAfee</h3>
-              <p class="text-secondary mb-3">New Market (Old Dandridge Pike area), Jefferson County, Tennessee · Missing since October 28, 2022</p>
-              <p>David McAfee last seen at his house off Old Dandridge Pike in New Market, Jefferson County, TN.</p>
-              <a class="case-link fw-semibold" href="cases/david-mcafee.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Brian Anthony Jackson</h3>
-              <p class="text-secondary mb-3">Memphis, Shelby County, Tennessee (last seen in person); investigated by Bolivar Police Department · Missing since October 24, 2025</p>
-              <p>Last seen in person at the Warrior Center in Memphis, Shelby County, TN.</p>
-              <a class="case-link fw-semibold" href="cases/brian-anthony-jackson.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Janie Sue Lindsey</h3>
-              <p class="text-secondary mb-3">Huntingdon, Carroll County, Tennessee · Missing since October 10, 2004</p>
-              <p>Last seen at the Huntingdon, Carroll County, TN Walmart parking lot.</p>
-              <a class="case-link fw-semibold" href="cases/janie-sue-lindsey.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Shelia Faye Bradford</h3>
-              <p class="text-secondary mb-3">Camden, Benton County, Tennessee · Missing since September 21, 1992</p>
-              <p>Shelia Faye Bradford&#x27;s date of last contact was September 21, 1992, in Camden, Benton County; her vehicle was later found at a relative&#x27;s home with the keys in the ignition.</p>
-              <a class="case-link fw-semibold" href="cases/shelia-faye-bradford.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Jimmy Charles Bingham</h3>
-              <p class="text-secondary mb-3">Dyersburg, Dyer County, Tennessee · Missing since June 17, 2018</p>
-              <p>Jimmy Charles Bingham&#x27;s date of last contact was June 17, 2018, in Dyersburg; the case was reported to the Dyersburg Police Department a week later.</p>
-              <a class="case-link fw-semibold" href="cases/jimmy-charles-bingham.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Freddie Louis Whittiemore</h3>
-              <p class="text-secondary mb-3">Stanton, Haywood County, Tennessee · Missing since June 19, 2005</p>
-              <p>Last seen at his Cherry Street residence in Stanton, Haywood County, TN.</p>
-              <a class="case-link fw-semibold" href="cases/freddie-louis-whittiemore.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Dennis Lloyd Martin</h3>
-              <p class="text-secondary mb-3">Spence Field, Great Smoky Mountains National Park, Blount County, Tennessee · Missing since June 14, 1969</p>
-              <p>Dennis disappears while playing &quot;Hide and Seek&quot; at Spence Field near the Appalachian Trail in Great Smoky Mountains National Park.</p>
-              <a class="case-link fw-semibold" href="cases/dennis-lloyd-martin.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Shannon Elaine Riley Arif</h3>
-              <p class="text-secondary mb-3">Clarksville, Montgomery County, Tennessee · Missing since Source conflict: March 17, 1998 / March 16, 1998</p>
-              <p>Shannon Elaine Riley Arif was last seen in Nashville in March 1998; the registry records a two-day window, March 16–17, 1998, for her last contact.</p>
-              <a class="case-link fw-semibold" href="cases/shannon-elaine-riley-arif.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill source-primary">Historical juvenile case</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Cayce Lynn McDaniel</h3>
-              <p class="text-secondary mb-3">Milan, Gibson County, Tennessee · Missing since August 16, 1996</p>
-              <p>Family returns to residence in Milan, Gibson County, TN to find Cayce missing and the back door left open.</p>
-              <a class="case-link fw-semibold" href="cases/cayce-lynn-mcdaniel.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Roy Lee Welch</h3>
-              <p class="text-secondary mb-3">Oakdale, Morgan County, Tennessee · Missing since September 4, 2015</p>
-              <p>Roy Lee Welch&#x27;s sister reported her last contact with him on August 28, 2015; NamUs records September 4, 2015 as the date of last contact. Both dates are preserved.</p>
-              <a class="case-link fw-semibold" href="cases/roy-lee-welch.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Kimberly Cormewell</h3>
-              <p class="text-secondary mb-3">Millington, Shelby County, Tennessee · Missing since July 16, 2023</p>
-              <p>Kimberly leaves her home in Millington, Shelby County, TN with several items while watching a younger sibling.</p>
-              <a class="case-link fw-semibold" href="cases/kimberly-cormewell.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6">
-          <article class="card case-card shadow-sm">
-            <div class="card-body p-4">
-              <div class="d-flex flex-wrap gap-2 mb-3">
-                <span class="status-pill status-missing">Missing</span>
-                <span class="status-pill status-complete">Complete for now</span>
-              </div>
-              <h3 class="h4">Latrice Shay Armstead</h3>
-              <p class="text-secondary mb-3">Disputed / unverified Memphis, Tennessee claim in candidate intake (see DIS0001); official NamUs MP20046 record places last contact and vehicle recovery in Clarksdale, Coahoma County, Mississippi · Missing since July 28, 2012</p>
-              <p>NamUs date of last contact in Clarksdale, Coahoma County, MS.</p>
-              <a class="case-link fw-semibold" href="cases/latrice-shay-armstead.html">View evidence record →</a>
-            </div>
-          </article>
-        </div>
+    <div class="lc-strip" aria-label="Archive scope">
+      <div class="lc-strip-cap" aria-hidden="true">&#9632;</div>
+      <div class="lc-strip-tile">
+        <span class="lc-strip-num">64</span>
+        <span class="lc-strip-label">Published Dossiers</span>
+        <span class="lc-strip-desc">Sixty-four people still listed as missing</span>
       </div>
-    </div>
-  </section>
-
-  <section class="py-5 bg-light border-top border-bottom">
-    <div class="container">
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-8">
-          <div class="site-kicker mb-2">Research queue</div>
-          <h2 class="h2">17 additional cases are published from official listings</h2>
-          <p class="mb-3">These are current official listings published at listing depth only, most of them minors on live official listings. Each is updated as more of its record is verified.</p>
-          <p class="text-secondary mb-0">Internal research-priority scores stay in GitHub. The public site does not rank missing people or present intake notes as established facts.</p>
-        </div>
-        <div class="col-lg-4 text-lg-end">
-          <a class="btn btn-dark" href="research-queue.html">Browse the 17-case queue →</a>
-        </div>
+      <div class="lc-strip-tile">
+        <span class="lc-strip-num">17</span>
+        <span class="lc-strip-label">Official Listings</span>
+        <span class="lc-strip-desc">Queue cards held to name, place &amp; date</span>
       </div>
+      <div class="lc-strip-tile">
+        <span class="lc-strip-num">122</span>
+        <span class="lc-strip-label">Candidates Checked</span>
+        <span class="lc-strip-desc">Resolved &amp; unverified claims withheld</span>
+      </div>
+      <div class="lc-strip-tile">
+        <span class="lc-strip-num">0</span>
+        <span class="lc-strip-label">Speculation</span>
+        <span class="lc-strip-desc">Conflicts preserved side by side</span>
+      </div>
+      <div class="lc-strip-cap" aria-hidden="true">&#9632;</div>
     </div>
-  </section>
 
-  <section class="py-5">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-7">
-          <div class="site-kicker mb-2">What Trace-TN does</div>
-          <h2 class="h2">Preserve claims, not just summaries</h2>
-          <p class="mb-0">If two sources describe an event differently, Trace-TN preserves both source claims and their dates. A correction is recorded as a correction. A public-source gap stays a gap. An investigator's belief is not silently converted into formal case status.</p>
-        </div>
-        <div class="col-lg-5">
-          <div class="public-gap rounded-3 p-4">
-            <h3 class="h5">What Trace-TN is not</h3>
-            <p class="mb-0">It is not a law-enforcement agency, tip line, suspect list, crowdsourced accusation platform, or substitute for official missing-person systems. Actionable information should go to the appropriate investigating agency.</p>
+    <div class="lc-signposts">
+      <a class="lc-signpost" href="#cases">
+        <span class="lc-signpost-icon" aria-hidden="true">64</span>
+        <span class="lc-signpost-text">Reviewed cases — equal archival weight across all 64 public records</span>
+      </a>
+      <a class="lc-signpost" href="research-queue.html">
+        <span class="lc-signpost-icon" aria-hidden="true">17</span>
+        <span class="lc-signpost-text">Open the 17-case official queue</span>
+      </a>
+    </div>
+
+    <main class="lc-main-layout">
+      <div class="row">
+        <div class="col-lg-8" id="cases">
+          <div class="lc-filter-status" id="caseFilterStatus" role="status" aria-live="polite">
+            <span id="caseFilterCount"></span>
+            <button type="button" class="lc-filter-reset" id="caseFilterReset">Clear filter</button>
+          </div>
+          <div class="lc-case-list" id="caseList">
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/layla-santanello.html">Layla Santanello</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Kingsport, Sullivan County · Missing since June 27, 2023</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0001">
+                  <span class="lc-date-block-big">01</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0001</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">KPD corrected a major early last-seen account, and later investigator statements indicate the public chronology remains incomplete.</p>
+              <a class="lc-case-action" href="cases/layla-santanello.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/jennifer-wix.html">Jennifer Wix</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Robertson County · Missing since March 2004</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0002">
+                  <span class="lc-date-block-big">02</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0002</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">The public record contains confirmed contact, uncorroborated attributed accounts, a homicide classification, and a separate civil declaration of death.</p>
+              <a class="lc-case-action" href="cases/jennifer-wix.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/daniel-james-dewey.html">Daniel James Dewey</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Knoxville / Knox County · Silver Alert issued March 26, 2022</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0003">
+                  <span class="lc-date-block-big">03</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0003</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Different March 2022 dates represent different event types: in-person contact, surveillance sighting, missing-person report, and Silver Alert issuance.</p>
+              <a class="lc-case-action" href="cases/daniel-james-dewey.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/bethany-leanne-markowski.html">Bethany Leanne Markowski</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Jackson · Missing since March 4, 2001</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0004">
+                  <span class="lc-date-block-big">04</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0004</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">TBI preserves Old Hickory Mall as a father-reported last-seen location, while later investigator statements say Bethany's presence there could not be corroborated.</p>
+              <a class="lc-case-action" href="cases/bethany-leanne-markowski.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/tabitha-danielle-tuders.html">Tabitha Danielle Tuders</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">East Nashville, Davidson County · Missing since April 29, 2003</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0005">
+                  <span class="lc-date-block-big">05</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0005</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Official sources differ on the precise last-known-location framing, while historical reporting preserves important uncertainty around the red-car eyewitness narrative.</p>
+              <a class="lc-case-action" href="cases/tabitha-danielle-tuders.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/hollynn-snapp.html">Hollynn Snapp</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Kingsport, Sullivan County, Tennessee · Missing since Source conflict: October 5, 2023 / October 15, 2023</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0006">
+                  <span class="lc-date-block-big">06</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0006</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">The last reported contact was a text communication between Hollynn and her family; the records conflict on the date — October 5 vs. October 15, 2023 — and both are preserved.</p>
+              <a class="lc-case-action" href="cases/hollynn-snapp.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/eva-alejandra-lopez.html">Eva Alejandra Lopez</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Winchester, Franklin County, Tennessee · Missing since September 22, 2015</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0007">
+                  <span class="lc-date-block-big">07</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0007</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Eva Alejandra Lopez is officially reported as last seen at her residence in Winchester, TN.</p>
+              <a class="lc-case-action" href="cases/eva-alejandra-lopez.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/chloie-leverett.html">Chloie Leverett</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Unionville, Bedford County, Tennessee · Missing since Source conflict: September 23, 2012 / September 28, 2012</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0008">
+                  <span class="lc-date-block-big">08</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0008</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Chloie is last seen in Unionville, TN (with Gage Daniel).</p>
+              <a class="lc-case-action" href="cases/chloie-leverett.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/gage-daniel.html">Gage Daniel</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Unionville, Bedford County, Tennessee · Missing since Source conflict: September 23, 2012 / September 28, 2012</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0009">
+                  <span class="lc-date-block-big">09</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0009</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Gage is last seen in Unionville, TN (with Chloie Leverette).</p>
+              <a class="lc-case-action" href="cases/gage-daniel.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/eugene-wrenne.html">Eugene Wrenne</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Source conflict — Gallatin, Sumner County, Tennessee (TBI active alert) vs. Lebanon, Tennessee · Missing since July 19, 2026</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0010">
+                  <span class="lc-date-block-big">10</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0010</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Eugene Wrenne reported missing from Gallatin, TN; TBI Silver Alert issued.</p>
+              <a class="lc-case-action" href="cases/eugene-wrenne.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/annie-oliver.html">Annie Oliver</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Memphis, Shelby County, Tennessee · Missing since August 10, 2023</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0011">
+                  <span class="lc-date-block-big">11</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0011</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Annie Oliver last seen in Memphis, TN; TBI Silver Alert issued.</p>
+              <a class="lc-case-action" href="cases/annie-oliver.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/lewis-blevins.html">Lewis Blevins</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">South Pittsburg, Marion County, Tennessee · Missing since Source conflict: May 14, 2026 / May 7, 2026</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0012">
+                  <span class="lc-date-block-big">12</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0012</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Lewis Blevins, 74, was reported missing from South Pittsburg on May 14, 2026, while NamUs places his last known location in Chattanooga. TBI and NamUs conflict on location and descriptors; both records are preserved.</p>
+              <a class="lc-case-action" href="cases/lewis-blevins.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/kevin-darryl-greene.html">Kevin Darryl Greene</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Harrogate, Claiborne County, Tennessee · Missing since April 11, 2026</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0013">
+                  <span class="lc-date-block-big">13</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0013</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Kevin is reported last seen at the Harrogate residence on Forge Ridge Road.</p>
+              <a class="lc-case-action" href="cases/kevin-darryl-greene.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/james-thornton.html">James Thornton</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Madison, Davidson County, Tennessee · Missing since March 25, 2026</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0014">
+                  <span class="lc-date-block-big">14</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0014</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">James Thornton last seen in Madison, TN; TBI Silver Alert issued on behalf of MNPD.</p>
+              <a class="lc-case-action" href="cases/james-thornton.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/alma-fowler.html">Alma Fowler</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Camden, Benton County, Tennessee · Missing since February 11, 2026</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0015">
+                  <span class="lc-date-block-big">15</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0015</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Alma Fowler leaves Herrington Place assisted living in Camden on foot.</p>
+              <a class="lc-case-action" href="cases/alma-fowler.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/anthony-hill.html">Anthony Hill</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Cornersville, Marshall County, Tennessee · Missing since October 11, 2025</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0016">
+                  <span class="lc-date-block-big">16</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0016</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Anthony Hill last seen in Cornersville, TN.</p>
+              <a class="lc-case-action" href="cases/anthony-hill.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/dianne-vasquez.html">Dianne Vasquez</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Memphis, Shelby County, Tennessee · Missing since April 25, 2025</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0017">
+                  <span class="lc-date-block-big">17</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0017</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Dianne Vasquez last seen in Memphis, TN; TBI Silver Alert issued on behalf of MPD.</p>
+              <a class="lc-case-action" href="cases/dianne-vasquez.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/samuel-finnie.html">Samuel Finnie</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Memphis, Shelby County, Tennessee · Missing since August 2, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0018">
+                  <span class="lc-date-block-big">18</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0018</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Samuel Finnie last seen in Memphis, TN; TBI Silver Alert issued on behalf of MPD.</p>
+              <a class="lc-case-action" href="cases/samuel-finnie.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/audie-harness.html">Audie Harness</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Scott County, Tennessee · Missing since Source conflict: May 5, 2024 / May 4, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0019">
+                  <span class="lc-date-block-big">19</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0019</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Audie Harness reported last seen in Scott County.</p>
+              <a class="lc-case-action" href="cases/audie-harness.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/roy-whited.html">Roy Whited</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">White County, Tennessee · Missing since May 3, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0020">
+                  <span class="lc-date-block-big">20</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0020</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Roy Whited last seen on Lovejoy Road in White County.</p>
+              <a class="lc-case-action" href="cases/roy-whited.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/jerry-shoemake.html">Jerry Shoemake</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Jackson County, Tennessee · Missing since Source conflict: April 16, 2024 / April 14, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0021">
+                  <span class="lc-date-block-big">21</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0021</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Last contact with family while gathering belongings.</p>
+              <a class="lc-case-action" href="cases/jerry-shoemake.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/stephen-brien-elsinger.html">Stephen Brien Elsinger</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Petersburg, Marshall County, Tennessee · Missing since July 10, 2023</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0022">
+                  <span class="lc-date-block-big">22</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0022</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Stephen Brien Elsinger last seen in Petersburg, Marshall County, TN; reported to MCSO (#23-07-509) and TBI Silver Alert issued.</p>
+              <a class="lc-case-action" href="cases/stephen-brien-elsinger.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/laura-powers.html">Laura Powers</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Woodbury, Cannon County, Tennessee · Missing since Source conflict: February 24, 2023 / February 23, 2023</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0023">
+                  <span class="lc-date-block-big">23</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0023</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Laura Beth Powers last seen at her West Adams Street home in Woodbury.</p>
+              <a class="lc-case-action" href="cases/laura-powers.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/carlos-edwardo-simon.html">Carlos Edwardo Simon</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Knoxville, Knox County, Tennessee · Missing since May 28, 2008</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0024">
+                  <span class="lc-date-block-big">24</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0024</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Carlos Edwardo Simon last seen in Knoxville, TN.</p>
+              <a class="lc-case-action" href="cases/carlos-edwardo-simon.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/maniol-baldimar-pena-castro.html">Maniol Baldimar Pena Castro</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Knoxville, Knox County, Tennessee · Missing since May 28, 2008</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0025">
+                  <span class="lc-date-block-big">25</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0025</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Maniol Baldimar Pena Castro last seen in Knoxville, TN.</p>
+              <a class="lc-case-action" href="cases/maniol-baldimar-pena-castro.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/jason-baker-wilson.html">Jason Baker Wilson</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since December 30, 2006</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0026">
+                  <span class="lc-date-block-big">26</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0026</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Jason Baker Wilson last seen at 2403 Seifried Street, Nashville; reported to MNPD (#06-738673).</p>
+              <a class="lc-case-action" href="cases/jason-baker-wilson.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/mayme-johnson.html">Mayme Johnson</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since June 12, 2000</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0027">
+                  <span class="lc-date-block-big">27</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0027</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Mayme H. Johnson seen by maintenance employee; absence discovered and reported to MNPD (#00-282794).</p>
+              <a class="lc-case-action" href="cases/mayme-johnson.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/lakisha-d-jones.html">Lakisha D. Jones</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since Source conflict: December 14, 1999 / December 15, 1999</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0028">
+                  <span class="lc-date-block-big">28</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0028</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Lakisha Danielle Jones last seen in Nashville, TN.</p>
+              <a class="lc-case-action" href="cases/lakisha-d-jones.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/steven-paul.html">Steven Paul</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since December 4, 1999</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0029">
+                  <span class="lc-date-block-big">29</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0029</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Steven Daniel Paul departs Oklahoma City via Greyhound bus bound for Chattanooga.</p>
+              <a class="lc-case-action" href="cases/steven-paul.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/laresha-walker.html">Laresha Walker</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since November 19, 1999</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0030">
+                  <span class="lc-date-block-big">30</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0030</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Laresha Deana Walker drops off her son with her sister, stating plans to go to Murfreesboro for a vehicle appraisal.</p>
+              <a class="lc-case-action" href="cases/laresha-walker.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/andre-el.html">Andre El</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since June 23, 1997</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0031">
+                  <span class="lc-date-block-big">31</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0031</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Last confirmed contact with Andre Donielle El (2621 Airpark Drive, Nashville).</p>
+              <a class="lc-case-action" href="cases/andre-el.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/pamela-mitchell.html">Pamela Mitchell</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since August 19, 1992</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0032">
+                  <span class="lc-date-block-big">32</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0032</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Pamela Jean Mitchell last seen at Krystal (100 West Trinity Lane).</p>
+              <a class="lc-case-action" href="cases/pamela-mitchell.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/roger-liles.html">Roger Liles</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since May 5, 1992</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0033">
+                  <span class="lc-date-block-big">33</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0033</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Roger Kay Liles disappears from 547 Cedar Lane, Nashville.</p>
+              <a class="lc-case-action" href="cases/roger-liles.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/donald-johnson.html">Donald Johnson</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since November 18, 1989</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0034">
+                  <span class="lc-date-block-big">34</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0034</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Donald Lewis Johnson last seen leaving Boyd Hall at Tennessee State University.</p>
+              <a class="lc-case-action" href="cases/donald-johnson.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/lee-woodard.html">Lee Woodard</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since August 15, 1987</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0035">
+                  <span class="lc-date-block-big">35</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0035</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Last family contact with Lee Pasquelle Woodard (1306 Eastland Avenue, Nashville).</p>
+              <a class="lc-case-action" href="cases/lee-woodard.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/ricky-franks.html">Ricky Franks</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since June 7, 1985</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0036">
+                  <span class="lc-date-block-big">36</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0036</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Ricky Lee Franks leaves 1610 Norvel Avenue for a grocery store and never returns.</p>
+              <a class="lc-case-action" href="cases/ricky-franks.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/linda-carol-taylor.html">Linda Carol Taylor</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since Source conflict: April 23, 1983 / April 24, 1983</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0037">
+                  <span class="lc-date-block-big">37</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0037</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Linda Carol Taylor goes out with friends and reaches 2120 Belmont Boulevard.</p>
+              <a class="lc-case-action" href="cases/linda-carol-taylor.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/debra-murr.html">Debra Murr</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since February 8, 1983</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0038">
+                  <span class="lc-date-block-big">38</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0038</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Debra A. Murr last seen in Nashville (2519 Ketharn Street).</p>
+              <a class="lc-case-action" href="cases/debra-murr.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/veda-powers.html">Veda Powers</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since May 26, 1982</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0039">
+                  <span class="lc-date-block-big">39</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0039</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Veda Lou Powers disappears from Nashville (917 9th Avenue, South).</p>
+              <a class="lc-case-action" href="cases/veda-powers.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/charlie-hall-iii.html">Charlie Hall III</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since December 31, 1981</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0040">
+                  <span class="lc-date-block-big">40</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0040</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Charlie Hall III leaves 525 40th Avenue, North, Apt. B-8 to visit his girlfriend.</p>
+              <a class="lc-case-action" href="cases/charlie-hall-iii.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/jennifer-wyant.html">Jennifer Wyant</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Nashville, Davidson County, Tennessee · Missing since June 28, 1980</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0041">
+                  <span class="lc-date-block-big">41</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0041</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Jennifer Wyant disappears from Tanglewood Apartments on Harding Place.</p>
+              <a class="lc-case-action" href="cases/jennifer-wyant.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/ryan-king.html">Ryan King</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Henry County, Tennessee · Missing since June 3, 2025</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0042">
+                  <span class="lc-date-block-big">42</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0042</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Ryan J King last seen walking in the Shankle Road area toward Old Paris Murray Road.</p>
+              <a class="lc-case-action" href="cases/ryan-king.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/joseph-edward-cantrell.html">Joseph Edward Cantrell</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Beech Bluff, Madison County, Tennessee · Missing since Source conflict: June 24, 2024 / June 25, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0043">
+                  <span class="lc-date-block-big">43</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0043</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Joseph Edward Cantrell last seen in Beech Bluff, Madison County, TN.</p>
+              <a class="lc-case-action" href="cases/joseph-edward-cantrell.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/terry-wayne-jackson.html">Terry Wayne Jackson</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Parsons, Decatur County, Tennessee (McDonald&#x27;s) / Bath Springs · Missing since March 27, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0044">
+                  <span class="lc-date-block-big">44</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0044</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Terry Wayne Jackson last seen at McDonald&#x27;s in Parsons; reported to Parsons PD (#202403723).</p>
+              <a class="lc-case-action" href="cases/terry-wayne-jackson.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/rachel-railyn-conger.html">Rachel “Railyn” Conger</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Como, Henry County, Tennessee · Missing since March 13, 2008</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0045">
+                  <span class="lc-date-block-big">45</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0045</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Rachel Lynn Conger last seen in a gray Ford F-150 in Como, Henry County, TN; reported to HCSO (#08-03131747).</p>
+              <a class="lc-case-action" href="cases/rachel-railyn-conger.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/austin-clay-carlton.html">Austin Clay Carlton</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Obion, Obion County, Tennessee · Missing since July 26, 2022</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0046">
+                  <span class="lc-date-block-big">46</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0046</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Austin Clay Carlton last seen at his mother&#x27;s home in Obion, TN.</p>
+              <a class="lc-case-action" href="cases/austin-clay-carlton.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/carol-r-thompson.html">Carol R Thompson</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Paris, Henry County, Tennessee · Missing since November 1, 2024</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0047">
+                  <span class="lc-date-block-big">47</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0047</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Carol R Thompson last seen in Paris, Henry County, TN by a family member.</p>
+              <a class="lc-case-action" href="cases/carol-r-thompson.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/johnny-kent-travis.html">Johnny Kent Travis</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Camden, Benton County, Tennessee · Missing since Source conflict: December 29, 2020 / January 1, 2021</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0048">
+                  <span class="lc-date-block-big">48</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0048</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Johnny Kent Travis last seen near Timber Creek Apartments in Camden, TN.</p>
+              <a class="lc-case-action" href="cases/johnny-kent-travis.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/jessica-brooke-groover.html">Jessica “Brooke” Groover</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Harriman, Roane County, Tennessee · Missing since Source conflict: August 31, 2019 / October 1, 2019</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0049">
+                  <span class="lc-date-block-big">49</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0049</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">NamUs records a date of last contact of August 31, 2019; the Charley Project lists October 1, 2019, and she was reported missing on November 4, 2019. Both datings are preserved.</p>
+              <a class="lc-case-action" href="cases/jessica-brooke-groover.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/lucy-rebecca-meadows.html">Lucy Rebecca Meadows</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Goodlettsville, Davidson County, Tennessee · Missing since Source conflict: July 25, 1995 / July 25, 1996</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0050">
+                  <span class="lc-date-block-big">50</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0050</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Lucy was 2 or 3 years old when she disappeared in July 1995 or 1996 — the official records conflict on the year and her age, and both versions are preserved. She would now be an adult and remains listed on NamUs.</p>
+              <a class="lc-case-action" href="cases/lucy-rebecca-meadows.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/david-clayton-warner.html">David Clayton Warner</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Jefferson City, Jefferson County, Tennessee · Missing since March 2, 1983</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0051">
+                  <span class="lc-date-block-big">51</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0051</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">David leaves a friend&#x27;s house after watching TV, saying he is going to his Beeler Avenue home (~30 yards away).</p>
+              <a class="lc-case-action" href="cases/david-clayton-warner.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/thelma-pauline-melton.html">Thelma Pauline Melton</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Great Smoky Mountains National Park · Missing since September 25, 1981</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0052">
+                  <span class="lc-date-block-big">52</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0052</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Polly Melton walks ahead of hiking companions on Deep Creek Trail in Great Smoky Mountains National Park and is not seen again.</p>
+              <a class="lc-case-action" href="cases/thelma-pauline-melton.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/david-mcafee.html">David McAfee</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-queued">Not confirmed</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">New Market (Old Dandridge Pike area), Jefferson County, Tennessee · Missing since October 28, 2022</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0053">
+                  <span class="lc-date-block-big">53</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0053</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">David McAfee last seen at his house off Old Dandridge Pike in New Market, Jefferson County, TN.</p>
+              <a class="lc-case-action" href="cases/david-mcafee.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/brian-anthony-jackson.html">Brian Anthony Jackson</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Memphis, Shelby County, Tennessee (last seen in person); investigated by Bolivar Police Department · Missing since October 24, 2025</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0054">
+                  <span class="lc-date-block-big">54</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0054</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Last seen in person at the Warrior Center in Memphis, Shelby County, TN.</p>
+              <a class="lc-case-action" href="cases/brian-anthony-jackson.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/janie-sue-lindsey.html">Janie Sue Lindsey</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Huntingdon, Carroll County, Tennessee · Missing since October 10, 2004</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0055">
+                  <span class="lc-date-block-big">55</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0055</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Last seen at the Huntingdon, Carroll County, TN Walmart parking lot.</p>
+              <a class="lc-case-action" href="cases/janie-sue-lindsey.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/shelia-faye-bradford.html">Shelia Faye Bradford</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Camden, Benton County, Tennessee · Missing since September 21, 1992</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0056">
+                  <span class="lc-date-block-big">56</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0056</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Shelia Faye Bradford&#x27;s date of last contact was September 21, 1992, in Camden, Benton County; her vehicle was later found at a relative&#x27;s home with the keys in the ignition.</p>
+              <a class="lc-case-action" href="cases/shelia-faye-bradford.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/jimmy-charles-bingham.html">Jimmy Charles Bingham</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Dyersburg, Dyer County, Tennessee · Missing since June 17, 2018</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0057">
+                  <span class="lc-date-block-big">57</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0057</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Jimmy Charles Bingham&#x27;s date of last contact was June 17, 2018, in Dyersburg; the case was reported to the Dyersburg Police Department a week later.</p>
+              <a class="lc-case-action" href="cases/jimmy-charles-bingham.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/freddie-louis-whittiemore.html">Freddie Louis Whittiemore</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Stanton, Haywood County, Tennessee · Missing since June 19, 2005</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0058">
+                  <span class="lc-date-block-big">58</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0058</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Last seen at his Cherry Street residence in Stanton, Haywood County, TN.</p>
+              <a class="lc-case-action" href="cases/freddie-louis-whittiemore.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/dennis-lloyd-martin.html">Dennis Lloyd Martin</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Spence Field, Great Smoky Mountains National Park, Blount County, Tennessee · Missing since June 14, 1969</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0059">
+                  <span class="lc-date-block-big">59</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0059</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Dennis disappears while playing &quot;Hide and Seek&quot; at Spence Field near the Appalachian Trail in Great Smoky Mountains National Park.</p>
+              <a class="lc-case-action" href="cases/dennis-lloyd-martin.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/shannon-elaine-riley-arif.html">Shannon Elaine Riley Arif</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Clarksville, Montgomery County, Tennessee · Missing since Source conflict: March 17, 1998 / March 16, 1998</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0060">
+                  <span class="lc-date-block-big">60</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0060</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Shannon Elaine Riley Arif was last seen in Nashville in March 1998; the registry records a two-day window, March 16–17, 1998, for her last contact.</p>
+              <a class="lc-case-action" href="cases/shannon-elaine-riley-arif.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/cayce-lynn-mcdaniel.html">Cayce Lynn McDaniel</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill source-primary">Historical juvenile case</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Milan, Gibson County, Tennessee · Missing since August 16, 1996</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0061">
+                  <span class="lc-date-block-big">61</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0061</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Family returns to residence in Milan, Gibson County, TN to find Cayce missing and the back door left open.</p>
+              <a class="lc-case-action" href="cases/cayce-lynn-mcdaniel.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/roy-lee-welch.html">Roy Lee Welch</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Oakdale, Morgan County, Tennessee · Missing since September 4, 2015</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0062">
+                  <span class="lc-date-block-big">62</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0062</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Roy Lee Welch&#x27;s sister reported her last contact with him on August 28, 2015; NamUs records September 4, 2015 as the date of last contact. Both dates are preserved.</p>
+              <a class="lc-case-action" href="cases/roy-lee-welch.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/kimberly-cormewell.html">Kimberly Cormewell</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Millington, Shelby County, Tennessee · Missing since July 16, 2023</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0063">
+                  <span class="lc-date-block-big">63</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0063</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">Kimberly leaves her home in Millington, Shelby County, TN with several items while watching a younger sibling.</p>
+              <a class="lc-case-action" href="cases/kimberly-cormewell.html">Read Evidence Record</a>
+            </article>
+            <article class="lc-case-entry">
+              <div class="lc-case-entry-head">
+                <div>
+                  <div class="lc-case-title-row">
+                    <h3><a href="cases/latrice-shay-armstead.html">Latrice Shay Armstead</a></h3>
+                  </div>
+                  <div class="lc-case-badges">
+                    <span class="status-pill status-missing">Missing</span>
+                    <span class="status-pill status-complete">Complete for now</span>
+                  </div>
+                  <div class="lc-case-byline">Disputed / unverified Memphis, Tennessee claim in candidate intake (see DIS0001); official NamUs MP20046 record places last contact and vehicle recovery in Clarksdale, Coahoma County, Mississippi · Missing since July 28, 2012</div>
+                </div>
+                <div class="lc-date-block" aria-label="Case reference CASE0064">
+                  <span class="lc-date-block-big">64</span>
+                  <span class="lc-date-block-stack"><span>CASE</span><span>0064</span></span>
+                </div>
+              </div>
+              <p class="lc-case-summary">NamUs date of last contact in Clarksdale, Coahoma County, MS.</p>
+              <a class="lc-case-action" href="cases/latrice-shay-armstead.html">Read Evidence Record</a>
+            </article>
           </div>
         </div>
+
+        <aside class="col-lg-4 lc-sidebar" id="principles">
+          <section class="lc-module">
+            <h2 class="lc-module-head">Research Queue (17 Listings)</h2>
+            <div class="lc-module-body">
+              <p>These are current official listings published at listing depth only, most of them minors on live official listings. Each is updated as more of its record is verified.</p>
+              <p class="small text-secondary mb-3">Internal research-priority scores stay in GitHub. The public site does not rank missing people or present intake notes as established facts.</p>
+              <a class="btn btn-civic" href="research-queue.html">Browse 17-Case Queue</a>
+            </div>
+          </section>
+
+          <section class="lc-module">
+            <h2 class="lc-module-head">What Trace-TN Does</h2>
+            <div class="lc-module-body">
+              <p><strong>Preserve claims, not just summaries.</strong></p>
+              <p class="mb-0">If two sources describe an event differently, Trace-TN preserves both source claims and their dates. A correction is recorded as a correction. A public-source gap stays a gap. An investigator's belief is not silently converted into formal case status.</p>
+            </div>
+          </section>
+
+          <section class="lc-module lc-module--dark">
+            <h2 class="lc-module-head">What Trace-TN Is Not</h2>
+            <div class="lc-module-body">
+              <p class="mb-0">It is not a law-enforcement agency, tip line, suspect list, crowdsourced accusation platform, or substitute for official missing-person systems. Actionable information should go to the appropriate investigating agency.</p>
+            </div>
+          </section>
+
+          <section class="lc-module">
+            <h2 class="lc-module-head">Methodology &amp; Archive Links</h2>
+            <div class="lc-module-body">
+              <ul class="lc-module-list">
+                <li>
+                  <a href="methodology.html">Methodology &amp; Ethics</a>
+                  <small>SOURCE HIERARCHY · PRIVACY &amp; RESTRAINT · SCOPE RULES</small>
+                </li>
+                <li>
+                  <a href="research-queue.html">Official-Listing Queue (17 Entries)</a>
+                  <small>REGISTRY-LEVEL PLACEHOLDERS · NO NARRATIVE DOSSIERS</small>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </aside>
       </div>
-    </div>
-  </section>
-</main>
-
-<footer class="py-4 mt-5">
-  <div class="container small d-flex flex-column flex-md-row justify-content-between gap-2">
-    <span>Trace-TN · Evidence-first public research</span>
-    <div class="d-flex gap-3">
-      <a href="research-queue.html">Research queue</a>
-      <a href="methodology.html">Methodology &amp; ethics</a>
-    </div>
+    </main>
   </div>
-</footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <footer class="lc-footer-bar">
+    <span>Trace-TN &nbsp;/&nbsp; Evidence-first public research for Tennessee missing persons</span>
+    <span class="lc-footer-logo"><strong>Trace</strong><span>TN</span></span>
+  </footer>
+</div>
+
+<div class="lc-colophon">
+  <div>
+    <a href="index.html">Reviewed Cases (64)</a> ·
+    <a href="research-queue.html">Research Queue (17)</a> ·
+    <a href="methodology.html">Methodology &amp; Ethics</a> ·
+    <a href="#top">Scroll to Top</a>
+  </div>
+  <div>Open Evidence Archive · Public-Interest Research</div>
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('caseFilterForm');
+  var input = document.getElementById('caseFilterInput');
+  var status = document.getElementById('caseFilterStatus');
+  var countEl = document.getElementById('caseFilterCount');
+  var resetBtn = document.getElementById('caseFilterReset');
+  var items = document.querySelectorAll('#caseList .lc-case-entry');
+  if (!form || !input || !items.length) return;
+  function runFilter() {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (el) {
+      var match = !q || el.textContent.toLowerCase().indexOf(q) !== -1;
+      el.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    if (q) {
+      countEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' reviewed cases matching "' + input.value.trim() + '"';
+      status.classList.add('is-visible');
+    } else {
+      status.classList.remove('is-visible');
+    }
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    runFilter();
+    var target = document.getElementById('cases');
+    if (target) target.scrollIntoView();
+  });
+  input.addEventListener('input', runFilter);
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      input.value = '';
+      runFilter();
+      input.focus();
+    });
+  }
+})();
+</script>
 </body>
 </html>
