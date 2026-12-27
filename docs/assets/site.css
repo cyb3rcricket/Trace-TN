@@ -76,6 +76,11 @@ body {
   color: #46515c;
 }
 
+.status-listing {
+  background: #e9eefb;
+  color: #25447a;
+}
+
 .source-primary {
   background: #e9eefb;
   color: #25447a;
