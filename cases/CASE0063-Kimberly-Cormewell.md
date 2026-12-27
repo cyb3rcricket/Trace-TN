@@ -7,7 +7,7 @@ Converted from the CAND0118 tier-only candidate entry (Tier 3 verification compl
 - **Name:** Kimberly Cormewell
 - **Missing since:** July 16, 2023 (NamUs date of last contact)
 - **Tennessee connection:** Millington, Shelby County, Tennessee
-- **Investigating agency/agencies:** Shelby County Sheriff's Office (NamUs `CaseOwner: Y`; candidate CSV also referenced Millington Police Department)
+- **Investigating agency/agencies:** Shelby County Sheriff's Office (NamUs `CaseOwner: Y`)
 - **Current lead agency, if publicly stated:** Shelby County Sheriff's Office (`901-222-5500`, Sergeant EdJuan Burriss)
 - **Official identifiers:** NamUs MP158168; Shelby County Sheriff's Office case #2307000832SH
 - **Current documented law-enforcement status:** Missing. NamUs `MP158168` remains `Published` (modified `2026-05-18`) as re-verified December 26, 2026.
@@ -15,7 +15,7 @@ Converted from the CAND0118 tier-only candidate entry (Tier 3 verification compl
 - **Investigative classification/assessment, if publicly stated:** None located.
 - **Other legal/civil status, if materially relevant:** None located.
 - **Research status:** Complete for now.
-- **Last checked:** December 26, 2026
+- **Last checked:** December 27, 2026
 
 ## Primary source log
 
@@ -53,7 +53,7 @@ None.
 
 ### DIS0001 — Investigating agency listing (`CSV` vs. `NamUs`)
 
-- Candidate CSV listed `Millington Police Department / Shelby County authorities` and omitted `age_at_disappearance` (`24`). NamUs `MP158168` (`SRC0001`) lists `Shelby County Sheriff's Office` only (`CaseOwner: Y`), with no Millington Police Department entry. Both are noted without merging.
+- An earlier candidate CSV version listed `Millington Police Department / Shelby County authorities` and omitted `age_at_disappearance` (`24`); the registry has since been corrected (it now lists `Shelby County Sheriff's Office` only, with age 24 recorded). NamUs `MP158168` (`SRC0001`) lists `Shelby County Sheriff's Office` only (`CaseOwner: Y`), with no Millington Police Department entry.
 
 ## Public-source coverage gaps
 

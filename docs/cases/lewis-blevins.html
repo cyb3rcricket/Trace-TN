@@ -21,7 +21,7 @@
     <div class="site-kicker mb-2">CASE0012</div>
     <h1 class="display-5 fw-bold mb-3">Lewis Blevins</h1>
     <div class="d-flex flex-wrap gap-2 mb-3"><span class="status-pill status-missing">Law-enforcement status: Missing</span><span class="status-pill status-complete">Research: Complete for now</span></div>
-    <p class="lead lead-narrow text-secondary mb-0">South Pittsburg, Marion County, Tennessee · Missing since Source conflict: May 14, 2026</p>
+    <p class="lead lead-narrow text-secondary mb-0">South Pittsburg, Marion County, Tennessee · Missing since Source conflict: May 14, 2026 / May 7, 2026</p>
   </div>
 </header>
 <main class="py-5">
@@ -44,9 +44,19 @@
 <p class="mb-1 mt-2"><strong>Later/source B account:</strong> Missing People in America (<code>SEC0002</code>) displays <code>Missing Since: May 7, 2026</code>.</p>
 <p class="mb-1 mt-2"><strong>Notes:</strong> Preserve both dates with attribution.</p>
 </div>
+<div class="evidence-box unresolved"><div class="d-flex justify-content-between gap-3"><strong>DIS0002 — Last-known location: South Pittsburg (TBI) vs. Chattanooga (NamUs)</strong><span class="source-pill source-attributed">Unresolved</span></div>
+<p class="mb-1 mt-2"><strong>Earlier/source A account:</strong> TBI (<code>SRC0001</code>) lists <code>MISSING FROM: South Pittsburg, TN</code> — his home community, where the Silver Alert originates.</p>
+<p class="mb-1 mt-2"><strong>Later/source B account:</strong> NamUs <code>MP160460</code> (<code>SRC0002</code>) lists the last known location as Chattanooga, Hamilton County, with circumstances noting surveillance video at Erlanger Hospital on the evening of May 13, 2026.</p>
+<p class="mb-1 mt-2"><strong>Notes:</strong> Both are official records; they may describe different points in the same sequence (home community vs. last sighting). Trace-TN preserves both without merging. Surfaced by the December 27, 2026 independent audit.</p>
+</div>
+<div class="evidence-box unresolved"><div class="d-flex justify-content-between gap-3"><strong>DIS0003 — Descriptors: 5'8" / 190 lbs (TBI) vs. 6'1" / 220 lbs (NamUs)</strong><span class="source-pill source-attributed">Unresolved</span></div>
+<p class="mb-1 mt-2"><strong>Earlier/source A account:</strong> TBI (<code>SRC0001</code>): <code>HEIGHT: 5' 8"</code>, <code>WEIGHT: 190 lbs.</code></p>
+<p class="mb-1 mt-2"><strong>Later/source B account:</strong> NamUs <code>MP160460</code> (<code>SRC0002</code>): <code>73</code> inches, <code>220</code> lbs.</p>
+<p class="mb-1 mt-2"><strong>Notes:</strong> Hair (gray) and eyes (brown) agree across both records. Preserve both descriptor sets with attribution.</p>
+</div>
 </section>
 <section class="mb-5" id="gaps"><h2 class="section-heading h3">What the public record does not establish</h2><div class="public-gap rounded-3 p-4"><ul class="mb-0">
-<li><strong>Local agency case number:</strong> Not displayed in captured primary summaries.</li>
+<li><strong>Local agency case numbers:</strong> TBI Case <code>#2026-0002024</code> is listed on NamUs (<code>SRC0002</code>, verified December 27, 2026). South Pittsburg PD / Marion County SO local case numbers have not been displayed in captured primary summaries.</li>
 <li><strong>Primary verification of NCIC:</strong> <code>NCIC no. M418869292</code> appears in <code>SEC0002</code> but has not been verified in a captured primary TBI flyer or NamUs field.</li>
 <li><strong>Search details:</strong> <code>SEC0001</code> returned HTTP 403 on December 26, 2026, leaving Kirk Circle / phone / wallet details reliant on the August 2026 capture.</li>
 </ul></div><p class="small text-secondary mt-2 mb-0">These are gaps in Trace-TN's accessible public evidence, not evidence of gaps in the underlying investigation.</p></section>
@@ -59,13 +69,13 @@
 </div>
 </section>
 <section class="mb-5" id="questions"><h2 class="section-heading h3">Open questions</h2><ul>
-<li>Can a primary TBI flyer or agency record confirm <code>NCIC M418869292</code> and the local South Pittsburg PD / Marion County SO case number?</li>
+<li>Can a primary TBI flyer or agency record confirm <code>NCIC M418869292</code> and any local South Pittsburg PD / Marion County SO case number?</li>
 <li>What accounts for the May 7 vs. May 14, 2026 date difference?</li>
 </ul></section>
 <section id="sources"><h2 class="section-heading h3">Sources</h2>
 <h3 class="h5 mt-3">Primary sources</h3>
 <div class="evidence-box mb-3"><strong>SRC0001 — TBI Active Missing Adult Alerts: Lewis Blevins</strong><dl class="case-meta mt-2"><dt>Publisher</dt><dd>Tennessee Bureau of Investigation (TBI)</dd><dt>Source type</dt><dd>State law-enforcement missing-person alert registry (official / primary)</dd><dt>Published</dt><dd>Current active listing</dd><dt>Retrieved</dt><dd>August 25, 2026; re-verified December 26, 2026</dd></dl><p class="mb-1"><a href="https://www.tn.gov/tbi/tennessees-missing-children/active-missing-adult-alerts.html">Source link</a></p><ul class="mb-0"><li>Maintains Lewis Blevins on TBI's active Silver Alert roster.</li><li>Displays <code>MISSING: May 14, 2026</code>, <code>AGE MISSING: 74</code>, <code>MISSING FROM: South Pittsburg, TN</code>, <code>HEIGHT: 5' 8"</code>, <code>WEIGHT: 190 lbs.</code>, <code>HAIR: Gray</code>, <code>EYES: Brown</code>.</li></ul></div>
-<div class="evidence-box mb-3"><strong>SRC0002 — NamUs Missing Person Case #MP160460 and OJP/API-derived data</strong><dl class="case-meta mt-2"><dt>Publisher</dt><dd>National Missing and Unidentified Persons System (NamUs), National Institute of Justice, U.S. Department of Justice</dd><dt>Source type</dt><dd>Federal official missing-person repository (official / primary)</dd><dt>Published</dt><dd>Current published record</dd><dt>Retrieved</dt><dd>August 25, 2026; re-verified December 26, 2026</dd><dt>API endpoint</dt><dd><a href="https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?casenumber=MP160460">https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?casenumber=MP160460</a></dd></dl><p class="mb-1"><a href="https://namus.nij.ojp.gov/missing-person-namus-mp160460">Source link</a></p><ul class="mb-0"><li>Record status: <code>Published</code>. Full legal name: <code>Lewis Junior Blevins</code>.</li><li><code>dateoflastcontact: 2026-05-14</code>; South Pittsburg, Marion County, Tennessee.</li><li>Demographics: Male, White / Caucasian, <code>agemissing: 74</code>, <code>currentage: 74</code>, <code>68</code> inches (5'8"), <code>190</code> lbs, gray hair, brown eyes.</li></ul></div>
+<div class="evidence-box mb-3"><strong>SRC0002 — NamUs Missing Person Case #MP160460 and OJP/API-derived data</strong><dl class="case-meta mt-2"><dt>Publisher</dt><dd>National Missing and Unidentified Persons System (NamUs), National Institute of Justice, U.S. Department of Justice</dd><dt>Source type</dt><dd>Federal official missing-person repository (official / primary)</dd><dt>Published</dt><dd>Current published record</dd><dt>Retrieved</dt><dd>August 25, 2026; re-verified December 26, 2026</dd><dt>API endpoint</dt><dd><a href="https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?casenumber=MP160460">https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?casenumber=MP160460</a></dd></dl><p class="mb-1"><a href="https://namus.nij.ojp.gov/missing-person-namus-mp160460">Source link</a></p><ul class="mb-0"><li>Record status: <code>Published</code>. Full legal name: <code>Lewis Junior Blevins</code>.</li><li><code>dateoflastcontact: 2026-05-14</code>. NamUs lists the last known location as Chattanooga, Hamilton County, Tennessee; the record's circumstances note surveillance video at Erlanger Hospital (Chattanooga) on the evening of May 13, 2026.</li><li>Demographics: Male, White / Caucasian, <code>agemissing: 74</code>, <code>currentage: 74</code>, <code>73</code> inches (6'1"), <code>220</code> lbs, gray hair, brown eyes.</li><li>Investigating agency listed on NamUs: Tennessee Bureau of Investigation, Case <code>#2026-0002024</code> (sole agency on the NamUs record; reported May 14, 2026).</li><li><strong>Correction (December 27, 2026):</strong> an earlier version of this entry attributed South Pittsburg, Marion County and <code>68</code> inches / <code>190</code> lbs to NamUs. Those are TBI's values (<code>SRC0001</code>). NamUs's own location and descriptors conflict with TBI's; both official versions are preserved (see DIS0002, DIS0003). Verified against the live NamUs record on December 27, 2026.</li></ul></div>
 <h3 class="h5 mt-4">Reputable secondary sources</h3>
 <div class="evidence-box mb-3"><strong>SEC0001 — Crime Solvers Central: Silver Alert Issued for Lewis Blevins Missing from South Pittsburg</strong><dl class="case-meta mt-2"><dt>Publisher</dt><dd>Crime Solvers Central</dd><dt>Published</dt><dd>May 14, 2026</dd><dt>Retrieved</dt><dd>August 25, 2026 (returned HTTP 403 Forbidden at the December 26, 2026 recheck; retained from the August capture)</dd><dt>Attribution</dt><dd>Missing-person bulletin citing South Pittsburg Police Department.</dd></dl><p class="mb-1"><a href="https://crimesolverscentral.com/missing/lewis-blevins-south-pittsburg-tn/">Source link</a></p><ul class="mb-0"><li>Reports Lewis Blevins left his residence on Kirk Circle in South Pittsburg on foot without his phone or wallet, wearing a black jacket, dark sweatpants, and a black-and-gray baseball cap, with possible sightings along I-24; directs tips to South Pittsburg PD <code>423-942-2525</code>.</li></ul></div>
 <div class="evidence-box mb-3"><strong>SEC0002 — Missing People in America: Lewis Blevins</strong><dl class="case-meta mt-2"><dt>Publisher</dt><dd>Missing People in America</dd><dt>Published</dt><dd>May 14, 2026</dd><dt>Retrieved</dt><dd>August 25, 2026; re-verified December 26, 2026</dd><dt>Attribution</dt><dd>Secondary missing-person compilation.</dd></dl><p class="mb-1"><a href="https://missingpeopleinamerica.org/missing/Lewis-Blevins">Source link</a></p><ul class="mb-0"><li>Lists <code>Missing Since: May 7, 2026</code>, age <code>74</code>, <code>5'8"</code>, <code>190 lbs.</code>, dark sweatpants, black jacket, black-and-gray baseball hat, and <code>NCIC no. M418869292</code>.</li></ul></div>
@@ -78,13 +88,13 @@
 <dt>Tennessee connection</dt><dd>South Pittsburg, Marion County, Tennessee</dd>
 <dt>Investigating agency/agencies</dt><dd>South Pittsburg Police Department; Marion County Sheriff's Office; Tennessee Bureau of Investigation (TBI Silver Alert)</dd>
 <dt>Current lead agency, if publicly stated</dt><dd>South Pittsburg Police Department (<code>423-942-2525</code>) / Marion County Sheriff's Office</dd>
-<dt>Official identifiers</dt><dd>NamUs #<code>MP160460</code> (Case ID <code>160460</code>); TBI Tennessee Silver Alert; secondary profile cites <code>NCIC no. M418869292</code> (unverified in captured primary records)</dd>
+<dt>Official identifiers</dt><dd>NamUs #<code>MP160460</code> (Case ID <code>160460</code>); TBI Tennessee Silver Alert; TBI Case <code>#2026-0002024</code> (as listed on NamUs); secondary profile cites <code>NCIC no. M418869292</code> (unverified in captured primary records)</dd>
 <dt>Current documented law-enforcement status</dt><dd>Missing. TBI maintains Lewis Blevins on its Active Missing Adult Alerts roster under Tennessee Silver Alert, and NamUs <code>MP160460</code> remains published. Both re-verified December 26, 2026.</dd>
 <dt>Status source</dt><dd>SRC0001; SRC0002</dd>
 <dt>Investigative classification/assessment, if publicly stated</dt><dd>TBI Tennessee Silver Alert (medical condition impairing safe return without assistance).</dd>
 <dt>Other legal/civil status, if materially relevant</dt><dd>None located</dd>
 <dt>Research status</dt><dd>Complete for now</dd>
-<dt>Last checked</dt><dd>December 26, 2026</dd>
+<dt>Last checked</dt><dd>December 27, 2026</dd>
 </dl></div></div>
 <div class="public-gap rounded-3 p-4"><h2 class="h6">Evidence boundary</h2><p class="small mb-0">Trace-TN documents the public record of the missing person only. It does not research associates, does not create a suspect list, and does not infer responsibility from relationships, locations, or investigative activity.</p></div>
 <div class="card mt-4"><div class="card-body"><h2 class="h5">Escalation review</h2><dl class="case-meta mb-0">

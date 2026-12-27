@@ -12,13 +12,13 @@ Converted from the `CAND0014` in-progress research file (Primary Source Pass 1, 
 - **Tennessee connection:** South Pittsburg, Marion County, Tennessee
 - **Investigating agency/agencies:** South Pittsburg Police Department; Marion County Sheriff's Office; Tennessee Bureau of Investigation (TBI Silver Alert)
 - **Current lead agency, if publicly stated:** South Pittsburg Police Department (`423-942-2525`) / Marion County Sheriff's Office
-- **Official identifiers:** NamUs #`MP160460` (Case ID `160460`); TBI Tennessee Silver Alert; secondary profile cites `NCIC no. M418869292` (unverified in captured primary records)
+- **Official identifiers:** NamUs #`MP160460` (Case ID `160460`); TBI Tennessee Silver Alert; TBI Case `#2026-0002024` (as listed on NamUs); secondary profile cites `NCIC no. M418869292` (unverified in captured primary records)
 - **Current documented law-enforcement status:** Missing. TBI maintains Lewis Blevins on its Active Missing Adult Alerts roster under Tennessee Silver Alert, and NamUs `MP160460` remains published. Both re-verified December 26, 2026.
 - **Status source:** SRC0001; SRC0002
 - **Investigative classification/assessment, if publicly stated:** TBI Tennessee Silver Alert (medical condition impairing safe return without assistance).
 - **Other legal/civil status, if materially relevant:** None located
 - **Research status:** Complete for now
-- **Last checked:** December 26, 2026
+- **Last checked:** December 27, 2026
 
 ## Primary source log
 
@@ -47,8 +47,10 @@ Converted from the `CAND0014` in-progress research file (Primary Source Pass 1, 
 **Relevant factual notes**
 
 - Record status: `Published`. Full legal name: `Lewis Junior Blevins`.
-- `dateoflastcontact: 2026-05-14`; South Pittsburg, Marion County, Tennessee.
-- Demographics: Male, White / Caucasian, `agemissing: 74`, `currentage: 74`, `68` inches (5'8"), `190` lbs, gray hair, brown eyes.
+- `dateoflastcontact: 2026-05-14`. NamUs lists the last known location as Chattanooga, Hamilton County, Tennessee; the record's circumstances note surveillance video at Erlanger Hospital (Chattanooga) on the evening of May 13, 2026.
+- Demographics: Male, White / Caucasian, `agemissing: 74`, `currentage: 74`, `73` inches (6'1"), `220` lbs, gray hair, brown eyes.
+- Investigating agency listed on NamUs: Tennessee Bureau of Investigation, Case `#2026-0002024` (sole agency on the NamUs record; reported May 14, 2026).
+- **Correction (December 27, 2026):** an earlier version of this entry attributed South Pittsburg, Marion County and `68` inches / `190` lbs to NamUs. Those are TBI's values (`SRC0001`). NamUs's own location and descriptors conflict with TBI's; both official versions are preserved (see DIS0002, DIS0003). Verified against the live NamUs record on December 27, 2026.
 
 ## Reputable secondary source log
 
@@ -94,9 +96,23 @@ Converted from the `CAND0014` in-progress research file (Primary Source Pass 1, 
 - **Status:** unresolved
 - **Notes:** Preserve both dates with attribution.
 
+### DIS0002 — Last-known location: South Pittsburg (TBI) vs. Chattanooga (NamUs)
+
+- **Earlier/source A account:** TBI (`SRC0001`) lists `MISSING FROM: South Pittsburg, TN` — his home community, where the Silver Alert originates.
+- **Later/source B account:** NamUs `MP160460` (`SRC0002`) lists the last known location as Chattanooga, Hamilton County, with circumstances noting surveillance video at Erlanger Hospital on the evening of May 13, 2026.
+- **Status:** unresolved
+- **Notes:** Both are official records; they may describe different points in the same sequence (home community vs. last sighting). Trace-TN preserves both without merging. Surfaced by the December 27, 2026 independent audit.
+
+### DIS0003 — Descriptors: 5'8" / 190 lbs (TBI) vs. 6'1" / 220 lbs (NamUs)
+
+- **Earlier/source A account:** TBI (`SRC0001`): `HEIGHT: 5' 8"`, `WEIGHT: 190 lbs.`
+- **Later/source B account:** NamUs `MP160460` (`SRC0002`): `73` inches, `220` lbs.
+- **Status:** unresolved
+- **Notes:** Hair (gray) and eyes (brown) agree across both records. Preserve both descriptor sets with attribution.
+
 ## Public-source coverage gaps
 
-- **Local agency case number:** Not displayed in captured primary summaries.
+- **Local agency case numbers:** TBI Case `#2026-0002024` is listed on NamUs (`SRC0002`, verified December 27, 2026). South Pittsburg PD / Marion County SO local case numbers have not been displayed in captured primary summaries.
 - **Primary verification of NCIC:** `NCIC no. M418869292` appears in `SEC0002` but has not been verified in a captured primary TBI flyer or NamUs field.
 - **Search details:** `SEC0001` returned HTTP 403 on December 26, 2026, leaving Kirk Circle / phone / wallet details reliant on the August 2026 capture.
 
@@ -125,7 +141,7 @@ Converted from the `CAND0014` in-progress research file (Primary Source Pass 1, 
 
 ## Open questions
 
-- Can a primary TBI flyer or agency record confirm `NCIC M418869292` and the local South Pittsburg PD / Marion County SO case number?
+- Can a primary TBI flyer or agency record confirm `NCIC M418869292` and any local South Pittsburg PD / Marion County SO case number?
 - What accounts for the May 7 vs. May 14, 2026 date difference?
 
 ## Privacy review

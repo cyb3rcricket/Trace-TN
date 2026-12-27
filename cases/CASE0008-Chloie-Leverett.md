@@ -18,7 +18,7 @@ Chloie was 9 when she disappeared from Unionville in 2012 and is now an adult (`
 - **Investigative classification/assessment, if publicly stated:** Active TBI AMBER Alert; TBI poster notes a five-day search found no evidence the children were victims of the fire.
 - **Other legal/civil status, if materially relevant:** None located
 - **Research status:** Complete for now
-- **Last checked:** December 26, 2026
+- **Last checked:** December 27, 2026
 
 ## Primary source log
 
@@ -72,7 +72,8 @@ Chloie was 9 when she disappeared from Unionville in 2012 and is now an adult (`
 - **Source type:** National missing-children clearinghouse poster (official / clearinghouse)
 - **Published:** Current active poster
 - **Retrieved:** December 26, 2026
-- **URL:** https://www.missingkids.org/poster/NCMC/1203253/1
+- **URL:** https://www.missingkids.org/poster/NCMC/1203253/2
+- **Correction (December 27, 2026):** this entry previously linked to sequence `/1` of the joint NCMEC poster, which is Gage Daniel's individual poster; Chloie's is `/2`.
 
 **Relevant factual notes**
 

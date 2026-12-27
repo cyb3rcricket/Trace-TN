@@ -9,7 +9,7 @@ Converted from the `CAND0084` in-progress research file (Rapid Prep Pass 0, comp
 - **Name:** Rachel Lynn Conger (nickname "Railyn"; spelled "Rachel Lyn Conger" on Charley Project)
 - **Missing since:** March 13, 2008
 - **Age at disappearance:** 30 (DOB: October 11, 1977 per Charley Project; current listed age on NamUs: 48)
-- **Tennessee connection:** Como, Henry County, Tennessee (`38223`; `Paris` in candidate index)
+- **Tennessee connection:** Como, Henry County, Tennessee (ZIP `38223`)
 - **Investigating agency/agencies:** Henry County Sheriff's Department (`731-642-1672`, Agency Case `#08-03131747`)
 - **Current lead agency, if publicly stated:** Henry County Sheriff's Department
 - **Official identifiers:** NamUs `MP5106`; Henry County Sheriff's Department Case `#08-03131747`
@@ -18,7 +18,7 @@ Converted from the `CAND0084` in-progress research file (Rapid Prep Pass 0, comp
 - **Investigative classification/assessment, if publicly stated:** Missing person (Henry County Sheriff's Department investigation).
 - **Other legal/civil status, if materially relevant:** None located
 - **Research status:** Complete for now
-- **Last checked:** December 26, 2026
+- **Last checked:** December 27, 2026
 
 ## Primary source log
 
@@ -72,7 +72,10 @@ Converted from the `CAND0084` in-progress research file (Rapid Prep Pass 0, comp
 
 ## Discrepancies, corrections, and evolving understanding
 
-- None identified across official primary and live secondary records (`SRC0001`, `SEC0001`).
+### DIS0001 — Registry working-note error (corrected)
+
+- An earlier version of this dossier's identification line carried a working note suggesting the candidate index listed Paris. The registry (`CAND0084`) lists Como, and NamUs `MP5106` (`SRC0001`) confirms Como, Henry County, Tennessee. The note was wrong and has been removed (December 27, 2026).
+- No discrepancies were identified across official primary and live secondary records (`SRC0001`, `SEC0001`).
 
 ## Public-source coverage gaps
 

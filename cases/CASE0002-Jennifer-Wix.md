@@ -100,7 +100,7 @@ This is the second Trace-TN manual pilot case. Primary and reputable secondary s
 - **Publisher:** Robertson County Sheriff's Office
 - **Source type:** Local law enforcement legacy case page
 - **Published:** Publication/update date not stated
-- **Retrieved:** August 12, 2026
+- **Retrieved:** August 12, 2026 (returned HTTP 404 at the December 27, 2026 independent-audit recheck; retained from the original capture)
 - **URL:** https://robertsonsheriff.com/unsolved/unsolved_crimes__jennifer_wix.htm
 
 **Relevant factual notes**

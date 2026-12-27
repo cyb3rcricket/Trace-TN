@@ -134,7 +134,7 @@ These sources are used to preserve attributed KCSO/TBI statements and contempora
 
 - **Publisher:** Private Investigations for the Missing
 - **Published:** Current case page; publication date not stated
-- **Retrieved:** August 12, 2026
+- **Retrieved:** August 12, 2026 (returned HTTP 404 at the December 27, 2026 independent-audit recheck; retained from the original capture)
 - **URL:** https://www.investigationsforthemissing.org/dewey-daniel
 - **Attribution:** Case-summary organization actively working Daniel's case; page references NamUs and WBIR reporting.
 

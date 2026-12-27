@@ -15,7 +15,7 @@ This is the first Trace-TN manual pilot case. Primary-source findings and reputa
 - **Investigative classification/assessment, if publicly stated:** Reputable June–July 2026 reporting attributes to KPD that the lead detective believes Layla is dead. This is preserved as an investigative assessment, not a formal located-deceased status.
 - **Other legal/civil status, if materially relevant:** None located.
 - **Research status:** Complete for now.
-- **Last checked:** August 12, 2026
+- **Last checked:** December 27, 2026
 
 **Status caution:** An investigator's belief that Layla is deceased is not the same as an official located-deceased status. Trace-TN therefore continues to record the case as missing unless an authoritative source formally changes that status.
 
@@ -176,6 +176,13 @@ These sources are not treated as replacements for KPD records. They are used whe
 - **Later/source B account:** WJHL reports KPD now believes Layla left the Americourt property and spent time with a group of people afterward. (SEC0001, SEC0002)
 - **Status:** Evolving.
 - **Notes:** The 2026 reporting should not be converted into a precise time or location that KPD has not publicly supplied.
+
+### DIS0004 — Missing date: June 27, 2023 (KPD) vs. June 26, 2023 (TBI)
+
+- **Earlier/source A account:** KPD releases and the KPD FAQ place the disappearance and the missing-person report on June 27, 2023. (SRC0001, SRC0005)
+- **Later/source B account:** TBI's Active Missing Child Alerts page displays `MISSING: June 26, 2023` for Layla (checked December 27, 2026).
+- **Status:** Unexplained.
+- **Notes:** The candidate registry (CAND0004) has preserved both dates (`2023-06-26 / 2023-06-27`); this dossier and the public page previously carried only June 27. Both dates are now preserved without choosing between them. Surfaced by the December 27, 2026 independent audit.
 
 ## Public-source coverage gaps
 

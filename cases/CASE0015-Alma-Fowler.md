@@ -10,7 +10,7 @@ Converted from the `CAND0017` in-progress research file (Primary Source Pass 1, 
 - **Missing since:** February 11, 2026
 - **Age at disappearance:** 75 (current listed age on NamUs: 75)
 - **Tennessee connection:** Camden, Benton County, Tennessee (Herrington Place assisted living / 600 block of Herrington Road)
-- **Investigating agency/agencies:** Benton County Sheriff's Office (`731-584-4632`); Camden Police Department (Agency Case `#26-01813`); Tennessee Bureau of Investigation (TBI Silver Alert, `1-800-TBI-FIND`)
+- **Investigating agency/agencies:** Benton County Sheriff's Office (`731-584-4632`; Agency Case `#26-01813` per NamUs `MP155299`); Camden Police Department; Tennessee Bureau of Investigation (TBI Silver Alert, `1-800-TBI-FIND`)
 - **Current lead agency, if publicly stated:** Benton County Sheriff's Office
 - **Official identifiers:** NamUs `MP155299`; Agency Case `#26-01813`; TBI Tennessee Silver Alert
 - **Current documented law-enforcement status:** Missing. TBI maintains Alma Fowler on its Active Missing Adult Alerts roster under Tennessee Silver Alert, and NamUs actively publishes `MP155299`. Re-verified December 26, 2026.
@@ -18,7 +18,7 @@ Converted from the `CAND0017` in-progress research file (Primary Source Pass 1, 
 - **Investigative classification/assessment, if publicly stated:** TBI Tennessee Silver Alert (medical impairment / vulnerability criteria).
 - **Other legal/civil status, if materially relevant:** None located
 - **Research status:** Complete for now
-- **Last checked:** December 26, 2026
+- **Last checked:** December 27, 2026
 
 ## Primary source log
 
@@ -45,9 +45,10 @@ Converted from the `CAND0017` in-progress research file (Primary Source Pass 1, 
 
 **Relevant factual notes**
 
-- Record status: Published (`MP155299`, Agency Case `#26-01813`).
+- Record status: Published (`MP155299`, Agency Case `#26-01813` — held by Benton County Sheriff's Office on the NamUs record).
 - Lists `Alma -- Fowler`, Asian female, `agemissing: 75`, `currentage: 75`, `dateoflastcontact: 2026-02-11` (~11:00 AM) from Camden, Benton County, TN (`38320`, 600 block of Herrington Road).
-- Lists `59` inches (`4'11"`), `110` lbs., gray hair, brown eyes.
+- Lists `59` inches (`4'11"`), `110` lbs., gray hair; eye color is listed as `Unknown` for both eyes on NamUs (TBI lists her eyes as Brown — see DIS0003).
+- **Correction (December 27, 2026):** an earlier version of this entry attributed brown eyes to NamUs and Agency Case `#26-01813` to Camden Police Department. NamUs lists eye color as Unknown and assigns `#26-01813` to Benton County Sheriff's Office. Verified against the live NamUs record on December 27, 2026.
 - Notes she has hearing issues and speaks very little English; last seen wearing a camouflage/green puffy jacket, tan pants, and white headband.
 
 ## Reputable secondary source log
@@ -97,6 +98,12 @@ Converted from the `CAND0017` in-progress research file (Primary Source Pass 1, 
 - **TBI roster (`SRC0001`):** Lists height as `4'10"` (58 inches).
 - **NamUs (`SRC0002`) and Radio NWTN (`SEC0001`):** Both record height as `4'11"` (59 inches).
 - **Disposition:** Preserved as a documented 1-inch discrepancy across primary databases without synthesis.
+
+### DIS0003 — Eye color (Brown vs. Unknown)
+
+- **TBI roster (`SRC0001`):** Lists `EYES: Brown`.
+- **NamUs (`SRC0002`):** Lists both eye colors as `Unknown`.
+- **Disposition:** Preserved as a documented discrepancy across primary databases without synthesis. Surfaced by the December 27, 2026 independent audit.
 
 ### DIS0002 — Communication ability descriptions
 

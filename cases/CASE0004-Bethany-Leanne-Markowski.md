@@ -130,7 +130,7 @@ Use of a secondary source below means the source preserves an attributable state
 
 - **Publisher:** WBBJ-TV 7 Eyewitness News
 - **Published:** September 12, 2014
-- **Retrieved:** August 12, 2026
+- **Retrieved:** August 12, 2026 (returned HTTP 404 at the December 27, 2026 independent-audit recheck; retained from the original capture)
 - **URL:** https://www.wbbjtv.com/2014/09/12/break-in-bobo-case-renews-hope-for-missing-persons-investigators/
 - **Attribution:** Jackson Police Department Captain Mike Holt.
 
@@ -145,7 +145,7 @@ Use of a secondary source below means the source preserves an attributable state
 
 - **Publisher:** WBBJ-TV 7 Eyewitness News
 - **Published:** May 16, 2018
-- **Retrieved:** August 12, 2026
+- **Retrieved:** August 12, 2026 (returned HTTP 404 at the December 27, 2026 independent-audit recheck; retained from the original capture)
 - **URL:** https://www.wbbjtv.com/2018/05/16/bethany-markowskis-mother-talks-girls-disappearance-17-years-later/
 - **Attribution:** TBI spokesman Micheal Jones; Bethany's mother; archival WBBJ footage of Bethany's father from shortly after the disappearance.
 

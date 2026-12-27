@@ -24,7 +24,7 @@ Converted from the CAND0093 tier-only candidate entry (Tier 4 verification compl
 - **Publisher:** National Missing and Unidentified Persons System (NamUs), National Institute of Justice, U.S. Department of Justice
 - **Source type:** Federal official missing-person repository (official / primary)
 - **Published:** Current active listing; API metadata `modifieddatetime: 2026-03-06T16:59:17.000`
-- **Retrieved:** December 26, 2026
+- **Retrieved:** December 26, 2026 (returned HTTP 404 at the December 27, 2026 independent-audit recheck; retained from the original capture)
 - **URL:** https://namus.nij.ojp.gov/case/MP152474
 - **API endpoint:** https://api.ojp.gov/ojpdataset/v1/ffvt-bfb5.json?firstname=Brian&lastname=Jackson
 

@@ -28,7 +28,7 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
 | CAND0085 | Austin Clay Carlton | 10 | verified_unresolved | CASE0046 | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
-| CAND0092 | David McAfee | 10 | verified_unresolved | CASE0053 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0092 | David McAfee | 10 | status_unclear | CASE0053 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0088 | Jessica “Brooke” Groover | 10 | verified_unresolved | CASE0049 | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
 | CAND0087 | Johnny Kent Travis | 10 | verified_unresolved | CASE0048 | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
 | CAND0079 | Ryan King | 10 | verified_unresolved | CASE0042 | Multiple reputable reports support a usable chronology and verification path, but no case-specific primary-source URL is captured in the registry. |
@@ -76,19 +76,19 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 |---|---|---:|---|---|---|
 | CAND0078 | Alvin Clemons | 7 | needs_status_check | — | A primary-source lead exists, but current unresolved status is not adequately established in the registry and should be checked first. |
 | CAND0121 | Cecil Hodge | 7 | needs_status_check | — | A primary-source lead exists, but current unresolved status is not adequately established in the registry and should be checked first. |
-| CAND0110 | Dennis Lloyd Martin | 7 | needs_status_check | CASE0059 | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
-| CAND0118 | Kimberly Cormewell | 7 | eligibility_unclear | CASE0063 | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
+| CAND0110 | Dennis Lloyd Martin | 7 | verified_unresolved | CASE0059 | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
+| CAND0118 | Kimberly Cormewell | 7 | verified_unresolved | CASE0063 | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
 | CAND0071 | Kora Marlee Johnson | 7 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
 | CAND0117 | Larry Dillon | 7 | status_unclear | — | Official material exists, but the registry contains superseded or conflicting status signals; current unresolved status should be verified before deeper research. |
 | CAND0077 | Louis Masog | 7 | needs_status_check | — | A primary-source lead exists, but current unresolved status is not adequately established in the registry and should be checked first. |
 | CAND0076 | Marissa Hentz | 7 | needs_status_check | — | A primary-source lead exists, but current unresolved status is not adequately established in the registry and should be checked first. |
 | CAND0070 | Michael Andrew Feustel | 7 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
-| CAND0113 | Roy Lee Welch | 7 | needs_status_check | CASE0062 | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
+| CAND0113 | Roy Lee Welch | 7 | verified_unresolved | CASE0062 | The Tennessee case has some useful public documentation and chronology, but current status or primary-source depth should be strengthened before full research. |
 | CAND0072 | Rylan Bledsoe | 7 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
-| CAND0111 | Shannon Elaine Riley Arif | 7 | needs_status_check | CASE0060 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0111 | Shannon Elaine Riley Arif | 7 | verified_unresolved | CASE0060 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0109 | Ana Sebastian Lorenzo | 6 | needs_status_check | — | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
-| CAND0090 | David Clayton Warner | 6 | needs_status_check | CASE0051 | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
-| CAND0089 | Lucy Rebecca Meadows | 6 | needs_status_check | CASE0050 | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
+| CAND0090 | David Clayton Warner | 6 | verified_unresolved | CASE0051 | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
+| CAND0089 | Lucy Rebecca Meadows | 6 | verified_unresolved | CASE0050 | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
 | CAND0049 | Maria Felipe-Alonso | 6 | eligibility_unclear | — | Official TBI sourcing is available, but current Trace-TN scope eligibility is not established and the intake chronology remains limited. |
 | CAND0047 | Nevaeh Braden | 6 | eligibility_unclear | — | Official TBI sourcing is available, but current Trace-TN scope eligibility is not established and the intake chronology remains limited. |
 | CAND0045 | Oscar Matute | 6 | eligibility_unclear | — | Official TBI sourcing is available, but current Trace-TN scope eligibility is not established and the intake chronology remains limited. |
@@ -100,22 +100,22 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0043 | Zarriyah Douglas | 6 | eligibility_unclear | — | Official TBI sourcing is available, but current Trace-TN scope eligibility is not established and the intake chronology remains limited. |
 | CAND0108 | Alexus Danielle Childress | 5 | needs_status_check | — | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
 | CAND0102 | Brooke Walker | 5 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
-| CAND0086 | Carol R Thompson | 5 | eligibility_unclear | CASE0047 | The Tennessee connection is identifiable, but scope eligibility, current status, and primary-source support need verification before a full pass. |
-| CAND0099 | Freddie Louis Whittiemore | 5 | needs_status_check | CASE0058 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0086 | Carol R Thompson | 5 | verified_unresolved | CASE0047 | The Tennessee connection is identifiable, but scope eligibility, current status, and primary-source support need verification before a full pass. |
+| CAND0099 | Freddie Louis Whittiemore | 5 | verified_unresolved | CASE0058 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0097 | Jeremiah Sterling | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0100 | Jim Allen Smith | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
-| CAND0098 | Jimmy Charles Bingham | 5 | needs_status_check | CASE0057 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
-| CAND0096 | Shelia Faye Bradford | 5 | needs_status_check | CASE0056 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0098 | Jimmy Charles Bingham | 5 | verified_unresolved | CASE0057 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0096 | Shelia Faye Bradford | 5 | verified_unresolved | CASE0056 | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
 ## Low priority / gated — 43
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
 | CAND0119 | Alexis Shears | 4 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
-| CAND0093 | Brian Anthony Jackson | 4 | needs_status_check | CASE0054 | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
-| CAND0112 | Cayce Lynn McDaniel | 4 | status_unclear | CASE0061 | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
+| CAND0093 | Brian Anthony Jackson | 4 | verified_unresolved | CASE0054 | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
+| CAND0112 | Cayce Lynn McDaniel | 4 | verified_unresolved | CASE0061 | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0120 | Eulanda Mitchell | 4 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
-| CAND0094 | Janie Sue Lindsey | 4 | needs_status_check | CASE0055 | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
+| CAND0094 | Janie Sue Lindsey | 4 | verified_unresolved | CASE0055 | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
 | CAND0122 | Latrice Shay Armstead | 4 | verified_unresolved | CASE0064 | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
 | CAND0074 | Aubreyel Akbar | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0073 | Lilly Hill | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
