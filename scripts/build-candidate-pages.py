@@ -8,9 +8,10 @@ Outputs:
     docs/research-queue.html
     RESEARCH-QUEUE.md
 
-The public page includes only candidates in the strong or good research-priority
-tiers that are not already represented by a Trace-TN CASE file. Public cards do
-not expose internal scores or tiers.
+The public page includes only candidates whose `publication_disposition` is
+`full_record` or `listing_only` (set by the Dec 26, 2026 adjudicated research
+program; see the disposition table) and that are not already represented by a
+Trace-TN CASE file. Public cards do not expose internal scores or tiers.
 """
 
 from __future__ import annotations
@@ -25,7 +26,7 @@ CANDIDATES = ROOT / "data" / "candidates.csv"
 PUBLIC_OUT = ROOT / "docs" / "research-queue.html"
 DASHBOARD_OUT = ROOT / "RESEARCH-QUEUE.md"
 
-PUBLIC_TIERS = {"strong", "good"}
+PUBLIC_DISPOSITIONS = {"full_record", "listing_only"}
 
 
 def load_rows():
@@ -59,7 +60,7 @@ def format_location(row) -> str:
 def public_rows(rows):
     selected = [
         row for row in rows
-        if row.get("research_priority_tier") in PUBLIC_TIERS
+        if (row.get("publication_disposition") or "").strip() in PUBLIC_DISPOSITIONS
         and not (row.get("existing_trace_tn_case") or "").strip()
     ]
     return sorted(selected, key=lambda row: row.get("name", "").casefold())
@@ -72,6 +73,7 @@ def build_public_html(rows):
             "name": (row.get("name") or "").strip(),
             "location": format_location(row),
             "date": format_date(row.get("missing_date", "")),
+            "listing": (row.get("publication_disposition") or "").strip() == "listing_only",
         }
         for row in selected
     ]
@@ -135,7 +137,8 @@ for(const item of queueCases){{
   body.className="card-body p-4";
   const pill=document.createElement("span");
   pill.className="status-pill status-queued mb-3";
-  pill.textContent="Research queued";
+  pill.textContent=item.listing?"Official listing":"Research queued";
+  if(item.listing){{pill.classList.remove("status-queued");pill.classList.add("status-listing");}}
   const title=document.createElement("h2");
   title.className="h4";
   title.textContent=item.name;
@@ -144,7 +147,7 @@ for(const item of queueCases){{
   meta.append(document.createTextNode(item.location),document.createElement("br"),document.createTextNode("Missing/date noted: "+item.date));
   const note=document.createElement("p");
   note.className="mb-0";
-  note.textContent="Full source-by-source review is pending. More information is coming soon.";
+  note.textContent=item.listing?"Published from the official listing only. More information is added as it is verified.":"Full source-by-source review is pending. More information is coming soon.";
   body.append(pill,title,meta,note);
   article.append(body);
   col.append(article);

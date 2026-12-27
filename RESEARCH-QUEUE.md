@@ -100,23 +100,23 @@ Public placeholders are generated only for `strong` and `good` candidates that a
 | CAND0043 | Zarriyah Douglas | 6 | eligibility_unclear | — | Official TBI sourcing is available, but current Trace-TN scope eligibility is not established and the intake chronology remains limited. |
 | CAND0108 | Alexus Danielle Childress | 5 | needs_status_check | — | Useful public chronology exists, but Trace-TN's historical-juvenile rule requires a current official missing listing before a full research pass. |
 | CAND0102 | Brooke Walker | 5 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
-| CAND0086 | Carol Thompson | 5 | eligibility_unclear | — | The Tennessee connection is identifiable, but scope eligibility, current status, and primary-source support need verification before a full pass. |
-| CAND0099 | Freddie Whittiemore | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0086 | Carol R Thompson | 5 | eligibility_unclear | — | The Tennessee connection is identifiable, but scope eligibility, current status, and primary-source support need verification before a full pass. |
+| CAND0099 | Freddie Louis Whittiemore | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0097 | Jeremiah Sterling | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 | CAND0100 | Jim Allen Smith | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
-| CAND0098 | Jimmy Bingham | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
-| CAND0096 | Shelia Bradford | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0098 | Jimmy Charles Bingham | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
+| CAND0096 | Shelia Faye Bradford | 5 | needs_status_check | — | Public reporting identifies the case, but current unresolved status and primary-source availability remain too limited for immediate full research. |
 
 ## Low priority / gated — 43
 
 | Candidate | Name | Score | Registry status | Existing case | Reason |
 |---|---|---:|---|---|---|
 | CAND0119 | Alexis Shears | 4 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
-| CAND0093 | Brian Jackson | 4 | needs_status_check | — | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
+| CAND0093 | Brian Anthony Jackson | 4 | needs_status_check | — | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
 | CAND0112 | Cayce Lynn McDaniel | 4 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0120 | Eulanda Mitchell | 4 | eligibility_unclear | — | A NamUs record or identifier provides a useful verification lead, but current Trace-TN scope eligibility and usable chronology are not yet established. |
 | CAND0094 | Janie Sue Lindsey | 4 | needs_status_check | — | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
-| CAND0122 | Latrice Shay Armstead | 4 | needs_status_check | — | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
+| CAND0122 | Latrice Shay Armstead | 4 | verified_unresolved | — | The intake evidence is too thin to establish current unresolved status or a reliable source base without a preliminary verification pass. |
 | CAND0074 | Aubreyel Akbar | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0073 | Lilly Hill | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
 | CAND0075 | Passion Echols | 3 | status_unclear | — | Current case status is substantially unclear in the registry, so status and source verification should precede any full research pass. |
