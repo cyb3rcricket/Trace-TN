@@ -102,7 +102,7 @@ def build_public_html(rows):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace-TN research queue: Tennessee missing-person cases identified for future source-by-source evidence review.">
   <title>Research Queue — Trace-TN</title>
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=20261227">
 </head>
 <body class="page-queue" id="top">
 <a class="skip-link" href="#queueCards">Skip to official-listing queue</a>
